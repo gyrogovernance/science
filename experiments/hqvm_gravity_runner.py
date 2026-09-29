@@ -2,7 +2,7 @@
 """
 Run all executable CGM gravity scripts and save combined stdout/stderr to a text file.
 
-Scripts (in run order): analysis_3, 2, 1, 4, 5, 6, 7, 8, 9, 10.
+Scripts (in run order): analysis_3, 2, 1, 4, 5, 6, 7, 8, 9, 10, 11.
 Skips hqvm_gravity_common.py (library only).
 """
 
@@ -35,6 +35,7 @@ GRAVITY_SCRIPTS: tuple[str, ...] = (
     "hqvm_gravity_analysis_8.py",
     "hqvm_gravity_analysis_9.py",
     "hqvm_gravity_analysis_10.py",
+    "hqvm_gravity_analysis_11.py",
 )
 
 

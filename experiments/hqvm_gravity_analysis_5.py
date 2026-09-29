@@ -841,6 +841,26 @@ def section_full_einstein_tensor(s_vals: np.ndarray, u_vals: np.ndarray) -> None
         )
     print()
 
+    print("Step 3b: Ricci scalar for f = 1 - 2*psi (units r_g^{-2})")
+    print("  r_g^2 R = 2 psi'' + (8/s) psi' + (4/s^2) psi")
+    print(f"  {'s':>10} {'psi':>12} {'r_g^2 R':>14}")
+    print("  " + "-" * 40)
+    ricci_samples: list[float] = []
+    for idx in [len(s_vals) // 8, len(s_vals) // 4, len(s_vals) // 2, 3 * len(s_vals) // 4]:
+        s = float(s_vals[idx])
+        psi = float(u_vals[idx])
+        dpsi = float(dpsi_ds_analytic(s))
+        d2psi = float(
+            (dpsi_ds_analytic(s + ds_grid) - dpsi_ds_analytic(s - ds_grid))
+            / (2.0 * ds_grid)
+        )
+        r_sc = 2.0 * d2psi + (8.0 / s) * dpsi + (4.0 / (s * s)) * psi
+        ricci_samples.append(r_sc)
+        print(f"  {s:10.1f} {psi:12.6e} {r_sc:14.6e}")
+    ricci_nonzero = all(abs(v) > 1e-12 for v in ricci_samples)
+    print(f"  Ricci nonzero on exterior samples: {ricci_nonzero}")
+    print()
+
     print("Step 4: Stress-energy decomposition")
     print("  T_munu = T_m + T_G;  T_G^tt ~ (G/G0 - 1) * rho")
     print(f"  Weak field: T_G^tt/T_m^tt ~ dlnG/dpsi * psi ~ {dlnG_dpsi:.3f} * psi")
@@ -1049,7 +1069,8 @@ def section_EFE_closure(s_arr: np.ndarray, psi_arr: np.ndarray) -> None:
     print()
 
     print("Step 7: psi-field equation (vacuum exterior)")
-    print("  Point mass: R = 0, grad^2 psi = 0, dV/dpsi = 0 at equilibrium")
+    print("  Point mass: modified Gauss law holds; psi algebraically slaved.")
+    print("  Ricci scalar nonzero; supported by coupling-gradient anisotropic stress.")
     print()
 
     print("Step 8: Closure summary")

@@ -22,13 +22,34 @@ import math
 # Bit-width constants
 # ================================================================
 
+LAYER_BITS: int = 12
+FAMILY_MASK: int = 0x03
 LAYER_MASK_12: int = 0xFFF
 MASK_STATE24: int = 0xFFFFFF
+BYTE_COUNT: int = 256
+GAUGE_COUNT: int = 4
+UINT8_MASK: int = 0xFF
+UINT16_MASK: int = 0xFFFF
+UINT32_MASK: int = 0xFFFFFFFF
+UINT64_MASK: int = 0xFFFFFFFFFFFFFFFF
+MASK_CODE_SIZE: int = 64  # |C64| distinct 12-bit mask codewords
+SHELL_MAX: int = 6  # Hamming shells 0..6 over 6 chirality bits
+SHELL_COUNT: int = SHELL_MAX + 1  # 7
+SHELL_MIDPOINT: int = SHELL_COUNT >> 1
+COMPLEMENTARITY_SUM: int = LAYER_BITS  # horizon + ab distance
+SHELL_MAX_POPULATION: int = 1280  # max shell population over 2^12 x 2^12
+COMPLEMENT_MASK_12: int = LAYER_MASK_12
+DEPTH_CLOSURE: int = 4
+Q_G: float = 4.0 * math.pi
+SHADOW_PARTNER_MASK: int = 0xFE  # b ⊕ 0xFE shares the same Ω-permutation
+SHADOW_STATES: int = 128  # SO(3)/SU(2) 2-to-1 projection of 256 bytes
 
 # ================================================================
 # CGM bit masks (palindromic intron positions)
 # ================================================================
 
+L0_BIT_0: int = 0x01  # intron bit 0 (family / Left Identity)
+L0_BIT_7: int = 0x80  # intron bit 7 (family / Left Identity)
 L0_MASK: int = 0b10000001  # bits 0, 7: Left Identity (boundary)
 LI_MASK: int = 0b01000010  # bits 1, 6: Left Inverse
 FG_MASK: int = 0b00100100  # bits 2, 5: Forward Gyration

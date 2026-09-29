@@ -4,6 +4,28 @@ All notable changes to the CGM Experimental Framework will be documented in this
 
 ---
 
+## [1.3.9.8-Gravity] — 2026-09-25 to 2026-09-29
+
+The gravity analysis now carries a closed three-dimensional stress account through force, Virial balance, self-energy, and inertia. Force on a region is the flux of stress across its boundary, with Q_G the solid-angle measure of that surface. Gravity's field stress has Maxwell form with reversed source sign: energy density stays positive while the stress trace is an inward tension, so the field supplies its own binding. The Virial condition is bounded spatial spread. The integrated stress trace is the self-energy E_self = −Mc²/4, and the dressing M_obs = (4/5) M_bare is that tension counted as mass. Laue closure is the static form of the same second-moment identity; the classical 4/3 factor is the momentum of any self-field when closing stress is omitted, and with closure the inertial mass equals M_obs. Running G(ψ) leaves a strong-field residual in the force identity that vanishes in the weak field. Gravitoelectric and gravitomagnetic fields remain the Egress and Ingress readings of Balance Universal. G attenuation stays exclusive to the five STF shells; binding sits in the stress trace.
+
+### Revised
+
+- `docs/Findings/Analysis_Gravity.md` — Virial and stress in §4; gravitational field stress in §6.2; running-G residual with the exchange identity in §6.4; self-energy as integrated stress trace and the 4/3–4/5 account in §6.5–6.5.2; attenuation wording aligned across kernel and continuum sections
+
+### Added
+
+- `experiments/hqvm_gravity_analysis_11.py` — 3D force and stress identities: stress-trace signs, constant-G Gauss bridge, running-G residual, exterior integrals, dressing, Laue/Virial mass account, strong-field virial correction
+- Runner entry for analysis_11 in `experiments/hqvm_gravity_runner.py`
+
+### Results
+
+- Pointwise u + tr t = 0; ∫ tr t dV = E_self = −Mc²/4; M_obs / M_bare = 4/5
+- With Laue closure, inertial mass = 4/5 M_bare; with binding omitted, 11/15 M_bare (gravitational form of the 4/3 error)
+- Exterior W_res ≈ −0.145 U for the running-G virial correction; weak-field limit unaffected
+- Metric identity G_rr = −G_tt / f² confirmed for f = 1 − 2ψ
+
+---
+
 ## [1.3.9.7-CGM_Genomics] — 2026-08-25 to 2026-08-27
 
 Genomic structure is read as a scale-recursive realization of the hQVM carrier. A nucleotide maps to a two-bit alphabet element, a codon to a state of the sixty-four-element constitutional horizon, an overlapping four-mer to one byte instruction and de Bruijn edge, and an ordered codon pair to a point of the 4096-state carrier Omega. The genetic code is a quotient of codon space whose synonymous fibers retain individuality beneath a shared translated meaning. Sense-neutral one-base variation spans the four-dimensional outer plane, while semantic identity is protected by the two-dimensional BU fold at the middle codon base, independently confirmed by amino-acid hydropathy and by tRNA identity elements concentrating on the anticodon. Stop and serine supply the two independent generators that complete the fold plane: stop as the oriented temporal boundary, serine as the fold-fixed semantic bridge, matched at both ends of the synthetase recognition spectrum by the anticodon-blind seryl-tRNA synthetase.

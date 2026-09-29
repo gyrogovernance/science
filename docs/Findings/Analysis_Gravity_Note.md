@@ -83,9 +83,9 @@ Balance Ingress (BU-In) requires memory reconstruction from the closed state:
 S → (□B → ([R]S ↔ S ∧ ¬([L]S ↔ S) ∧ ¬□E ∧ ¬□¬E))
 ```
 
-The consequent states that once balance holds, the closed configuration retains the original chirality and both non-absolute lemmas. Ingress represents the centripetal binding that reconstructs the original context without erasing structural distinctions. Memory is encoded as the holonomy phase defect of bounded vibrational motion at the 2.07% aperture amplitude.
+The consequent states that once balance holds, the closed configuration retains the original chirality and both non-absolute conditions. Ingress represents the centripetal binding that reconstructs the original context without erasing structural distinctions. Memory is encoded as the holonomy phase defect of bounded vibrational motion at the 2.07% aperture amplitude.
 
-The dual nature of balance is the resulting state of the two lemmas. Their operational displacement cost manifests as gravitational attraction. Mass represents the accumulated memory of this balance. In the relativistic limit, this structure maps directly to the gravitoelectric and gravitomagnetic fields [2].
+The dual nature of balance is the resulting state of the conditions of an operational displacement cost manifesting as gravitational attraction. Mass represents the accumulated memory of this balance. In the relativistic limit, this structure maps directly to the gravitoelectric and gravitomagnetic fields [2].
 
 Composing displacements in a curved geometry yields a non-associative operation, which gyrogroup algebra [5, 6] corrects through the gyration operator. Accumulated gyration manifests as rotational structure in the continuous physical limit. Angular momentum is the physical expression of this conserved gyration, preserving directional distinction and ancestry through translation.
 
@@ -115,7 +115,7 @@ where each φᵢ is one quarter of the spinorial cycle. Four phases are the mini
 
 **2.2. The Dynamic Payload and Spatial Generators**
 
-The lemmas UNA and ONA generate the physical degrees of freedom. UNA produces 3 rotational degrees and ONA adds 3 translational degrees, yielding the SE(3) algebra of 6 generators. In computation, 6 independent modes of mutation require 6 bits of dynamic control.
+The conditions of UNA and ONA generate the physical degrees of freedom. UNA produces 3 rotational degrees and ONA adds 3 translational degrees, yielding the SE(3) algebra of 6 generators. In computation, 6 independent modes of mutation require 6 bits of dynamic control.
 
 ```text
 ΔS = Σᵢ₌₁⁶ μᵢ · eᵢ   (Mutation over 6 discrete basis vectors)
@@ -293,7 +293,7 @@ Electromagnetic and gravitational couplings share the aperture geometry, produci
 α₀ × ζ = ρ⁴ / (π √3)   ≈ 0.169025926127
 ```
 
-where ζ is the gravitational aperture parameter and ρ is the closure ratio. The aperture parameter m_a cancels entirely. This identity binds the electromagnetic and gravitational couplings at the kernel level. Independent measurements of α and G that violate this product falsify the framework.
+where ζ is the gravitational aperture parameter and ρ is the closure ratio. The aperture parameter m_a cancels entirely. This identity binds the electromagnetic and gravitational couplings at the kernel level. Independent measurements of α₀ and G that disagree with this product constrain that shared-aperture identity.
 
 ## 4. The Gravitational Coupling and Falsifiable Signatures
 
@@ -363,10 +363,10 @@ E_self = −Mc²/4   (Finite self-energy replacing the divergent Newtonian integ
 where M is the observable mass and c is the speed of light. Observable mass is exactly 80 percent of bare mass, with 20 percent bound into the gravitational field. Finally, the electromagnetic and gravitational couplings share the aperture geometry, yielding the constant product identity.
 
 ```text
-α₀ × ζ = ρ⁴ / (π √3)   (Cross-coupling falsification threshold)
+α₀ × ζ = ρ⁴ / (π √3)   (Cross-coupling product test)
 ```
 
-where α₀ is the base electromagnetic coupling and ζ is the gravitational aperture parameter. Independent measurements of α and G that violate this product falsify the framework. The kernel-derived structure thus provides a complete chain from axioms to combinatorial invariants to the gravitational coupling and its specific observational signatures.
+where α₀ is the base electromagnetic coupling and ζ is the gravitational aperture parameter. Independent measurements of α₀ and G that disagree with this product constrain that shared-aperture identity. The kernel-derived structure thus provides a complete chain from axioms to combinatorial invariants to the gravitational coupling and its specific observational signatures.
 
 ## 5. Conclusion
 
