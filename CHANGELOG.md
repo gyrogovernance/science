@@ -4,7 +4,7 @@ All notable changes to the CGM Experimental Framework will be documented in this
 
 ---
 
-## [1.3.9.8-Gravity] — 2026-09-25 to 2026-09-29
+## [1.3.9.8-Gravity] — 2026-09-25 to 2026-10-01
 
 The gravity analysis now carries a closed three-dimensional stress account through force, Virial balance, self-energy, and inertia. Force on a region is the flux of stress across its boundary, with Q_G the solid-angle measure of that surface. Gravity's field stress has Maxwell form with reversed source sign: energy density stays positive while the stress trace is an inward tension, so the field supplies its own binding. The Virial condition is bounded spatial spread. The integrated stress trace is the self-energy E_self = −Mc²/4, and the dressing M_obs = (4/5) M_bare is that tension counted as mass. Laue closure is the static form of the same second-moment identity; the classical 4/3 factor is the momentum of any self-field when closing stress is omitted, and with closure the inertial mass equals M_obs. Running G(ψ) leaves a strong-field residual in the force identity that vanishes in the weak field. Gravitoelectric and gravitomagnetic fields remain the Egress and Ingress readings of Balance Universal. G attenuation stays exclusive to the five STF shells; binding sits in the stress trace.
 

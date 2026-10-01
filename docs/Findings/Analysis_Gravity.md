@@ -4,33 +4,39 @@
 
 ## 1. Introduction
 
-Field equations for gravity are accurate, yet three foundational inputs enter as assumptions: the rest frame, the dimensionality of space, and the numerical value of the gravitational coupling constant. In Newtonian gravity, the 4π factor in the field law is a direct consequence of enclosing a mass in three spatial dimensions, yet the origin of those three dimensions remains unexplained [1]. In general relativity, the coupling κ = 8πG/c⁴ is fixed by requiring the Newtonian limit, and G remains an externally measured parameter [4]. Similar dependence on unexplained prior assumptions occurs in Nordström's scalar theory [3], gravitoelectromagnetism [2], and linearized spin-2 formulations [5].
+Newtonian gravity and general relativity supply accurate field equations while leaving three structural inputs unexplained. The factor 4π in the Newtonian source law is the solid angle of Euclidean three-space, yet the requirement that space have exactly three dimensions is not derived from that field theory [1]. In general relativity the Einstein coupling κ = 8πG/c⁴ is fixed by matching the Newtonian limit, so Newton's constant G remains an externally measured parameter [4]. The same pattern appears in Nordström's scalar theory [3], gravitoelectromagnetism [2], and linearized spin-2 formulations [5]: the dynamical equations are complete only after those inputs are supplied independently of the theory.
 
-The Common Governance Model (CGM) is built from a single axiom: reality is organized by a common capacity for freedom. Under the conditions for that freedom to manifest, the observable features of spacetime and information are fixed. Physical conservation and informational coherence are two readings of one underlying order, the Preservation of Ancestry. That preservation proceeds as a strict operational sequence through the four stages CS, UNA, ONA, and BU. Gravitational coupling strength, dimensional profile, and causal structure follow from completion of this cycle.
+This manuscript derives those inputs in the Common Governance Model (CGM). CGM is a propositional modal axiomatization whose foundational conditions are Common Source (CS), Unity-Non-Absolute (UNA), Opposition-Non-Absolute (ONA), and the dual Balance Universal propositions BU-Egress and BU-Ingress [14]. From that system the analysis obtains the gravitational angular quantum Q_G = 4π, the three-dimensional spatial realization with six mechanical degrees of freedom, a discrete Gauss law that fixes the dimensionless kernel coupling G_kernel = π/6, and a continuum gravitational theory with position-dependent coupling G(ψ) whose weak-field limit lies a few parts per million from the CODATA value of G.
 
-The Holonomic Quantum Virtual Machine kernel (hQVM) is the finite realization of that sequence. Its bit widths, transition rule, and combinatorial invariants follow from the degree-of-freedom progression and the depth-four closure conditions. A continuous field theory is built on those invariants, and the physical constants are fixed through them by the closure structure.
+The Holonomic Quantum Virtual Machine (hQVM) is the algorithm that realizes the same conditions on a finite 4096-state carrier. Its theorems supply the exact combinatorial invariants used in the continuum construction. The sections that follow take those invariants as fixed and develop the gravitational field equations, self-energy, mass dressing, and observational consequences.
 
 Results of this analysis:
 
-*   The four-stage sequence CS → UNA → ONA → BU carries an explicit degree-of-freedom ladder (1 → 3 → 6) that fixes the 8-bit instruction, the 12-bit oriented face, and the 24-bit carrier before any continuum coupling is derived.
-*   The angular invariant **Q_G = 4π** is the quantum of gravity invariant, the complete angular normalization of coherent measurement under the compact rotational realization SU(2)/U(1) ≅ S². Three-dimensional space appears as the continuous rotational realization of that quantum. Quantization of the continuous sphere proceeds by discrete operational passes through the aperture m_a.
-*   The Virial condition **2T + V = 0** holds as a structural consequence of ancestry preservation. Under coherent closure, net displacement is zero every cycle, verified by the kernel invariant D = 24 across all 64 mass configurations. Under closure the rest frame is a dynamical condition, so the rest energy relation E = mc² follows as an entailment.
-*   In the hQVM kernel the modal axioms become a finite integer algebra with the discrete Gauss law **G_kernel = Q_G/D = π/6**, in which Q_G enters as the flux quantum through any closed surface.
-*   The position-dependent coupling **G(ψ) = G0 exp(g1ψ)** with g1 = −0.6456 follows from three independent premises: optical conjugacy E_UV E_IR = E_CS v/(4π²), the Δ ruler, and symmetric trace-free attenuation across the five bulk shells. With the electroweak scale v as the single energy anchor, the weak-field G lies about **+2.99 ppm** from the CODATA reference value.
-*   The point-mass exterior has the analytic solution **ψ(s) = −(1/g₁) ln(1 − g₁/s)** with effective metric f = 1 − 2ψ. The horizon sits at ψ = 1/2, s_h ≈ 1.695 r_g (15.3% inward of Schwarzschild), and the photon sphere at s_ph ≈ 2.586 r_g gives a shadow area 80% of the GR Schwarzschild prediction.
-*   The **self-energy E_self = −Mc²/4** is finite because the position-dependent coupling regulates the field geometrically. The integrated gravitational stress trace equals that self-energy, and the same tension enters the rest mass through the dressing identity **M_obs = (4/5) M_bare**. The classical 4/3 factor appears whenever the momentum of a self-field is computed without its closing stress. Laue closure coincides with the static Virial identity, and once it is included the inertial mass equals M_obs.
-*   Electromagnetic and gravitational couplings share the aperture geometry. The electromagnetic coupling admits the equivalent forms **α₀ = δ_BU⁴/m_a = ρ⁴/(2 Q_G)^{3/2}**, and the shared-aperture product **α₀ ζ = ρ⁴/(π √3)** follows from the same pair (Q_G, ρ). Under the antimatter involution, gravitoelectric invariants are even, so antimatter has positive gravitational mass identical to matter, while gravitomagnetic invariants are odd, with a sign-flipped spin coupling at order ψ².
-*   Causality proceeds as a **four-stage operational cycle** (CS, UNA, ONA, BU). General covariance corresponds to the Egress reading of Balance Universal and equivalence to the Ingress reading. Light propagates at the common advance rate of reconstructible spatial displacement under that cycle.
-*   Schrödinger evolution describes change within an established causal ordering, and at Balance Universal that ordering closes into a reconstructible measurement record. The chirality register obeys a finite Weyl relation with support uncertainty |supp Ψ| · |supp Ψ̂| ≥ 64. The aperture identity Q_G m_a2 = 1/2 fixes the geometric normalization of that conjugate measurement cell.
-*   Kernel curvature from byte commutator loops has the same binomial spectrum as the seven-shell state decomposition. The plaquette defect histogram over all 256² byte pairs is exactly 1024 x C(6,k). Summing the defect popcounts reproduces the displacement invariant D = 24 as a plaquette census identity. The Refractive Depth τ_G equals an explicit Regge-style curvature sum on Ω, matching the closed form to relative precision 3.7 × 10⁻¹⁶.
+*   The modal conditions fix three spatial dimensions and six mechanical degrees of freedom. The finite algorithm that realizes those conditions supplies a discrete Gauss law whose dimensionless coupling is π/6, with the angular factor 4π as the flux quantum through any closed surface.
+*   With the electroweak scale as the single dimensional energy anchor, that discrete law predicts Newton's constant to within about three parts per million of the CODATA reference. The fractional offset in G is the transmission image of the same residual in refractive depth, one comparison reported once as coupling and once as depth.
+*   The continuum theory has a position-dependent gravitational coupling, an exact point-mass exterior, and an effective metric of the form f = 1 − 2ψ. The horizon lies about 15% inward of the Schwarzschild radius; the predicted shadow area is 80% of the GR value. Weak-field solar-system tests recover general relativity at part-per-billion precision.
+*   Gravitational self-energy is finite: E_self = −Mc²/4. Observable mass is four fifths of bare mass. Force is the flux of stress across a closed boundary; gravity's field stress is an inward tension at positive energy density, so the field supplies its own binding. The classical 4/3 inertial factor is incomplete stress accounting; with Laue closure (the static Virial identity) the inertial mass equals the dressed mass.
+*   Antimatter has the same positive gravitational mass as matter. Its gravitomagnetic spin coupling has the opposite sign, with magnitude set by the same anisotropy ratio that fixes the angular structure of gravitational radiation.
+*   General covariance and equivalence are the two readings of depth-four balance: forward closure of the observable configuration, and reconstructive recovery of its ancestry. Light is the common advance rate of reconstructible spatial displacement under that cycle.
 
-Supporting results appear in companion analyses, including the Mathematical Physics Framework archived at Zenodo [14]. Load-bearing derivations from those companions are reproduced in Appendices F through I so the gravitational argument can be evaluated from this manuscript. The full proof that only three spatial dimensions and six degrees of freedom satisfy the modal conditions is the companion analysis [15]. The byte formalism specification is the companion document [17].
+The numerical and continuum results above sit inside a smaller set of structural claims that distinguish this account from other programs seeking to derive G or to complete quantum gravity.
 
-Every numerical claim in this manuscript comes from a deterministic computation over the finite kernel, with no fitted parameters beyond the single electroweak energy anchor. The invariants D = 24, Q_G = 4π, and G_kernel = π/6 are integer or closed-form quantities that can be recomputed directly from the transition rule.
+Couplings that standard physics treats as independent inputs appear here as positions on one logarithmic energy ladder. The tick spacing of that ladder is the residual opening of depth-four closure, Δ = 1 − δ_BU/m_a ≈ 0.0207, itself a closed-form geometric invariant from the aperture geometry. Newton's G, the base electromagnetic coupling, and the compact-geometry mass placements occupy positions on that same ladder. There is no free dimensionless content. The only measured input is one dimensional energy anchor, the electroweak scale v.
+
+The gravitational depth coordinate ψ that enters the metric and the running of G is fixed by the algebraic constraint ψ = |Φ|/Φ_Planck and inherits the metric without independent dynamics. The same coordinate marks the renormalization scale on the ladder, the optical depth in the refractive reading of the vacuum, and the clock used for the inflationary limit. Gravitational potential depth, energy scale, absorption depth, and cosmological e-fold count are therefore one non-propagating coordinate under four readings.
+
+Because the coupling weakens as depth increases, the dimensionless gravitational coupling flows toward zero in the ultraviolet. That is asymptotic freedom for gravity. Asymptotic safety expects a nonzero ultraviolet fixed point; the present transmission law predicts a vanishing one, with a definite logarithmic slope fixed by the accumulated refractive depth between the electroweak and Planck anchors.
+
+The same geometric shut-off does three jobs usually assigned to separate mechanisms. It keeps the gravitational self-energy finite, it removes the ultraviolet divergence that a constant-G theory would renormalize, and it identifies gravity with the two-pass holonomy closure of the operational cycle.
+
+A further empirical lead is qualitative but sharp. Laboratory determinations of G disagree beyond their stated uncertainties. Under the shell structure of the finite algorithm, different apparatus geometries preferentially weight different radial shells of the state space, so the scatter is predicted as physical path-dependence among experimental geometries. A method-to-shell projection map would turn that lead into a quantitative pattern test.
+
+Supporting results appear in companion analyses within the Common Governance Model repository [14]. Load-bearing derivations from those companions are reproduced in Appendices F through I so the gravitational argument can be evaluated from this manuscript. The full proof that only three spatial dimensions and six degrees of freedom satisfy the modal conditions is the companion analysis [15]. The byte formalism specification is the companion document [17].
+
+Every numerical claim in this manuscript comes from a deterministic computation over the finite kernel, with no fitted parameters beyond the single electroweak energy anchor. The angular quantum 4π, the displacement invariant 24, and the dimensionless coupling π/6 are integer or closed-form quantities recomputed from the transition rule.
 
 Several research programs have sought to derive the gravitational coupling from principles. Causal set theory reconstructs spacetime from a discrete partial order with no specific value for G [35]. Loop quantum gravity and spin-foam programs build geometry from spin networks and area or volume operators, again with G unfixed [44, 45]. Entropic gravity derives field equations from thermodynamics on holographic screens [36], while Sakharov's induced gravity treats the gravitational action as vacuum elasticity arising from quantum fluctuations [37]. Dirac's large-numbers program relates G to the proton-to-Planck mass ratio through electromagnetic coupling correlations [38], and Veneziano amplitude approaches connect the coupling to analytic properties of scattering amplitudes [39]. Here G is fixed through a discrete Gauss law applied to the shell displacement of a finite operational cycle. The exact dimensionless ratio π/6 normalizes the continuum theory.
 
-### 1.1 Units
 Throughout this manuscript, natural units c = ℏ = 1 are used except where SI is explicitly noted in observational predictions.
 
 ## 2. Foundations
@@ -158,7 +164,7 @@ S → (□B → ([R]S ↔ S ∧ ¬([L]S ↔ S) ∧ ¬□E ∧ ¬□¬E))
 
 The depth-four state preserves the full operational history, including the original chirality, rotational variety, and translational expansion. Memory is encoded as the holonomy phase defect of the vibrational oscillation at BU. Ingress corresponds to the centripetal binding through which the original context is reconstructed and structural distinctions are retained.
 
-#### 2.4.3 Measurement and the Two Orientations of Time
+#### 2.4.3 Measurement
 
 Measurement is the joint completion of Balance Egress and Balance Ingress: depth-four closure of the observable configuration and reconstruction of the ancestry that makes the closed result a readable record. Under BU-Egress the four-step commutator closes. Under BU-Ingress the earlier CS, UNA, and ONA conditions remain recoverable from that closed state. The aperture measures the residual amplitude between these two readings of closure.
 
@@ -202,7 +208,7 @@ m_a = 1 / √(2 Q_G)
 
 (2π)_L and (2π)_R denote the angular coverage contributed by the left and right transition directions. Each contributes 2π because a full cycle in either direction covers one complete angular revolution. The last line solves the bridge identity for the aperture, which equals the inverse square root of twice the gravitational quantum.
 
-The continuous 4π sphere therefore resolves into a half-integer quantum pass, reflecting the SU(2) double cover of the rotational degrees of freedom. In this sense Q_G quantizes gravitational angular measure. With δ_BU = 4 · arctan(k(π/4) · k(m_a)), the closure ratio ρ = δ_BU/m_a and the aperture gap Δ = 1 − ρ measure how the BU dual-pole loop angle sits relative to the aperture m_a (Appendix G). Numerically, m_a ≈ 0.199471140201, ρ ≈ 0.979300454497, and Δ ≈ 0.020699545503.
+The continuous 4π sphere therefore resolves into a half-integer quantum pass, reflecting the SU(2) double cover of the rotational degrees of freedom. In this sense Q_G quantizes gravitational angular measure.
 
 The angular thresholds provide the geometric reading of the four-stage sequence:
 
@@ -218,6 +224,34 @@ The threshold values satisfy the zero-defect gyrotriangle relation:
 ```text
 δ = π − (π/2 + π/4 + π/4) = 0
 ```
+
+### 3.1 Frame Transport and the Dual-Pole Loop
+
+A frame carried around a closed path in the space of relativistic velocities returns rotated by an angle equal to the hyperbolic area the path encloses. Relativistic kinematics records this rotation under three standard names. Thomas precession supplies the factor of one half in atomic spin-orbit coupling [58]. The Wigner rotation accompanies the composition of two non-collinear Lorentz boosts [59]. Geodetic precession describes the same rotation for a gyroscope carried through the field of a mass. All three measure one angle of frame rotation per closed cycle of motion. The companion analyses on holonomy and precession place the CGM thresholds in that velocity space and compute the resulting angles in full [33, 34].
+
+The three payload thresholds provide three orthogonal velocities: u_p = 1/√2 along the first axis, o_p = π/4 along the second, and the two Balance poles at ±m_a along the third. Reading a threshold as an Einstein speed β in units of c, the Poincaré half-rapidity radius follows from the rapidity η = atanh(β):
+
+```text
+k(β) = β / (1 + √(1 − β²)) = tanh(η / 2)
+```
+
+The dual-pole loop follows the path ONA → BU+ → BU− → ONA, from the depth-two boundary out to one Balance pole, across to the opposite pole, and back. The crossing between the two collinear poles leaves no rotation. Each of the two remaining corners composes two perpendicular boosts of magnitude π/4 and m_a. A right-angle composition of boosts rotates the frame by the Wigner corner angle
+
+```text
+ω = 2 · arctan( k(π/4) · k(m_a) )
+```
+
+The two corners share one axis and add, so the loop rotates the frame by the dual-pole loop angle
+
+```text
+δ_BU = 2 ω = 4 · arctan( k(π/4) · k(m_a) ) ≈ 0.195342178258 rad ≈ 11.19°
+```
+
+with k(π/4) ≈ 0.485116 and k(m_a) ≈ 0.100748. The opposition threshold π/4 and the Balance amplitude m_a fix this angle with no further freedom. The closure ratio ρ = δ_BU/m_a and the aperture gap Δ = 1 − ρ then follow as definitions. Numerically, m_a ≈ 0.199471140201, ρ ≈ 0.979300454497, and Δ ≈ 0.020699545503. Appendix G collects these constants.
+
+This angle is the curvature unit of the discrete manifold. Continuum preservation of ancestry under displacement identifies the dual-pole rotation with curvature, so each plaquette of the finite carrier carries δ_BU as its Regge deficit [52]. Section 4 defines the plaquettes and shells; Section 5 sums the deficit into the refractive depth that sets the Newtonian coupling.
+
+The magnitude of the rotation and its direction separate. The angle δ_BU depends only on the Balance amplitude and the opposition threshold. The fuller traversal UNA → ONA → BU+ → BU− → ONA → UNA preserves that angle while rotating its axis, through the conjugation R_pal = A⁻¹ R_BU A with A the UNA-ONA gyration [33, 34]. The coupling strength is therefore a single number fixed by the balance geometry, while the direction of the curvature follows the surrounding configuration.
 
 The aperture sets the geometric scale of BU closure, and its gap Δ measures the residual opening through which the closed configuration admits measurement.
 
@@ -254,7 +288,7 @@ The quantum of gravity invariant appears in the field equation for a point sourc
 
 The Laplacian (∇²) measures how a field spreads outward from a source, and the delta function (δ³) isolates the source to a single point. The factor 4π on the right-hand side is the solid angle of the same sphere, since complete angular coverage of three-dimensional space requires 4π steradians. Standard physics takes that factor from pre-existing spatial geometry, whereas under the closure conditions it coincides with the quantum of gravity invariant Q_G = 4π.
 
-### 3.1 Gravitational Causality
+### 3.2 Gravitational Causality
 
 Under the same definition, causality takes the form of a strict operational sequence. Operational coherence against dispersion follows that sequence, whose physical structure is the four-stage cycle of ancestry preservation.
 
@@ -290,7 +324,7 @@ Under this account Newton's three laws express a single divergence structure. Pe
 
 The foundations fix the degree-of-freedom progression and the depth-four closure conditions. The aperture geometry fixes the quantum of gravity and the shared electromagnetic-gravitational product identity. What remains is combinatorial normalization, which requires a finite realization with exact numerical invariants for the continuum field equations. The Holonomic Quantum Virtual Machine kernel provides that realization. Its 8-bit instruction, 24-bit carrier, and transition rule follow from the foundations already stated. Each input byte maps to a reproducible state transition on the carrier, and the continuum field equations emerge as the limit of this discrete substrate.
 
-### 4.0 Discrete Differential Geometry Dictionary
+### 4.0 Discrete Differential Geometry
 
 The discrete curvature objects used in the Regge-action construction and the field theory are defined here once, with their notation.
 
@@ -316,7 +350,7 @@ To convert defect magnitude to an angle scale, define the plaquette deficit angl
 alpha(d) = (popcount(d) / 6) x delta_BU
 ```
 
-Here delta_BU is the BU dual-pole loop angle fixed in Appendix G, which sets the curvature unit.
+Here delta_BU is the BU dual-pole loop angle derived in Section 3.1 and collected in Appendix G, which sets the curvature unit.
 
 A Regge action is a weighted sum of deficit angles. In this manuscript the weight comes from the symmetric trace-free (STF) sector of the shell-conditioned stress σ^{ij} = p δ^{ij} + π^{ij} introduced with the causal sequence and formalized in Appendix D. The horizons have π = 0 and therefore carry zero STF weight, so only shells 1 through 5 contribute to the gravitational attenuation τ_G.
 
@@ -610,7 +644,13 @@ Here |Ω| = 4096, Δ = 1 − ρ, and ρ is the closure ratio of the aperture geo
 
 with c₄ fixed by two independent routes (Appendix C.4). τ_trace lives in the monopole / isotropic-pressure sector and does not enter the STF attenuation exponent that normalizes G. The correction orders in Δ match the Baker-Campbell-Hausdorff (BCH) commutator hierarchy for composed transports. After projection into the Z2 holonomy sector, only the even commutator orders through Δ² contribute to τ_G. Under the Z2 involution of the holonomy cycle, odd-order corrections in Δ are absent. The order-4 coefficient c₄ records the soft breaking of this Z2 symmetry by the isotropic pressure component of the stress tensor: the monopole contribution to the mass-energy stress budget that the five STF components miss. That monopole term does not source gravitational attenuation.
 
-Numerical evaluation gives τ_G ≈ 76.237913574 and a weak-field residual of about +2.99 ppm in G relative to the reference measurement (τ residual versus τ_required ≈ −2.99 × 10⁻⁶). The experimental uncertainty on G in CODATA 2018 is approximately 22 ppm, so the residual sits well inside the metrological uncertainty. A decisive test requires substantially improved G measurements or an independent observable that constrains the same τ_G structure. Because the prediction equals G_kernel exp(−τ_G)/v², a fractional change in τ maps directly to the same fractional change in G with opposite sign. The prediction is fixed once Δ and ρ are fixed by the closed-form loop angle.
+Numerical evaluation gives τ_G ≈ 76.237913574. With G₀ = G_kernel exp(−τ_G)/v², the fractional offset of the predicted weak-field coupling from the reference measurement is the transmission image of the depth residual:
+
+```text
+δG/G = −(τ_G − τ_required)
+```
+
+Here τ_required is the depth that would reproduce the reference G at the same v and G_kernel. The evaluation yields τ_G − τ_required ≈ −2.99 × 10⁻⁶ and therefore δG/G ≈ +2.99 ppm: one residual, reported as depth or as coupling. The CODATA 2018 uncertainty on G is approximately 22 ppm, so the residual sits well inside metrological uncertainty. A decisive test requires substantially improved G measurements or an independent observable that constrains the same τ_G structure. The prediction is fixed once Δ and ρ are fixed by the closed-form loop angle.
 
 ### 5.4 The Effective Metric and Einstein Equations
 
@@ -729,7 +769,7 @@ Q_G → G_kernel → G(ψ) → f = 1 − 2ψ → ψ_h = 1/2 → E_self = −Mc²
 
 The quarter binding term is obtained by integrating the regulated field from the horizon to infinity.
 
-#### 5.5.1 Stage-Mass Decomposition
+#### 5.5.1 Mass Decomposition
 
 The self-energy theorem is stated at the field-equation level in terms of the total bare mass M_bare. Each foundational condition has a mass-equivalent energy from the UV ladder, but the conditions have distinct categorical statuses. UNA and ONA are the lemmas for the six degrees of freedom. BU is the depth-four closure proposition for those degrees of freedom, with Egress and Ingress as dual spectral readings of the W₂ involution.
 
@@ -1196,7 +1236,7 @@ The transport measure τ_cycle/Δ = 7591/7392 and the anisotropy measure 5/99 (f
 Expanding the closed form τ_G = |Ω| Δ (1−Δ)⁵ (1−4(1−Δ)Δ²) as a polynomial in Δ produces a finite series through degree nine with coefficients c_n/|Ω| = [0, 1, −5, 6, 14, −55, 79, −60, 24, −4]. The series converges to the closed form exactly at machine precision.
 
 ### C.4 The c₄ Trace Scalar
-The isotropic-channel scalar τ_trace = |Ω| Δ ρ⁵ c₄ Δ⁴ with c₄ = −7/4 is fixed by two independent routes. Route A gives c₄ = −(1 + Tr(σ_iso)) = −7/4 from the isotropic stress trace. Route B gives c₄ = q_W from the closure charge on gyroscopic edge increments. The two routes agree. Route A is a second-moment statement about the payload bit distribution. Route B is an edge-increment statement about K4 gate composition. Both sit on the kernel and use different theorems about different objects. τ_trace belongs to the isotropic pressure / monopole sector. The STF coupling depth is τ_G = |Ω| Δ ρ⁵ (1 − 4ρΔ²), with residual versus τ_required about −2.99 × 10⁻⁶.
+The isotropic-channel scalar τ_trace = |Ω| Δ ρ⁵ c₄ Δ⁴ with c₄ = −7/4 is fixed by two independent routes. Route A gives c₄ = −(1 + Tr(σ_iso)) = −7/4 from the isotropic stress trace. Route B gives c₄ = q_W from the closure charge on gyroscopic edge increments. The two routes agree. Route A is a second-moment statement about the payload bit distribution. Route B is an edge-increment statement about K4 gate composition. Both sit on the kernel and use different theorems about different objects. τ_trace belongs to the isotropic pressure / monopole sector. The STF coupling depth is τ_G = |Ω| Δ ρ⁵ (1 − 4ρΔ²), with τ_G − τ_required ≈ −2.99 × 10⁻⁶. Under G ∝ exp(−τ) that depth residual is the same comparison as the +2.99 ppm weak-field offset of the coupling prediction.
 
 ### C.5 Cycle Count
 The number of Z2 holonomy cycles (8 bytes each) is N_cycles = |Ω| ρ⁵ f_K4 / (τ_cycle/Δ), where f_K4 = 1 − 4ρΔ². This evaluates to N_cycles ≈ 3586.52. The product N_cycles × τ_cycle = τ_G confirms exact agreement with the closed form.
@@ -1411,7 +1451,7 @@ The product α₀ ζ = ρ⁴/(π √3) is the gravitational coupling product tes
 | n = 3, SE(3) uniqueness | Sec 2.4.5, Sec 5.5 | Stated; proof in companion [15] |
 | Q_G, m_a, bridge identity | Sec 3 | Derived; App G |
 | Stage thresholds s_p, u_p, o_p, m_a | Sec 3 | Stated; App F |
-| ρ, Δ, δ_BU | Sec 3, 4, 5 | Defined; App G |
+| ρ, Δ, δ_BU | Sec 3.1, 4, 5 | Derived in Sec 3.1; App G; companions [33, 34] |
 | Optical conjugacy, Δ ruler | Sec 3, Sec 5.3 | Stated; App F |
 | α₀ and α₀ζ product identity | Sec 3, Sec 6.4 | Stated; App H |
 | α₀ = ρ⁴/(2 Q_G)^{3/2} | Sec 3, Sec 6.4, App H | Equivalent form |
@@ -1456,6 +1496,8 @@ The product α₀ ζ = ρ⁴/(π √3) is the gravitational coupling product tes
 [30] Weisberg, J. M. and Taylor, J. H. (2005). The relativistic binary pulsar B1913+16: Thirty years of observations and analysis. In Binary Radio Pulsars, 25-32. San Francisco: Astronomical Society of the Pacific.
 [31] The Event Horizon Telescope Collaboration (2019). First M87 Event Horizon Telescope results. I. The shadow of the supermassive black hole. Astrophysical Journal Letters, 875(1), L1.
 [32] The Event Horizon Telescope Collaboration (2022). First Sagittarius A* Event Horizon Telescope results. I. The shadow of the supermassive black hole in the center of the Milky Way. Astrophysical Journal Letters, 930(2), L12.
+[33] Korompilias, B. (2025). Path memory in the Common Governance Model: continuous structure and finite realization. Companion analysis (docs/Findings/Analysis_Holonomy.md).
+[34] Korompilias, B. (2025). Frame transport in the Common Governance Model: pairwise precession on stage geometry. Companion analysis (docs/Findings/Analysis_Precession.md).
 [35] Bombelli, L., Lee, J., Meyer, D. and Sorkin, R. D. (1987). Spacetime as a causal set. Physical Review Letters, 59(5), 521.
 [36] Verlinde, E. P. (2011). On the origin of gravity and the laws of Newton. Journal of High Energy Physics, 2011(4), 29.
 [37] Sakharov, A. D. (1968). Vacuum quantum fluctuations in curved space and the theory of gravitation. Soviet Physics Doklady, 12, 1040.
