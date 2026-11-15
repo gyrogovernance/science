@@ -1,0 +1,110 @@
+{
+  "analysis": "hqvm_kernel_analysis",
+  "details": {
+    "correspondence": "Exhaustive Python check, not a Lean proof of Python language semantics.",
+    "exhaustive_requested": true,
+    "frozen_sources": {
+      "gyroscopic/hQVM/__init__.py": "523322d525456148760ced6335a14dcc1f722fb29dc23ce2d93400345ad7ba58",
+      "gyroscopic/hQVM/api.py": "26804e6e1f59d0a8bb1815132f5d27a824e6c84f8cfc8813d0ba3b2653e0532b",
+      "gyroscopic/hQVM/constants.py": "1b93518a07566c253f8fbd249e6b21633936b628a2095916df4e813c700d4cc1",
+      "gyroscopic/hQVM/family.py": "0addf4a51eb9b625d7359c735867d41aea628cb7004a558a4571b0188a628d5d",
+      "gyroscopic/hQVM/kernel.py": "6a509ee33c2582ec2bd7c98a5477750dc44452d36eea1459d89a5e201fb2f587",
+      "gyroscopic/hQVM/sdk.py": "73736353f1316c8650fc011e2b89a8556585ec27bd38fff0583342bdbdce5bda"
+    },
+    "rest_chart": {
+      "u6": 0,
+      "v6": 63
+    },
+    "shells": [
+      64,
+      384,
+      960,
+      1280,
+      960,
+      384,
+      64
+    ]
+  },
+  "gates": [
+    {
+      "evidence": null,
+      "name": "256 directly extracted byte signatures",
+      "passed": true
+    },
+    {
+      "evidence": null,
+      "name": "q equals signature transport",
+      "passed": true
+    },
+    {
+      "evidence": null,
+      "name": "uniform four-byte q fibers",
+      "passed": true
+    },
+    {
+      "evidence": null,
+      "name": "128 two-byte signature fibers",
+      "passed": true
+    },
+    {
+      "evidence": null,
+      "name": "fold populations 16*C(4,k)",
+      "passed": true
+    },
+    {
+      "evidence": null,
+      "name": "Omega cardinality and unique carrier encodings",
+      "passed": true
+    },
+    {
+      "evidence": null,
+      "name": "shell populations from direct states",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "checked": 1048576,
+        "first_mismatches": []
+      },
+      "name": "carrier/chart/signature/inverse agreement over Omega x bytes",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "checked": 16384,
+        "mismatches": 0
+      },
+      "name": "production gate and extracted signature correspondence",
+      "passed": true
+    },
+    {
+      "evidence": null,
+      "name": "frozen source files unchanged during extraction",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "schema_version": 1,
+  "sources": {
+    "docs/CGM_Logic.md": "b803570f73902a464a34d2b8ddd31d4e5e1bb8a15ffd5d2b7fcacece9f09417a",
+    "docs/Findings/Analysis_3D_6DOF_Proof.md": "bd9a0b4dbef3c56ea751c5a85a28611f71453e2f6033d715ea2c201345e20630",
+    "docs/Findings/Analysis_Axiomatization.md": "c53ac661334b8a7667c4a3b7a53987498b6805af6ab68414a25042918a9ff2ae",
+    "docs/Findings/Analysis_CGM_Constants.md": "13a448680119c30d39253c576a98c79b6aeedbdf148d0911929dfd3c46b12b59",
+    "docs/Findings/Analysis_Hilbert_Space_Representation.md": "a865586341671f00e0f765df03e893a8a93fdd936036aa1ffbdf7c3a90283c8c",
+    "docs/Findings/Analysis_Holonomy.md": "a73bd5689ae05cb5a7e1d013b120be2c28e55fcd6bae4b1c888f11e95cd8af4f",
+    "experiments/cgm_3D_6DoF_analysis.py": "ebeca10baf7f86b283dd4ace315913ac84b1a1decce26545b45bb06a7786cddc",
+    "experiments/cgm_3D_6DoF_helpers.py": "a4181c24364cf51e423a4e47b461f6f3c842442caf8f8d76d023f2c9a78bc6c8",
+    "experiments/cgm_Hilbert_Space_analysis.py": "d33663660137399eb296a1d30aaa829d7ab652b2c04d8a75d36e392b7bc74b2e",
+    "experiments/cgm_axiomatization_analysis.py": "dbbe1df97f39792c9285c9bed7ea6e3605ddbe6b128893533ec0825ef9add20d",
+    "experiments/cgm_holonomy_analysis_1.py": "bda96359f2893d97ef0d8ce641b70e9d2dad1b16d4990e79c59b67d4f52270fd",
+    "experiments/cgm_holonomy_analysis_2.py": "290a1e9ebff773a0ee2fe1a0f8ed914712fbf9b4b36e9fe790b1a1ec89047049",
+    "experiments/cgm_holonomy_analysis_common.py": "ff70744257d011623a954e437b9a46d3e1231a5b131e1aa1069b2d32b662e36d",
+    "experiments/cgm_holonomy_analysis_results.txt": "11d6b81024d80f0676bed452c2128c5dd9917b1257dc65033cc10c1f544ada39",
+    "experiments/cgm_holonomy_analysis_run.py": "ac247b7ac27c63a4b4c3ce6a2dd0f0c663d1573e27b269f2c1f02ad240a1f2a9",
+    "experiments/cgm_pedigree_collapse_analysis_1.py": "0cfd007fe42cf3e2c21eee965ecd3ce00cb3198ca53a793829d97f68cd973d1e",
+    "experiments/cgm_pedigree_collapse_analysis_2.py": "4142369816484af19757e3112370b92b23ce0fda3c1039aa57b44420c969cec9",
+    "experiments/cgm_pedigree_collapse_analysis_common.py": "1d85adfce51555d99b4a7cb1a3c39a91bca002000dd522340ee4d9a4610fe685",
+    "experiments/cgm_pedigree_collapse_analysis_results.txt": "4d402cd06e6aab1dedc853fdf4112d154902e05f89e4fc4babf2fe92c6a8ad8e",
+    "experiments/cgm_pedigree_collapse_analysis_run.py": "365c80935c9644a46a359e6235aedd17092e8e142477037c6038090593fdc99c"
+  }
+}

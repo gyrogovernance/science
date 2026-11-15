@@ -186,13 +186,19 @@ class CGMThresholds:
         return self.theta_cs + self.theta_una + self.theta_ona
 
 
-def stage_angle_defect_euclid_mp(t: CGMThresholds) -> Any:
+def stage_angle_closure_mp(t: CGMThresholds) -> Any:
     """
-    Stage-angle closure defect:
+    Stage-angle closure (degenerate gyrotriangle, zero hyperbolic area):
       delta_stage = pi - (theta_CS + theta_UNA + theta_ONA)
-    Threshold-angle identity; distinct from Ungar gyrotriangle defect.
+    Constitutional threshold identity from the CGM defect formula. Distinct from
+    the positive Ungar gyrotriangle defects of payload Einstein-speed triangles.
     """
     return mp.pi - (t.theta_cs + t.theta_una + t.theta_ona)
+
+
+def stage_angle_defect_euclid_mp(t: CGMThresholds) -> Any:
+    """Deprecated alias for stage_angle_closure_mp."""
+    return stage_angle_closure_mp(t)
 
 
 # ---------------------------------------------------------------------

@@ -1,0 +1,434 @@
+{
+  "analysis": "cgm_axiomatization_analysis",
+  "details": {
+    "a1_a2_without_a5": {
+      "frame": {
+        "R_L": {
+          "0": [
+            1
+          ],
+          "1": [
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            2,
+            3
+          ],
+          "3": [
+            0
+          ]
+        },
+        "R_R": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            3
+          ],
+          "2": [
+            3
+          ],
+          "3": [
+            1
+          ]
+        },
+        "S": [
+          1,
+          3
+        ],
+        "worlds": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "negated": "A5",
+      "premises": [
+        "A1",
+        "A2"
+      ]
+    },
+    "cs_egress_without_ona": {
+      "frame": {
+        "R_L": {
+          "0": [
+            0,
+            3
+          ],
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "3": [
+            0,
+            2
+          ]
+        },
+        "R_R": {
+          "0": [
+            1,
+            3
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "3": [
+            3
+          ]
+        },
+        "S": [
+          1,
+          3
+        ],
+        "worlds": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "negated": "A3",
+      "premises": [
+        "A1",
+        "A4"
+      ]
+    },
+    "cs_without_una": {
+      "frame": {
+        "R_L": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            3
+          ],
+          "2": [
+            0
+          ],
+          "3": [
+            0
+          ]
+        },
+        "R_R": {
+          "0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "1": [
+            3
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            2
+          ]
+        },
+        "S": [
+          1,
+          2,
+          3
+        ],
+        "worlds": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "negated": "A2",
+      "premises": [
+        "A1"
+      ]
+    },
+    "egress_without_ingress": {
+      "frame": {
+        "R_L": {
+          "0": [
+            1,
+            2,
+            3
+          ],
+          "1": [
+            0,
+            2,
+            3
+          ],
+          "2": [
+            1
+          ],
+          "3": [
+            0
+          ]
+        },
+        "R_R": {
+          "0": [
+            0,
+            3
+          ],
+          "1": [
+            0,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            0
+          ]
+        },
+        "S": [
+          0,
+          2,
+          3
+        ],
+        "worlds": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "negated": "A5",
+      "premises": [
+        "A4"
+      ]
+    },
+    "full_system": {
+      "frame": {
+        "R_L": {
+          "0": [
+            1
+          ],
+          "1": [
+            0,
+            2
+          ],
+          "2": [
+            1
+          ]
+        },
+        "R_R": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            0,
+            2
+          ]
+        },
+        "S": [
+          1
+        ],
+        "worlds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "negated": null,
+      "premises": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    "pre_bu_without_egress": {
+      "frame": {
+        "R_L": {
+          "0": [
+            1
+          ],
+          "1": [
+            2,
+            3
+          ],
+          "2": [
+            0
+          ],
+          "3": [
+            0
+          ]
+        },
+        "R_R": {
+          "0": [
+            0
+          ],
+          "1": [
+            2
+          ],
+          "2": [
+            2
+          ],
+          "3": [
+            2,
+            3
+          ]
+        },
+        "S": [
+          2,
+          3
+        ],
+        "worlds": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "negated": "A4",
+      "premises": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "una_without_ona": {
+      "frame": {
+        "R_L": {
+          "0": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            1,
+            2,
+            3
+          ],
+          "2": [
+            1
+          ],
+          "3": [
+            0,
+            2,
+            3
+          ]
+        },
+        "R_R": {
+          "0": [
+            2,
+            3
+          ],
+          "1": [
+            0,
+            1,
+            2
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "S": [
+          0,
+          1,
+          2
+        ],
+        "worlds": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "negated": "A3",
+      "premises": [
+        "A2"
+      ]
+    }
+  },
+  "gates": [
+    {
+      "evidence": "sat",
+      "name": "explicit model: full_system",
+      "passed": true
+    },
+    {
+      "evidence": "sat",
+      "name": "explicit model: a1_a2_without_a5",
+      "passed": true
+    },
+    {
+      "evidence": "sat",
+      "name": "explicit model: pre_bu_without_egress",
+      "passed": true
+    },
+    {
+      "evidence": "sat",
+      "name": "explicit model: egress_without_ingress",
+      "passed": true
+    },
+    {
+      "evidence": "sat",
+      "name": "explicit model: cs_without_una",
+      "passed": true
+    },
+    {
+      "evidence": "sat",
+      "name": "explicit model: una_without_ona",
+      "passed": true
+    },
+    {
+      "evidence": "sat",
+      "name": "explicit model: cs_egress_without_ona",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "schema_version": 1,
+  "sources": {
+    "docs/CGM_Logic.md": "b803570f73902a464a34d2b8ddd31d4e5e1bb8a15ffd5d2b7fcacece9f09417a",
+    "docs/Findings/Analysis_3D_6DOF_Proof.md": "bd9a0b4dbef3c56ea751c5a85a28611f71453e2f6033d715ea2c201345e20630",
+    "docs/Findings/Analysis_Axiomatization.md": "c53ac661334b8a7667c4a3b7a53987498b6805af6ab68414a25042918a9ff2ae",
+    "docs/Findings/Analysis_CGM_Constants.md": "13a448680119c30d39253c576a98c79b6aeedbdf148d0911929dfd3c46b12b59",
+    "docs/Findings/Analysis_Hilbert_Space_Representation.md": "a865586341671f00e0f765df03e893a8a93fdd936036aa1ffbdf7c3a90283c8c",
+    "docs/Findings/Analysis_Holonomy.md": "a73bd5689ae05cb5a7e1d013b120be2c28e55fcd6bae4b1c888f11e95cd8af4f",
+    "experiments/cgm_3D_6DoF_analysis.py": "ebeca10baf7f86b283dd4ace315913ac84b1a1decce26545b45bb06a7786cddc",
+    "experiments/cgm_3D_6DoF_helpers.py": "a4181c24364cf51e423a4e47b461f6f3c842442caf8f8d76d023f2c9a78bc6c8",
+    "experiments/cgm_Hilbert_Space_analysis.py": "d33663660137399eb296a1d30aaa829d7ab652b2c04d8a75d36e392b7bc74b2e",
+    "experiments/cgm_axiomatization_analysis.py": "dbbe1df97f39792c9285c9bed7ea6e3605ddbe6b128893533ec0825ef9add20d",
+    "experiments/cgm_holonomy_analysis_1.py": "bda96359f2893d97ef0d8ce641b70e9d2dad1b16d4990e79c59b67d4f52270fd",
+    "experiments/cgm_holonomy_analysis_2.py": "290a1e9ebff773a0ee2fe1a0f8ed914712fbf9b4b36e9fe790b1a1ec89047049",
+    "experiments/cgm_holonomy_analysis_common.py": "ff70744257d011623a954e437b9a46d3e1231a5b131e1aa1069b2d32b662e36d",
+    "experiments/cgm_holonomy_analysis_results.txt": "11d6b81024d80f0676bed452c2128c5dd9917b1257dc65033cc10c1f544ada39",
+    "experiments/cgm_holonomy_analysis_run.py": "ac247b7ac27c63a4b4c3ce6a2dd0f0c663d1573e27b269f2c1f02ad240a1f2a9",
+    "experiments/cgm_pedigree_collapse_analysis_1.py": "0cfd007fe42cf3e2c21eee965ecd3ce00cb3198ca53a793829d97f68cd973d1e",
+    "experiments/cgm_pedigree_collapse_analysis_2.py": "4142369816484af19757e3112370b92b23ce0fda3c1039aa57b44420c969cec9",
+    "experiments/cgm_pedigree_collapse_analysis_common.py": "1d85adfce51555d99b4a7cb1a3c39a91bca002000dd522340ee4d9a4610fe685",
+    "experiments/cgm_pedigree_collapse_analysis_results.txt": "4d402cd06e6aab1dedc853fdf4112d154902e05f89e4fc4babf2fe92c6a8ad8e",
+    "experiments/cgm_pedigree_collapse_analysis_run.py": "365c80935c9644a46a359e6235aedd17092e8e142477037c6038090593fdc99c"
+  }
+}

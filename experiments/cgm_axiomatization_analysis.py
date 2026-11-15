@@ -892,7 +892,7 @@ def main() -> None:
     else:
         print("No S-generated frame found")
 
-    print("\n9. MINIMAL ENTAILING SUBSETS (atomic postulates)")
+    print("\n9. MINIMAL ENTAILING SUBSETS (atomic postulates; bounded frame size n=3)")
     for target in ["UNA", "ONA", "BU_EGRESS", "BU_INGRESS", "BU_DUAL"]:
         minimal = find_minimal_entailing_subsets(
             target,
@@ -901,6 +901,15 @@ def main() -> None:
             use_atomics=True,
         )
         print(f"{target}: {minimal}")
+
+    print("\n   Cardinality sensitivity for A1 + A2 ⊨ A5:")
+    a1_a2_a5_n3 = test_entailment_atomics(["A1", "A2"], "A5", n=3, timeout=30000)
+    a1_a2_a5_n4 = test_entailment_atomics(["A1", "A2"], "A5", n=4, timeout=30000)
+    print(f"   n=3: {a1_a2_a5_n3}")
+    print(f"   n=4: {a1_a2_a5_n4}")
+    if not a1_a2_a5_n3 or a1_a2_a5_n4:
+        raise AssertionError("Expected the A1+A2 to A5 result to depend on frame cardinality.")
+    print("   The n=3 bounded result does not establish unrestricted frame entailment.")
 
     print("\n10. NON-COMMUTATION WITNESS")
     non_comm = find_non_commutation_witness(n=4)

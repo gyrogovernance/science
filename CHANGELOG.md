@@ -4,6 +4,33 @@ All notable changes to the CGM Experimental Framework will be documented in this
 
 ---
 
+## [1.3.9.9-Lean_Program_and_Pedigree_Collapse] — 2026-10-08 to 2026-11-16
+
+Selected exact claims of the Common Governance Model now sit beside the Python experiments as machine-checked theorems. Lean does not replace the runnable certificates; it proves the finite and algebraic identities those certificates name, under an audited axiom set, and checks the exported model against the frozen Holonomic Quantum Virtual Machine. Chirality at the horizon means one travel direction keeps the observable focus and the other leaves it. The first non-absoluteness condition means that at the next depth the two travel orders are not forced equal everywhere. The memory side of universal balance means that a closed balanced loop can reconstruct those earlier conditions. On every three-site abstract model of the right kind, chirality and first non-absoluteness already imply that memory rule. On a four-site model they need not: the early pair can hold while memory fails, so ingress remains a real further condition of the axiomatization. The aperture gap that sets observation’s residual has a proved rational enclosure whose nearest integer tick is uniquely five and matches the frozen kernel constant. Holonomy path composition, inverses, and the dual-pole identities are theorems for the declared stage angles. The continuum Hilbert story is the cyclic orbit of a normalized seed under a declared isometry pair, and the usual first-order phase shortcut is not unitary. The Yang–Mills finite carrier is packaged with 4096 states and fifteen grade-2 channels, with any continuum transfer stated as an explicit hypothesis. Index and reproduce steps: `experiments_lean/README.md`. Program home: section 8.1.
+
+Pedigree collapse asks what ancestry preservation does when many lineages share that same finite carrier. Identity requires every reached state to remain traceable to one origin. Individuality requires distinct operations to remain distinguishable. The smallest oriented relation that can carry a directional distinction has three members: two contributors and one result. A pedigree is that relation iterated. On 4096 states the ancestral slots of a deep pedigree outnumber the carrier, so distinct histories must share ancestors. The mean time for two lineages to meet is exact, `16900096/4095` generations at full alphabet rank, and it splits into two transient classes with different expectations. Each meeting closes a loop whose route difference is a central translation, equally likely among sixty-four possibilities and nontrivial in 63 of 64 cases. Sixteen two-byte words end in every state. Exchanging the two parental roles is the face exchange of the carrier; together with those translations it forms a gyrogroup on the 4096 states whose gyration is the face exchange exactly when the two routes truly differ. That algebra is the microscopic source of the plaquettes whose residues already appear in holonomy and gravity. Public write-up: `docs/Findings/Analysis_Pedigree_Collapse.md`, with Python certificate and Lean module `cgm_pedigree_collapse_analysis.lean`.
+
+### Added
+
+- `experiments_lean/` — Lean formalization (proof modules, runner, claim checklist, README index)
+- `docs/CGM_Program.md` §8.1 — formal assurance in the Program
+- `docs/Findings/Analysis_Pedigree_Collapse.md`
+- `experiments/cgm_pedigree_collapse_analysis_{common,1,2,run}.py` and results certificate
+- `experiments_lean/cgm_pedigree_collapse_analysis.lean`
+
+### Revised
+
+- `docs/Findings/Analysis_Axiomatization.md` — frame-size scope of CS + UNA ⊨ BU-Ingress; four-world countermodel; Verification line
+
+### Results
+
+- Fifteen named Lean claims verified on the umbrella report
+- CS + UNA imply BU-Ingress on every three-site serial nonempty frame; a four-site frame satisfies CS + UNA and falsifies BU-Ingress
+- Aperture gap bounded; unique tick 5 matches the frozen kernel constant
+- Pedigree: exact meeting times; sixteen closing routes per start state; parental commutator is the central chirality difference; gyrogroup law on the carrier
+
+---
+
 ## [1.3.9.8-Gravity] — 2026-09-25 to 2026-10-01
 
 The gravity analysis now carries a closed three-dimensional stress account through force, Virial balance, self-energy, and inertia. Force on a region is the flux of stress across its boundary, with Q_G the solid-angle measure of that surface. Gravity's field stress has Maxwell form with reversed source sign: energy density stays positive while the stress trace is an inward tension, so the field supplies its own binding. The Virial condition is bounded spatial spread. The integrated stress trace is the self-energy E_self = −Mc²/4, and the dressing M_obs = (4/5) M_bare is that tension counted as mass. Laue closure is the static form of the same second-moment identity; the classical 4/3 factor is the momentum of any self-field when closing stress is omitted, and with closure the inertial mass equals M_obs. Running G(ψ) leaves a strong-field residual in the force identity that vanishes in the weak field. Gravitoelectric and gravitomagnetic fields remain the Egress and Ingress readings of Balance Universal. G attenuation stays exclusive to the five STF shells; binding sits in the stress trace.

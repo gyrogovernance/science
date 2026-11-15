@@ -1,0 +1,213 @@
+Descent and ancestry on the hQVM kernel
+Exact finite calculations and sampled parent-map experiments
+Parameters: seed=7, pair_trials=4000, horizon=20000, pedigree_trials=64, generations=24
+
+[1] Exact word counts, endpoint uncertainty and return probabilities
+depth | distinct | multiplicity min/max | H(endpoint) | H(word | endpoint) | P(return)
+    0 |        1 | 1/1 | -0.000000 | 0.000000 | 1
+    1 |      128 | 2/2 | 7.000000 | 1.000000 | 1/128
+    2 |     4096 | 16/16 | 12.000000 | 4.000000 | 1/4096
+    3 |     4096 | 4096/4096 | 12.000000 | 12.000000 | 1/4096
+    4 |     4096 | 1048576/1048576 | 12.000000 | 20.000000 | 1/4096
+    5 |     4096 | 268435456/268435456 | 12.000000 | 28.000000 | 1/4096
+    6 |     4096 | 68719476736/68719476736 | 12.000000 | 36.000000 | 1/4096
+    7 |     4096 | 17592186044416/17592186044416 | 12.000000 | 44.000000 | 1/4096
+    8 |     4096 | 4503599627370496/4503599627370496 | 12.000000 | 52.000000 | 1/4096
+Word histories have 256 choices per step. Binary parent histories have two choices per generation.
+For the full alphabet: H(endpoint)=7 bits at depth 1 and 12 bits at depth >=2. H(word|endpoint)=1 and 8*depth-12 bits respectively.
+Normalized discounted return sum, sum_(n>=1) (1/2)^n P^n(x,x): 33/8192 = 0.004028320
+
+[2] Exact affine carriers and first-meeting predictions
+r | bytes | |H| | |H intersect S(H)| | carrier | E[T] distinct starts
+0 |     4 |   2 |                   2 |       2 | 2 = 2.000000
+1 |     8 |   4 |                   2 |       8 | 64/7 = 9.142857
+2 |    16 |   8 |                   2 |      32 | 1088/31 = 35.096774
+3 |    32 |  16 |                   2 |     128 | 17152/127 = 135.055118
+4 |    64 |  32 |                   2 |     512 | 269312/511 = 527.029354
+5 |   128 |  64 |                   2 |    2048 | 4255744/2047 = 2079.015144
+6 |   256 | 128 |                   4 |    4096 | 16900096/4095 = 4127.007570
+K=H+S(H), N=|K|, M=|H|, J=|H intersect S(H)|, N=M^2/J.
+First-hit transient classes: C=S(H) minus zero; O=K minus S(H).
+Q=[[(J-1)/M, (M-J)/M], [J/M, (M-J)/M]].
+E[T|C]=N; E[T|O]=N+M/J. Mean for uniform distinct starts: N + (N-M)*M/((N-1)*J).
+One shared byte per generation sends the difference to S(difference); distinct full states remain distinct for every history.
+
+[3] Sampled first meetings under independently assigned parents
+Starts are uniform distinct pairs on each stated carrier.
+RMST is mean min(T,horizon); it includes every censored pair.
+r | trials | horizon | events | censored | RMST observed+/-SE/exact | tail observed/exact
+0 |    800 |      64 |    800 |        0 | 1.9363+/-0.0501/2.0000 | 0.000000/0.000000
+    hazards from step 1 onward: 0.500000000, 0.500000000; unrestricted exact mean 2.000000
+1 |    800 |      64 |    800 |        0 | 8.8450+/-0.2855/9.1374 | 0.000000/0.000594
+    hazards from step 1 onward: 0.107142857, 0.110000000; unrestricted exact mean 9.142857
+2 |    800 |     160 |    795 |        5 | 34.4663+/-1.1438/34.7531 | 0.006250/0.009794
+    hazards from step 1 onward: 0.028225806, 0.028526971; unrestricted exact mean 35.096774
+3 |    800 |     640 |    796 |        4 | 132.4100+/-4.4667/133.8943 | 0.005000/0.008595
+    hazards from step 1 onward: 0.007381890, 0.007405801; unrestricted exact mean 135.055118
+4 |    800 |    2560 |    792 |        8 | 541.0225+/-18.8098/522.9529 | 0.010000/0.007735
+    hazards from step 1 onward: 0.001895793, 0.001897479; unrestricted exact mean 527.029354
+5 |    800 |   10240 |    792 |        8 | 2094.3812+/-72.8847/2063.9399 | 0.010000/0.007251
+    hazards from step 1 onward: 0.000480887, 0.000480999; unrestricted exact mean 2079.015144
+6 |   4000 |   20000 |   3967 |       33 | 4084.8475+/-62.8813/4094.5934 | 0.008250/0.007854
+    hazards from step 1 onward: 0.000242292, 0.000242306; unrestricted exact mean 4127.007570
+For a shared parent map, both paths use the same parent after their first meeting. Independent walkers can subsequently separate.
+
+[4] State identity and equality of observations
+Uniform independent states: P(same state)=1/4096; P(same chirality)=1/64; P(same shell)=231/1024 = 924/4096.
+These collision probabilities refer to samples at one time. First-hit waiting times also depend on temporal correlations.
+First-meeting shell counts, conditional on a recorded meeting:
+  shell 0: count=77, observed=0.019410, uniform-carrier prediction=0.015625
+  shell 1: count=392, observed=0.098815, uniform-carrier prediction=0.093750
+  shell 2: count=928, observed=0.233930, uniform-carrier prediction=0.234375
+  shell 3: count=1221, observed=0.307789, uniform-carrier prediction=0.312500
+  shell 4: count=928, observed=0.233930, uniform-carrier prediction=0.234375
+  shell 5: count=358, observed=0.090245, uniform-carrier prediction=0.093750
+  shell 6: count=63, observed=0.015881, uniform-carrier prediction=0.015625
+Independent draws with shell weight lambda^k:
+Z(lambda)=64*(1+lambda)^6; C(lambda)=Z(lambda^2)/Z(lambda)^2.
+  lambda=0: Z=64, collision=0.015625000, effective states=64.000000
+  lambda=1/4: Z=15625/64, collision=0.001544804, effective states=647.331138
+  lambda=1/2: Z=729, collision=0.000459394, effective states=2176.782336
+  lambda=1: Z=4096, collision=0.000244141, effective states=4096.000000
+Thermal collision counts describe draws from the stated distribution; a dynamical return time also requires its transition rule.
+
+[5] Flat occupancy and two-parent pedigrees
+Each pedigree reuses both parents of a repeated ancestor within each generation. Parent assignments are resampled between generations.
+The uniform control samples both parents from the whole carrier. The kernel pedigree samples them through inverse byte transitions.
+g | slots | flat E[support] | kernel support/effective | uniform-parent support/effective | kernel/uniform entropy
+ 0 |                  1 | 1.000 | 1.000/1.000 | 1.000/1.000 | 0.000000/0.000000
+ 1 |                  2 | 2.000 | 2.000/2.000 | 2.000/2.000 | 1.000000/1.000000
+ 2 |                  4 | 3.999 | 4.000/4.000 | 4.000/4.000 | 2.000000/2.000000
+ 3 |                  8 | 7.993 | 7.984/7.975 | 8.000/8.000 | 2.996094/3.000000
+ 4 |                 16 | 15.971 | 15.797/15.644 | 16.000/16.000 | 3.974609/4.000000
+ 5 |                 32 | 31.879 | 31.406/30.907 | 31.891/31.794 | 4.961914/4.993164
+ 6 |                 64 | 63.510 | 62.078/60.406 | 63.125/62.318 | 5.938412/5.972472
+ 7 |                128 | 126.036 | 121.750/116.209 | 124.547/121.462 | 6.898916/6.945584
+ 8 |                256 | 248.193 | 235.828/218.554 | 241.719/229.416 | 7.835213/7.886172
+ 9 |                512 | 481.348 | 444.781/392.920 | 456.188/413.313 | 8.720791/8.773730
+10 |               1024 | 906.129 | 797.547/655.724 | 820.500/691.914 | 9.514658/9.572470
+11 |               2048 | 1611.802 | 1317.953/985.634 | 1352.609/1036.565 | 10.167612/10.221139
+12 |               4096 | 2589.350 | 1940.031/1324.583 | 1979.109/1376.980 | 10.642651/10.684900
+13 |               8192 | 3541.802 | 2506.062/1603.131 | 2537.062/1649.722 | 10.940658/10.970633
+14 |              16384 | 4021.016 | 2891.734/1793.218 | 2913.250/1830.045 | 11.103346/11.124605
+15 |              32768 | 4094.627 | 3101.078/1910.754 | 3109.703/1935.753 | 11.188011/11.200352
+16 |              65536 | 4096.000 | 3195.891/1977.131 | 3202.203/1996.093 | 11.229974/11.238841
+17 |             131072 | 4096.000 | 3241.734/2015.791 | 3236.781/2021.210 | 11.253386/11.255120
+18 |             262144 | 4096.000 | 3259.250/2035.579 | 3252.297/2032.743 | 11.264363/11.262314
+19 |             524288 | 4096.000 | 3265.297/2046.033 | 3258.781/2039.999 | 11.270055/11.265945
+20 |            1048576 | 4096.000 | 3266.031/2046.288 | 3261.844/2046.640 | 11.270379/11.268690
+21 |            2097152 | 4096.000 | 3265.125/2044.362 | 3267.094/2047.731 | 11.269866/11.270927
+22 |            4194304 | 4096.000 | 3269.438/2045.304 | 3265.234/2049.955 | 11.270962/11.271152
+23 |            8388608 | 4096.000 | 3272.516/2048.781 | 3257.688/2043.350 | 11.272736/11.267392
+24 |           16777216 | 4096.000 | 3269.312/2049.415 | 3262.312/2043.961 | 11.272191/11.268721
+Effective ancestors = 1/sum(p_i^2), where p_i is the fraction of binary histories reaching ancestor i. Counts and weights retain different parts of the ancestry.
+Mean collision across pedigrees, compared with exact finite-generation expectations:
+g | kernel observed+/-SE/predicted | uniform-parent observed+/-SE/predicted
+ 0 | 1.000000000+/-0.000000000/1.000000000 | 1.000000000+/-0.000000000/1.000000000
+ 1 | 0.500000000+/-0.000000000/0.503906250 | 0.500000000+/-0.000000000/0.500122070
+ 2 | 0.250000000+/-0.000000000/0.254013062 | 0.250000000+/-0.000000000/0.250244126
+ 3 | 0.125488281+/-0.000488281/0.128165305 | 0.125000000+/-0.000000000/0.125335656
+ 4 | 0.064086914+/-0.000432542/0.064787378 | 0.062500000+/-0.000000000/0.062896669
+ 5 | 0.032501221+/-0.000299381/0.032869755 | 0.031463623+/-0.000076801/0.031684797
+ 6 | 0.016632080+/-0.000152975/0.016795788 | 0.016059875+/-0.000058681/0.016082671
+ 7 | 0.008663177+/-0.000099854/0.008700811 | 0.008243561+/-0.000037175/0.008283513
+ 8 | 0.004609108+/-0.000054213/0.004624117 | 0.004365921+/-0.000022180/0.004384886
+ 9 | 0.002562165+/-0.000028358/0.002571062 | 0.002422690+/-0.000011237/0.002436048
+10 | 0.001532227+/-0.000013753/0.001537127 | 0.001447320+/-0.000006939/0.001461867
+11 | 0.001017854+/-0.000007476/0.001016429 | 0.000965640+/-0.000003774/0.000974896
+12 | 0.000756115+/-0.000003817/0.000754201 | 0.000726715+/-0.000002375/0.000731470
+13 | 0.000624475+/-0.000002682/0.000622142 | 0.000606436+/-0.000001622/0.000609786
+14 | 0.000557925+/-0.000001558/0.000555635 | 0.000546588+/-0.000001157/0.000548959
+15 | 0.000523526+/-0.000001205/0.000522142 | 0.000516692+/-0.000000896/0.000518553
+16 | 0.000505910+/-0.000001011/0.000505275 | 0.000501078+/-0.000000891/0.000503354
+17 | 0.000496196+/-0.000000943/0.000496780 | 0.000494838+/-0.000000820/0.000495756
+18 | 0.000491406+/-0.000001068/0.000492502 | 0.000492039+/-0.000000854/0.000491958
+19 | 0.000488853+/-0.000000896/0.000490348 | 0.000490290+/-0.000000853/0.000490060
+20 | 0.000488761+/-0.000000741/0.000489263 | 0.000488674+/-0.000000729/0.000489111
+21 | 0.000489255+/-0.000000904/0.000488716 | 0.000488435+/-0.000000835/0.000488636
+22 | 0.000488996+/-0.000000747/0.000488441 | 0.000487900+/-0.000000809/0.000488399
+23 | 0.000488186+/-0.000000840/0.000488303 | 0.000489482+/-0.000000838/0.000488281
+24 | 0.000488026+/-0.000000798/0.000488233 | 0.000489350+/-0.000000899/0.000488221
+Stationary expected collision is 2/(N+1) in both parent-map ensembles. The reciprocal of this mean is (N+1)/2; averaging the reciprocal collision of individual pedigrees is a separate statistic.
+Uniform-parent conditional expectation: E[A_(g+1)|A_g=a] = N*(1-(1-1/N)^(2*a)). Its large-N support fraction obeys x_(g+1)=1-exp(-2*x_g), with positive fixed point about 0.796812.
+This conditional recurrence uses distinct current ancestors; the flat occupancy curve treats all 2^g slots as independent draws.
+For N=4096, 2^6=64 slots give occupancy no-collision probability 0.609723. At 2^12=N slots, expected coverage is 0.632165.
+The sqrt(N) collision scale and N-slot coverage scale describe different observables. Complete independent-draw coverage has the coupon-collector scale N*log(N).
+N*log(N) = 34069.570 independent slots.
+
+=====
+
+Part 2: modal spine -> pedigree collapse
+Kernel: d=6, |Omega|=4096, alphabet=256
+Seed (sampling only): 7
+
+P1 (CS: chirality / three-reference seed)
+  rest state = 0x003f, chirality = 0x3f (maximal)
+  rest fixed under gates: {'S': True, 'C': True}
+  gate F candidates act on rest as: {'FF-FF': '0x56a', 'AA-54-D5-2B': '0x3f'}
+  => AA-54-D5-2B fixes rest (identity word); FF-FF moves rest
+  => complement gate F is not single-byte realizable; Lean: palindrome-realizable, no fixed point
+  gates permute chirality content: {'S': True, 'C': True}
+  four step_uv boundary modes = L0 parities: True
+  oriented triangles at 2/3/4 points: {2: 0, 3: 2, 4: 8}
+
+P2 (UNA: contingency / loops measure order)
+  depth-1 swapped-word translation span rank: 12 of 12
+  distinct translations: 4096 = 2^12
+  => translations span the full space: every odd word moves every
+     start, so loops are exactly the chirality-constrained coset
+
+P3 (ONA: non-absoluteness / palindromes measure zero)
+  depth-1 swapped words closing somewhere: 65536 of 65536
+  loop hits (word, state) pairs: 65536
+  palindrome (zero-gyration) hits: 256
+  ratio palindrome / all loop hits: 1/256 (~0.003906)
+  per-start uniformity: True (value 16)
+
+P4 (BU-Egress: finite closure forces coalescence)
+  per-generation collision of two independent draws: 1/4096 (~0.000244)
+  geometric mean wait for coalescence: 4096 generations
+  exact stationary collision mass (binary pedigree): 2/4097 (~0.000488)
+  occupancy saturation depth log2 N: 12.0
+
+P5 (BU-Ingress: backward reconstruction)
+  support (ancestor labels) recovery ratio: 1.0
+  route multiplicity lower bound 2^(g*k*(k-1)): 2^224
+  route entropy per generation (bits, k=8): 56
+  independent of N: True
+
+P6 (Corollary: no-identity point)
+  classical IAP ~ 1.77*log2(N): 21.24 generations
+  log2 N: 12.0
+  ratio IAP / log2 N: 1.770
+
+B1 (§9.2.1 certificate: coalescence commutator = translateBoth(qa^qb))
+  alphabet pairs checked: 65536
+  mismatches: 0
+  pass: True
+  lean: HQVM.parental_route_commutator_eq_translateBoth (proved)
+
+B5 (§8.4 certificate: Foguel-Ungar gyrogroup law on the carrier)
+  transversal size |B|: 4096
+  identity in B / inversion closed / sigma-stable: True / True / True
+  twisted-subgroup closure (x y x in B, all pairs): True
+  gyrocommutative on all 4096^2 pairs: True
+  orientationful byte elements: 252 (63504 ordered pairs)
+  gyr = sigma iff q(a) != q(b): True
+  orientation-free bytes (q = 0): ['0x2B', '0x54', '0xAA', '0xD5']
+
+B2 (§9.2.2 certificate: oriented branching minimality)
+  oriented triangles at 2/3/4: {2: 0, 3: 2, 4: 8}
+  note: gyrotriangle identification remains conjecture
+
+B3 (§9.2.3 certificate: Wright implex comparison only)
+  toy implex F: 3/16
+  delta_BU (comparison): 0.1953421782576621
+  F / delta_BU: 0.959854
+  claim: comparison_only (no equality asserted)
+
+B4 (§9.2.4 certificate: depth-2 saturation from rest)
+  reachable states: 4096 of 4096
+  saturates: True
+  note: byte = [L][R] modal step remains conjecture
+

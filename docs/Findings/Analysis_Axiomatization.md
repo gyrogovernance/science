@@ -1,5 +1,7 @@
 # Analysis of CGM Axiomatization
 
+**Verification:** `experiments/cgm_axiomatization_analysis.py`. Selected entailments and the four-world countermodel are also carried in `experiments_lean/cgm_axiomatization_analysis.lean`.
+
 ## Introduction
 
 The Common Governance Model (CGM) formalizes the foundational principle "The Source is Common" through a Hilbert-style deductive system in bimodal propositional logic. This principle asserts that all phenomena trace to a single operational origin, manifesting as freedom through directional distinction and alignment. The system uses two modal operators [L] and [R], representing left and right gyration operations, respectively, and a propositional constant S denoting horizon worlds (the observable focus).
@@ -102,34 +104,38 @@ Reverse entailments via BU-Ingress demonstrate memory reconstruction:
 - CS is derivable from (BU-Egress ∧ BU-Ingress) (A4 + A5).
 
 ### Minimal Entailing Subsets (Atomic Postulates)
-Computed over A1-A5 for n=3 (stable for n≥4):
+
+The subset table below was computed over three-world frames (`n=3`). It records which combinations force which conclusions inside that bounded class. It does not establish unrestricted Kripke entailment, and several derived routes are cardinality-sensitive.
 
 - **UNA (¬□E)**: [['A2'], ['A4', 'A5']]. Can be derived directly from A2 or via the reverse path through BU-Dual (A4 + A5).
-- **ONA (¬□¬E)**: [['A3'], ['A1', 'A4'], ['A4', 'A5']]. Can be derived from A3 directly, from CS+BU-Egress, or via BU-Dual.
+- **ONA (¬□¬E)**: [['A3'], ['A1', 'A4'], ['A4', 'A5']]. Can be derived from A3 directly, from CS+BU-Egress, or via BU-Dual on three-world frames.
 - **BU-Egress (□B)**: [['A4']]. It is primitive and cannot be derived from any other combination.
-- **BU-Ingress**: [['A5'], ['A1', 'A2']]. Can be postulated directly (A5) or derived from CS and UNA (A1 + A2).
-- **BU-Dual**: [['A4', 'A5'], ['A1', 'A2', 'A4']]. The full dual balance can be achieved by postulating both A4 and A5, or by postulating CS, UNA, and BU-Egress (which then allows derivation of A5).
+- **BU-Ingress**: [['A5'], ['A1', 'A2']]. On every three-world serial nonempty frame, CS and UNA imply BU-Ingress. A four-world frame exists that satisfies CS and UNA while falsifying BU-Ingress, so the unrestricted entailment CS + UNA ⊨ BU-Ingress fails. For the general frame class, BU-Ingress remains an independent condition.
+- **BU-Dual**: [['A4', 'A5'], ['A1', 'A2', 'A4']]. On three-world frames the dual can be reached by postulating both A4 and A5, or by CS, UNA, and BU-Egress. Depth-4 closure still requires BU-Egress in every examined class; Ingress is not a general gift of CS and UNA alone.
 
-These results demonstrate the toroidal structure: direct paths via atomic postulates and reverse paths through the memory mechanism. BU-Egress is confirmed as a primitive that cannot be derived, while BU-Ingress can be derived from the initial conditions (CS and UNA).
+On three-world frames the structure is toroidal: direct paths via the atomic postulates and reverse paths through the memory mechanism. BU-Egress is primitive at every examined size. BU-Ingress is forced by CS + UNA on three-world frames and is independent of that pair once the frame class is enlarged.
 
 **Structural Interpretation:**
 
-- **A4 (BU-Egress) is primitive:** Cannot be derived; must be postulated directly. This confirms depth-4 balance as an independent emergent property, not deducible from earlier stages.
+- **A4 (BU-Egress) is primitive:** Cannot be derived; must be postulated directly. Depth-4 balance is an independent condition, not deducible from earlier stages.
 
-- **A5 (BU-Ingress) is derivable:** Can emerge from CS + UNA (A1 + A2), showing that memory reconstruction is implicit in the chiral seed combined with non-absolute unity.
+- **A5 (BU-Ingress) is not generally derivable from A1 + A2:** the three-world result does not generalize. The four-world frame is a counterexample under the existing definitions. Memory reconstruction remains an independent condition for the general frame class.
 
-- **Toroidal paths validated:** 
+- **Toroidal paths on three-world frames:**
 
   - Direct: Postulate A1, A2, A3, A4, A5 sequentially
 
   - Reverse: BU-Dual (A4 + A5) reconstructs CS, UNA, ONA
 
-  - Hybrid: CS + UNA + BU-Egress derives BU-Ingress, closing the cycle
+  - Hybrid (three-world): CS + UNA + BU-Egress derives BU-Ingress, closing the cycle inside that bounded class
 
-This demonstrates the system's **logical completeness**: all conditions are reachable via multiple paths, confirming the toroidal structure where forward emergence and reverse reconstruction are equivalent.
+Forward emergence and reverse reconstruction remain equivalent where the three-world collapse holds. Outside that class, Ingress must be kept as its own hypothesis whenever the early pair alone is assumed.
 
 ### Frame-Size Dependency
-The entailment A1 + A4 → ONA holds at n=3 but not for n≥4. This is a finite-model effect: small frames over-constrain relations, forcing ONA as a side-effect. Stable results emerge at n≥4, where minimal sets for ONA exclude [A1, A4].
+
+The entailment A1 + A4 → ONA holds at `n=3` but not for `n≥4`. Small frames over-constrain accessibility, forcing ONA as a side-effect; at `n≥4` the minimal sets for ONA exclude [A1, A4].
+
+Separately, A1 + A2 → A5 holds on every three-world serial nonempty frame and fails on an explicit four-world countermodel extracted with the same encoder. Scientific statements of these entailments carry their frame-size hypotheses.
 
 ### Non-Commutation and Structural Properties
 - A frame exists where B holds but E is contingent (neither □E nor □¬E holds at all S-worlds).
@@ -175,7 +181,7 @@ These results confirm that BU-Egress (A4) uniquely selects the su(2) Lie algebra
 
 ## Implications
 
-The axiomatization demonstrates a cyclic bootstrap structure: operational states emerge from chirality (CS) through non-absolute unity (UNA) and opposition (ONA) to balanced closure (BU-Egress), with memory (BU-Ingress) enabling reconstruction. The forward chain requires all prior states, while the reverse respects stepwise dependencies (no skipping from BU to UNA without ONA). The independence of BU-Egress and BU-Ingress confirms that balance and memory are distinct, independent conditions whose conjunction is required for full reconstruction.
+The axiomatization demonstrates a cyclic bootstrap structure: operational states emerge from chirality (CS) through non-absolute unity (UNA) and opposition (ONA) to balanced closure (BU-Egress), with memory (BU-Ingress) enabling reconstruction. The forward chain requires all prior states, while the reverse respects stepwise dependencies (no skipping from BU to UNA without ONA). The independence of BU-Egress and BU-Ingress, together with the failure of unrestricted CS + UNA ⊨ BU-Ingress, confirms that balance and memory are distinct conditions whose conjunction is required for full reconstruction.
 
 **Cross-Framework Validation:**
 
@@ -195,7 +201,7 @@ This tri-partite validation establishes CGM as a complete mathematical framework
 
 Geometrically, L and R represent non-commutative gyrations (SU(2) rotations in 3D space), with S as the observable horizon (solid angle 4π). Depth-2 tests (E, ¬E) capture non-commutation, and depth-4 (B) captures closure, deriving 6 degrees of freedom (3 rotational + 3 translational) from operational conditions.
 
-The system is consistent, with stable minimal entailing subsets for n≥4. The frame-size dependency highlights sensitivity to model complexity, relevant for applications in physical and informational systems where finite observational horizons matter.
+The system is consistent. Entailment routes that appear automatic on three-world frames need their size hypothesis stated, because larger frames admit countermodels for at least CS + UNA ⊨ BU-Ingress and A1 + A4 ⊨ ONA. Finite observational horizons matter for the logical reading as well as for the physical one.
 
 ### Simplicity and Compactness Conditions
 
@@ -211,4 +217,4 @@ Among all simple compact Lie algebras satisfying the BCH conditions from BU-Egre
 
 ## Conclusion
 
-The five foundational conditions (one assumption, two lemmas, and two propositions) formalize the Common Governance principle as a sound deductive system. The cyclic structure ensures coherence across emergence and reconstruction, with BU-Ingress preserving operational dependencies. The independence of BU-Egress and BU-Ingress confirms the dual nature of universal balance: depth-4 closure and memory reconstruction are distinct, independent conditions whose conjunction enables the full toroidal cycle. This provides a rigorous foundation for deriving 3D/6DoF structure from a single origin, applicable to physics (gyration in spacetime) and information processing (non-commutative operations with closure).
+The five foundational conditions (one assumption, two lemmas, and two propositions) formalize the Common Governance principle as a sound deductive system. The cyclic structure ensures coherence across emergence and reconstruction, with BU-Ingress preserving operational dependencies when it holds. Depth-4 closure and memory reconstruction are distinct conditions: the first is primitive, and the second is not a general consequence of chirality and non-absolute unity alone. Their conjunction enables the full toroidal cycle. This provides a rigorous foundation for deriving 3D/6DoF structure from a single origin, applicable to physics (gyration in spacetime) and information processing (non-commutative operations with closure).

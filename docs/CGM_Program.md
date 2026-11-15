@@ -37,6 +37,7 @@
   - [7.2 Gyroscopic ASI: A Constructive Theory of Intelligence](#72-Gyroscopic ASI-a-constructive-theory-of-intelligence)
   - [7.3 Moments Fiat: Coordination Economy on the Kernel Trajectory](#73-moments-fiat-coordination-economy-on-the-kernel-trajectory)
 - [8. Computational Verification and Reproducibility](#8-computational-verification-and-reproducibility)
+  - [8.1 Formal assurance in Lean](#81-formal-assurance-in-lean)
 - [9. Conclusion and Future Directions](#9-conclusion-and-future-directions)
 
 ---
@@ -350,6 +351,12 @@ Compact receipt layouts (16–20 bytes) fit QR Version 1–2; a single flipped p
 ## 8. Computational Verification and Reproducibility
 
 Every major claim in this program is backed by runnable Python in `experiments/` and a matching analysis note in `docs/Findings/`. The hQVM kernel test suite documents **283 verified features** across three verification tiers: 165 kernel pytests (Tier A), 112 science-repo executables (Tier B), and 6 formal manuscript proofs (Tier C). This includes CHSH-Tsirelson saturation, quantum teleportation, Peres-Mermin contextuality, the complete K4/wavefunction/holography closure chain, percolation and cohomology obstructions, the byte-generated operator group and its representation theory, nuclear trestleboard placements, Yang–Mills mass-gap readouts, organismal allometry audits, and Moments Fiat receipt geometry. See [hQVM Features Report](Gyroscopic_Computational_Theory/hQVM_Features_Report.md) (local copy; canonical SI twin under `docs/reports/` in [superintelligence](https://github.com/gyrogovernance/superintelligence)).
+
+### 8.1 Formal assurance in Lean
+
+Selected exact finite and algebraic claims are additionally carried as Lean theorems under `experiments_lean/`. Lean is a method of assurance for those claims. It is not a Finding and not a physics chapter. A Finding may mark a statement as proved only when a named theorem in a registered claim matches the prose hypotheses. Other exact numerical statements remain certificates of the living experiment results. Open items in Findings are physical questions, not unfinished formalizations.
+
+The runnable umbrella, claim checklist, and axiom audit live in `experiments_lean/`. New formalization follows Finding need: an exact statement with fixed hypotheses is elevated from certificate to proved when that elevation changes what the Finding is entitled to say. Idle formalization capacity is not a reason to open a new claim.
 
 The repository currently contains:
 

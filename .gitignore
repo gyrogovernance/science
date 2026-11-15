@@ -1,4 +1,4 @@
-# Virtual Environment
+# Virtual environments
 .venv/
 venv/
 env/
@@ -26,7 +26,15 @@ wheels/
 .installed.cfg
 *.egg
 
-# IDE
+# Node
+node_modules/
+
+# Lean / Lake local toolchain and build tree
+**/.lake/
+**/.tools/
+*.olean
+
+# IDE / editor
 .vscode/
 .idea/
 *.swp
@@ -37,15 +45,17 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Jupyter Notebook
+# Notebooks
 .ipynb_checkpoints
 
-# Environment variables
+# Secrets and local env
 .env
 .env.local
 
-# Logs
+# Logs and temps
 *.log
+*.tmp
+*.temp
 
 # Generated numerical artifacts (not frozen catalogs)
 *.npy
@@ -65,12 +75,14 @@ data/catalogs/genomics/ecoli_k12_uniprot.txt
 data/catalogs/genomics/rebase_withrefm.txt
 data/catalogs/genomics/regulondb_promoter_set.txt
 
-# Temporary files
-*.tmp
-*.temp
-
-# Personal
+# Local / personal (not part of the published corpus)
+.agents/
 docs/Notes/
-
-# Dev
 docs/papers/
+experiments/_unreleased/
+experiments/_backup/
+**/.private/
+
+*/AGENTS.md
+
+**/_backup/

@@ -1,0 +1,29 @@
+{
+  "inputs": {
+    "experiments/cgm_axiomatization_analysis.py": "dbbe1df97f39792c9285c9bed7ea6e3605ddbe6b128893533ec0825ef9add20d",
+    "experiments_lean/cgm_axiomatization_analysis.py": "3676b036ecb3a7dcf1395d88195a3dfb83ddd7c87269b30372031ac2ea707507",
+    "experiments_lean/cgm_common.py": "7eab9688cbb87401048591b886b5d01a6d5037f3b0afec376b0a913c94afcc63",
+    "experiments_lean/hqvm_common.py": "05e72b847c28931726e75374bc43f380d526e0ae9a43c4751fa7f496739ad946",
+    "experiments_lean/hqvm_kernel_analysis.py": "b4b2bb6d531f6658c820f48d69e8b53c9830b6935d1f397d46f6b8aa37b3bdb3",
+    "experiments_lean/requirements.txt": "76860fec8e00352b306d13e65586444fe2cb578180a73307c4724bf6969d24bf",
+    "gyroscopic/hQVM/__init__.py": "523322d525456148760ced6335a14dcc1f722fb29dc23ce2d93400345ad7ba58",
+    "gyroscopic/hQVM/api.py": "26804e6e1f59d0a8bb1815132f5d27a824e6c84f8cfc8813d0ba3b2653e0532b",
+    "gyroscopic/hQVM/constants.py": "1b93518a07566c253f8fbd249e6b21633936b628a2095916df4e813c700d4cc1",
+    "gyroscopic/hQVM/family.py": "0addf4a51eb9b625d7359c735867d41aea628cb7004a558a4571b0188a628d5d",
+    "gyroscopic/hQVM/kernel.py": "6a509ee33c2582ec2bd7c98a5477750dc44452d36eea1459d89a5e201fb2f587",
+    "gyroscopic/hQVM/sdk.py": "73736353f1316c8650fc011e2b89a8556585ec27bd38fff0583342bdbdce5bda"
+  },
+  "outputs": {
+    "cgm_axiomatization_analysis_results.json": "31bd1ed2e4b1768b9f386db4957941b706fe287f9ca058bf673261bb35abef2f",
+    "cgm_axiomatization_data.lean": "e256465aa25e704b72b09d6a6588b05a2e709df1df57ce20bf15d7bf3cb69a7d",
+    "hqvm_data.lean": "d08adaffaef377296247849a95cc1299eee51a6bda0f794696c38119496b2d54",
+    "hqvm_kernel_analysis_results.json": "76df19820e64eeed196e8e0234f807864b9313e2b9705645dbe00432f275f821"
+  },
+  "python_dependencies": {
+    "numpy": "2.4.4",
+    "sympy": "1.14.0",
+    "z3-solver": "4.15.4.0"
+  },
+  "python_version": "3.15.2",
+  "schema_version": 3
+}

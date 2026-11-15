@@ -48,7 +48,7 @@ from cgm_holonomy_analysis_common import (
     run_tw_benchmark,
     section,
     so3_residuals_mp,
-    stage_angle_defect_euclid_mp,
+    stage_angle_closure_mp,
     stage_coordinates,
     tw_angle_signed_mp,
     ungar_lorentz_random_audit_mp,
@@ -553,13 +553,13 @@ def run_holonomy_1(state: ReportState) -> ReportState:
     )
     print()
     print("  Defect inventory:")
-    print("    (i) stage-angle closure: pi - (theta_cs+theta_una+theta_ona)")
+    print("    (i) stage-angle closure (degenerate gyrotriangle): pi - (theta_cs+theta_una+theta_ona)")
     print("    (ii) Ungar gyrotriangle defects from side gammas")
-    d_stage = stage_angle_defect_euclid_mp(t)
+    d_stage = stage_angle_closure_mp(t)
     print(f"  delta_stage (i)                  {mp_to_str(d_stage, 30)}")
     check(
         state,
-        "stage-angle defect is zero",
+        "stage-angle closure is zero",
         abs(d_stage) < mp.mpf("1e-70"),
         tier="EXACT_MP",
         quantity="|delta_stage = pi-(theta_cs+theta_una+theta_ona)|",

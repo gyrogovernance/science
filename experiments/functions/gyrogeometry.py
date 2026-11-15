@@ -92,7 +92,7 @@ class GyroTriangleDefectTheorem:
             "defect": defect,
             "hyperbolic_area": area,
             "is_zero_defect": np.isclose(defect, 0.0, atol=1e-12),
-            "note": "Zero defect ⇒ zero hyperbolic area (Euclidean-limit case)",
+            "note": "Zero defect ⇒ zero hyperbolic area (degenerate gyrotriangle / Euclidean-limit case)",
         }
 
 

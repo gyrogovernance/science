@@ -38,7 +38,7 @@ The Common Governance Model (CGM) is an axiomatic framework for fundamental phys
 
 ### Holonomic Quantum Virtual Machine (hQVM)
 
-The hQVM is the executable form of the framework: a **Holonomic Quantum Virtual Machine** instantiated as a reversible GF(2) finite-state transducer. It is a replayable algebraic machine that runs the CGM axioms as integer arithmetic. Computation proceeds via geometric phases (holonomies) of closed SE(3) spinorial loops. These are the same holonomic structures that the quantum computing literature recognizes as a universal computational model (Zanardi and Rasetti 1999; Pachos et al. 2000). The same machine is used both as a research tool and as an alignment kernel for AI systems. In this repository it serves as the reference implementation against which the physical predictions are checked: gravity, electroweak masses, nuclear structure, the Yang–Mills mass-gap readout, organismal allometry, wavefunction structure, generator-restricted percolation, and related analyses are computed directly on it (65 `hqvm_*.py` scripts in `experiments/`, plus `experiments/hQVM_CGM_YM_Gap/`).
+The hQVM is the executable form of the framework: a **Holonomic Quantum Virtual Machine** instantiated as a reversible GF(2) finite-state transducer. It is a replayable algebraic machine that runs the CGM axioms as integer arithmetic. Computation proceeds via geometric phases (holonomies) of closed SE(3) spinorial loops. These are the same holonomic structures that the quantum computing literature recognizes as a universal computational model (Zanardi and Rasetti 1999; Pachos et al. 2000). The same machine is used both as a research tool and as an alignment kernel for AI systems. In this repository it serves as the reference implementation against which the physical predictions are checked: gravity, electroweak masses, nuclear structure, the Yang–Mills mass-gap readout, organismal allometry, wavefunction structure, generator-restricted percolation, pedigree collapse, and related analyses are computed directly on it (65 `hqvm_*.py` scripts in `experiments/`, plus `experiments/hQVM_CGM_YM_Gap/`). Selected exact claims are also carried as Lean theorems under [`experiments_lean/`](experiments_lean/).
 
 Canonical repository: [superintelligence](https://github.com/gyrogovernance/superintelligence). Vendored implementation: [`gyroscopic/hQVM/`](gyroscopic/hQVM/).
 
@@ -51,6 +51,7 @@ All results below derive from the hQVM kernel geometry and its shared logarithmi
 * **Three-dimensional space with six degrees of freedom** emerges as a proven theorem.
 * **The full 4π solid angle of a sphere** serves as the geometric invariant of gravity, fixing the structure of classical field equations and the spin-2 character of gravitational waves.
 * **Mass-energy equivalence (E = mc²)** follows dynamically because operational closure forces net displacement to zero each cycle, making the rest frame a physical necessity rather than a coordinate choice.
+* **Pedigree collapse on the finite carrier** is forced by the five modal conditions on an ensemble of lineages. Mean first-meeting time is exact (`16900096/4095` generations at full rank), each coalescence deposits a central route difference uniform on 64 diagonal translations, and the parental exchange with those translations determines a gyrogroup law on the 4096 states.
 
 ### Physical constants
 
@@ -87,6 +88,7 @@ All results below derive from the hQVM kernel geometry and its shared logarithmi
 | Scripts (Experiments, Tests, Derivations) | 112 |
 | hQVM specific | 72 |
 | hQVM verified Features (mathematical physics formal proofs) | 283 |
+| Lean claims verified (`experiments_lean/`) | 15 |
 | Lines of Python | ~91,000 lines |
 | Team Size	 | 1 |
 | Institutional Support - Funding | 0 |
@@ -148,6 +150,21 @@ All results below derive from the hQVM kernel geometry and its shared logarithmi
 | Generator-restricted percolation; Square-Root Cluster Theorem | [Analysis_hQVM_Percolation](docs/Findings/Analysis_hQVM_Percolation.md) | Runner: [hqvm_percolation_analysis_run.py](experiments/hqvm_percolation_analysis_run.py) · Results: [hqvm_percolation_analysis_results.txt](experiments/hqvm_percolation_analysis_results.txt) · [hqvm_percolation_analysis_5_results.txt](experiments/hqvm_percolation_analysis_5_results.txt) |
 | Cohomology layer | [Analysis_hQVM_Cohomology](docs/Findings/Analysis_hQVM_Cohomology.md) | Runner: [hqvm_Cohomology_analysis_run.py](experiments/hqvm_Cohomology_analysis_run.py) · Results: [hqvm_Cohomology_analysis_results.txt](experiments/hqvm_Cohomology_analysis_results.txt) |
 | Operator group `G = (GF(2)⁶ × GF(2)⁶) ⋊ C₂` | [Analysis_hQVM_CGM_Group_Theory](docs/Findings/Analysis_hQVM_CGM_Group_Theory.md) | Runner: [hqvm_group_analysis_run.py](experiments/hqvm_group_analysis_run.py) · Results: [hqvm_group_analysis_results.txt](experiments/hqvm_group_analysis_results.txt) |
+| Pedigree collapse: ancestry preservation, coalescence and path memory on the carrier | [Analysis_Pedigree_Collapse](docs/Findings/Analysis_Pedigree_Collapse.md) | Runner: [cgm_pedigree_collapse_analysis_run.py](experiments/cgm_pedigree_collapse_analysis_run.py) · Results: [cgm_pedigree_collapse_analysis_results.txt](experiments/cgm_pedigree_collapse_analysis_results.txt) · Lean: [cgm_pedigree_collapse_analysis.lean](experiments_lean/cgm_pedigree_collapse_analysis.lean) |
+
+**Formal assurance (Lean)**
+
+Selected exact finite and algebraic claims are proved in Lean under audited axioms, with Python correspondence to the frozen hQVM API where declared. Lean is a method of assurance for those claims, not a separate Finding. Theme index, the fifteen verified claims, reproduce steps, and trust boundary: [experiments_lean/README.md](experiments_lean/README.md). Program placement: [CGM Program §8.1](docs/CGM_Program.md#81-formal-assurance-in-lean).
+
+| Theme | Lean module | Related analysis |
+|-------|-------------|------------------|
+| Modal entailments and countermodels | [cgm_axiomatization_analysis.lean](experiments_lean/cgm_axiomatization_analysis.lean) | [Analysis_Axiomatization](docs/Findings/Analysis_Axiomatization.md) |
+| Holonomy paths and aperture tick | [cgm_holonomy_analysis.lean](experiments_lean/cgm_holonomy_analysis.lean) | [Analysis_Holonomy](docs/Findings/Analysis_Holonomy.md) |
+| 3D space and six DOF | [cgm_3D_6DoF_analysis.lean](experiments_lean/cgm_3D_6DoF_analysis.lean) | [Analysis_3D_6DOF_Proof](docs/Findings/Analysis_3D_6DOF_Proof.md) |
+| Hilbert cyclic orbit and phase obstruction | [cgm_Hilbert_Space_analysis.lean](experiments_lean/cgm_Hilbert_Space_analysis.lean) | [Analysis_Hilbert_Space_Representation](docs/Findings/Analysis_Hilbert_Space_Representation.md) |
+| Finite kernel Hilbert action | [hqvm_kernel_analysis.lean](experiments_lean/hqvm_kernel_analysis.lean) | [Analysis_hQVM_CGM_Group_Theory](docs/Findings/Analysis_hQVM_CGM_Group_Theory.md) |
+| Yang–Mills finite carrier | [hqvm_ym_gap_analysis.lean](experiments_lean/hqvm_ym_gap_analysis.lean) | [Analysis_hQVM_CGM_YM_Mass_Gap](docs/Findings/Analysis_hQVM_CGM_YM_Mass_Gap.md) |
+| Pedigree collapse on the carrier | [cgm_pedigree_collapse_analysis.lean](experiments_lean/cgm_pedigree_collapse_analysis.lean) | [Analysis_Pedigree_Collapse](docs/Findings/Analysis_Pedigree_Collapse.md) |
 
 **Information-theoretic applications**
 

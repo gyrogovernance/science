@@ -43,7 +43,7 @@ from cgm_holonomy_analysis_common import (
     poincare_radius_from_beta,
     pure_boost_u_to_v_mp,
     rotation_angle_atan2_mp,
-    stage_angle_defect_euclid_mp,
+    stage_angle_closure_mp,
     tw_angle_exact,
     tw_angle_unequal,
 )
@@ -847,17 +847,17 @@ def run() -> tuple[list[tuple[str, bool]], dict[str, Any]]:
     print("-" * 5)
     print("  Constitutional stage thresholds. u_p, o_p, m_a are Einstein speeds")
     print("  of UNA, ONA, and BU. theta_cs is the Common Source angle pi/2.")
-    print("  theta_una = arccos(u_p). The Euclidean defect of CS-UNA-ONA is")
-    print("  theta_cs + theta_una + theta_ona - pi.")
+    print("  theta_una = arccos(u_p). The stage-angle closure of CS-UNA-ONA is")
+    print("  the degenerate gyrotriangle identity pi - (theta_cs + theta_una + theta_ona).")
     print(f"  u_p (UNA)     = {p['u_p']:.16f}")
     print(f"  o_p (ONA)     = {p['o_p']:.16f}")
     print(f"  m_a (BU)      = {p['m_a']:.16f}")
     print(f"  theta_cs (CS) = {p['theta_cs']:.16f}")
     print(f"  theta_una     = {_mpf(t.theta_una):.16f}")
     print(f"  theta_cs+una+ona = {_mpf(t.angle_sum):.16f}")
-    euclid = _mpf(stage_angle_defect_euclid_mp(t))
-    print(f"  euclid_defect = {euclid:.16e}")
-    gates.append(_gate("stage-angle Euclidean defect = 0", abs(euclid) < 1e-20))
+    d_stage = _mpf(stage_angle_closure_mp(t))
+    print(f"  stage_angle_closure = {d_stage:.16e}")
+    gates.append(_gate("stage-angle closure = 0", abs(d_stage) < 1e-20))
     print()
 
     print("2. CANONICAL BASIS")
