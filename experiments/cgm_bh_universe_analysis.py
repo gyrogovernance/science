@@ -618,7 +618,7 @@ def main():
 
     dd = distance_duality_prediction()
     print(
-        f"  Distance duality deviation η0 (predicted): {dd['eta0_range'][0]:.3f} – {dd['eta0_range'][1]:.3f}"
+        f"  Distance duality η0 (metric, Etherington): {dd['eta0']:.3f}  (deviation {dd['deviation']:.3f})"
     )
 
     gw = gw_memory_prediction()
@@ -680,13 +680,14 @@ def redshift_drift_LCDM_vs_CGM(z=2.0, Omega_m=0.315):
 
 
 def distance_duality_prediction():
-    """Distance duality deviation prediction from aperture effects."""
-    # Etherington reciprocity: D_L = (1+z)^2 D_A
-    # CGM predicts a tiny achromatic deviation at aperture level
-    aperture = Delta
-    eta0_minus = 1.0 - aperture  # if interpreted as transparency-like loss
-    eta0_plus = 1.0 + aperture  # if interpreted as geometric gain
-    return {"eta0_range": (eta0_minus, eta0_plus)}
+    """Distance duality in the metric reading.
+
+    Etherington reciprocity gives D_L = (1+z)^2 D_A for any metric geometry
+    with conserved photon number, so eta0 = 1 exactly.  The aperture does not
+    enter the relation.  A deviation would require a non-metric photon sector,
+    which the framework does not construct.
+    """
+    return {"eta0": 1.0, "deviation": 0.0}
 
 
 def gw_memory_prediction():

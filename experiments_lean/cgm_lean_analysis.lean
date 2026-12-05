@@ -7,6 +7,7 @@ import cgm_holonomy_analysis
 import hqvm_kernel_analysis
 import hqvm_ym_gap_analysis
 import cgm_pedigree_collapse_analysis
+import hqvm_gyroscopic_dynamics_analysis
 
 /- The runner audits every theorem's axioms in cgm_lean_analysis_axioms.lean.
    Runtime correspondence remains separately recorded in the conversion report. -/

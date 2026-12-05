@@ -214,9 +214,9 @@ def main() -> None:
     # K_QG
     k_qg = (pi_ * pi_) / _sqrt(Decimal(2) * pi_)
 
-    # Distance duality bounds
-    dd_low = Decimal(1) - D
-    dd_high = Decimal(1) + D
+    # Distance duality: Etherington reciprocity fixes eta0 = 1 for a metric
+    # geometry with conserved photon number; the aperture does not enter.
+    eta0 = Decimal(1)
 
     # Output
     print("alpha_base:", f"{a0:.18f}")
@@ -252,8 +252,7 @@ def main() -> None:
     print("aperture_fraction:", f"{aperture_ratio:.12f}")
     print("aperture_fraction_percent:", f"{(aperture_ratio*Decimal(100)):.6f}")
     print("K_QG:", f"{k_qg:.12f}")
-    print("distance_duality_lower:", f"{dd_low:.12f}")
-    print("distance_duality_upper:", f"{dd_high:.12f}")
+    print("distance_duality_eta0:", f"{eta0:.12f}")
 
     print("a0_Planck_m_s2:", f"{a0_planck:.12e}")
     print("a0_SH0ES_m_s2:", f"{a0_sh0es:.12e}")

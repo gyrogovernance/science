@@ -168,7 +168,7 @@ Testing the hypothesis that expansion is an optical illusion:
 - CGM (no expansion): 0.000 cm/s/yr
 
 **Distance Duality:**
-- Predicted deviation η₀: ρ to 1 + Δ, i.e. about 0.9793 to 1.0207
+- Distance duality: η₀ = 1 exactly. Etherington reciprocity holds for any metric geometry with conserved photon number, and the aperture does not enter it. A deviation would require a non-metric photon sector, which is not constructed.
 
 **Gravitational Wave Memory:**
 - Predicted h_mem/h_peak: Δ ≈ 0.020699545503 (about 2.07%)
@@ -214,7 +214,7 @@ All predictions fall within current observational bounds:
 | r_s/R_H | 1.000 ± 0.023 | 1.0000 ± 0.0126 | 0.5σ |
 | H₀ tension | 1.086 ± 0.023 | 1.089 (void+aperture) | 1.1σ |
 | Kerr scatter | <18% | ~10^-16 | Well within |
-| Distance duality | |η₀-1| < 0.003 | 0.021 | Below limit |
+| Distance duality | |η₀-1| < 0.003 | 1 (Etherington) | Consistent |
 | GW memory | <0.6% | 2.07% | Testable |
 
 ### 6.2 Falsifiable Predictions

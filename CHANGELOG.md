@@ -4,6 +4,36 @@ All notable changes to the CGM Experimental Framework will be documented in this
 
 ---
 
+## [1.3.9.10-Gyroscopic_Dynamics] — 2026-11-17 to 2026-12-05
+
+The gyroscopic dynamics analysis reads orientation, time, memory, and gravity off a single operation on the finite machine: the exchange of two conjugate faces of a configuration. Written in the coordinates the physics selects, the evolution separates into two equations. The shape of a configuration advances by an instruction-dependent increment, and a hidden coordinate advances by the current shape, so the shape is the step size of the machine and the hidden coordinate is the clock that accumulates it. The recursion is verified exhaustively on all 1,048,576 combinations of operation, shape, and face, and at every carrier dimension from two to seven modes. When two histories meet, the difference of their routes is deposited as a central charge that no later operation removes, and the charges distribute by the same binomial law that weights the gravitational action. The residual opening of the same closure sets the gravitational depth, the complete solid angle normalizes its flux, and the same opening is the tick of the logarithmic ruler on which the electroweak masses sit. The relational programme of Mach and Barbour is carried in finite, executable form: best matching is the quotient over the diagonal, the objective observables are the shapes, time is the accumulated shape, and memory is the residue of coalescence. The shell is a mirror of the dynamics up to a diagonal gauge element, and one accumulation law ties the redshift of a photon to the stretch of a clock. The aperture crossing sits at 59136/7591 byte steps and the equality horizon at two steps, so the conversion zone between them spans 43954/7591 steps.
+
+### Added
+
+- `docs/Findings/Analysis_Gyroscopic_Dynamics.md`
+- `experiments/hqvm_cgm_gyroscopic_dynamics.py` and results certificate
+- `experiments_lean/hqvm_gyroscopic_dynamics_analysis.lean`
+
+### Revised
+
+- `README.md` — gyroscopic dynamics kept in the analyses table only, with the headline entry withdrawn to keep the analysis low-profile for now; verification counts refreshed against the repository (41 analyses, 155 experiment scripts, 81 hQVM scripts, 412 hQVM features, 15 Lean claims, ~112,000 lines of Python, ~3,500 lines of Lean)
+- `docs/CGM_Program.md` §8 — verification counts refreshed to the same figures; hQVM features restated as 412 in two tiers
+- `docs/Findings/Analysis_BH_Universe.md`, `experiments/cgm_bh_universe_analysis.py`, `experiments/hqvm_corrections_analysis_1.py` — the distance-duality band replaced by Etherington reciprocity (η0 = 1), since a 2 percent violation is inconsistent with both the sub-percent data and metric photon conservation
+
+### Results
+
+- Skew product `χ' = χ ⊕ q_b`, `u' = u ⊕ χ ⊕ ε_a` verified with zero violations on 1,048,576 triples and across dimensions two to seven
+- Hidden coordinate is the exact discrete integral of the shape, zero violations on 60,000 sampled words
+- Coalescence route difference uniform on the 64 diagonal translations; shell law `1024 · C(6, k)`
+- Shell faces in the solar calibration: aperture crossing `8Δ/τ_cycle = 59136/7591 = 7.7902779607` byte steps (`0.9737847451` of a Z2 cycle, 492,666 AU), equality horizon `2.000` steps (126,482 AU), conversion zone `43954/7591 = 5.7902779607` steps
+- Transport measure `7591/7392` from the moments `Σ C(6,k)³ = 15182 = 2·7591` and `Σ C(6,k)² = 924 = C(12,6)`
+- Shape projection has rank one at the two end shapes and rank two on the 62 interior shapes
+- Shell mirror `S ∘ R = R ∘ S ⊕ Diag(0x3f)`, palindromic shape increments, return-leg shift `Diag(m)`, one pass `Diag(0x3f)`, eight-byte cycle closes; Lean-certified
+- One accumulation law for photon frequency and clock rate, so the light-curve stretch exponent is one; the three redshift forms give `H ∝ (1+z)^p` with `p = 1, 2, 3`, and the selection is open
+- Calibration ladder across the day, lunar month, year and solar galactic orbit; `a0 = cH0/(2π) = 1.0401 × 10⁻¹⁰ m/s²` against the SPARC `1.20 × 10⁻¹⁰ m/s²`
+
+---
+
 ## [1.3.9.9-Lean_Program_and_Pedigree_Collapse] — 2026-10-08 to 2026-11-16
 
 Selected exact claims of the Common Governance Model now sit beside the Python experiments as machine-checked theorems. Lean does not replace the runnable certificates; it proves the finite and algebraic identities those certificates name, under an audited axiom set, and checks the exported model against the frozen Holonomic Quantum Virtual Machine. Chirality at the horizon means one travel direction keeps the observable focus and the other leaves it. The first non-absoluteness condition means that at the next depth the two travel orders are not forced equal everywhere. The memory side of universal balance means that a closed balanced loop can reconstruct those earlier conditions. On every three-site abstract model of the right kind, chirality and first non-absoluteness already imply that memory rule. On a four-site model they need not: the early pair can hold while memory fails, so ingress remains a real further condition of the axiomatization. The aperture gap that sets observation’s residual has a proved rational enclosure whose nearest integer tick is uniquely five and matches the frozen kernel constant. Holonomy path composition, inverses, and the dual-pole identities are theorems for the declared stage angles. The continuum Hilbert story is the cyclic orbit of a normalized seed under a declared isometry pair, and the usual first-order phase shortcut is not unitary. The Yang–Mills finite carrier is packaged with 4096 states and fifteen grade-2 channels, with any continuum transfer stated as an explicit hypothesis. Index and reproduce steps: `experiments_lean/README.md`. Program home: section 8.1.

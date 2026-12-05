@@ -1,9 +1,9 @@
 # CGM Science Dataset (Main)
 
 **File:** `cgm_dataset_main.jsonl`  
-**Version:** 1.0.0  
-**Date:** 2026-02-15  
-**Total Records:** 1,024
+**Version:** 1.0.1  
+**Date:** 2026-12-05  
+**Total Records:** 1,006
 
 ## Overview
 

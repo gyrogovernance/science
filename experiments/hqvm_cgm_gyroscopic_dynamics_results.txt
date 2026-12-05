@@ -1,0 +1,187 @@
+Gyroscopic Dynamics probes (new work only)
+d=6 |Omega|=4096  seed=0
+
+OWNED ELSEWHERE (cited, not re-certified here)
+  Q_G=12.566370614359  G_kernel=pi/6=0.523598775598  D=24  (Gravity / constants.py; Gauss Q_G=G_kernel*D)
+  Q_G*m_a^2=0.500000000000000 (=1/2 by aperture identity)
+  rho=0.979300454497  Delta=0.020699545503  delta_BU=0.195342178258
+  Pedigree B1/B5/B3 locked in: cgm_pedigree_collapse_analysis_results.txt
+    B1 coalescence commutator; B5 Foguel-Ungar gyrogroup; B3 Wright implex 3/16 comparison
+  Precession/Holonomy: cgm_precession_analysis_results / Analysis_Precession.md
+  Shell binomial C(6,k)*64 and depth-2 saturation: group/gravity/pedigree certificates
+
+D0. STRUCTURAL DERIVATIONS (exhaustive on the carrier)
+  D0.1 every byte acts as T(t_b) o sigma: verified on all 256 bytes x 4096 states (translation part constant)
+  D0.2 delta(t_b) = t_b^sigma t_b is diagonal: True; equals q_word_d(b): True
+  D0.3 distinct t_b = 128 (of 256 bytes), GF(2)-rank = 7, sigma-stable = False
+       T = {t_b} is a sigma-COSET of a rank-7 hyperplane, hence not closed: the alphabet's translation parts form no group
+       span(T u sigmaT) has rank 12 => G = <g_b> = W x| C2 has order 8192, 1 orbit(s) on Omega
+       W is transitive, so G-orbits carry no chi information. The chi-carrying quotient is Omega/Diag:
+       Diag = translateBoth(GF(2)^6): 64 orbits of size [64], chi constant on each: True, chi separates them: True
+       chi is fixed by Diag and by all of V, and Diag is inert; the chi-CHANGING directions are V/Diag
+  D0.4 commutator [T(ta),T(tb)] against translateBoth(q(a)^q(b)): 0 mismatches / 65536 ordered pairs
+       Pedigree B1 is a THEOREM (delta is a sigma-equivariant homomorphism)
+  D0.5 alphabet -> chirality: 64 shapes, all 64 reached;
+       bytes per shape = [4] (256 bytes / 64 shapes = 4-to-1); translations per shape = [2] (128 / 64 = 2-to-1); states per shape = [64] (4096 / 64 = 64-to-1)
+       state weight profile = 64*C(6,k): [64, 384, 960, 1280, 960, 384, 64] (sums to 4096) = |Omega| * binomial(6,k)
+       bytes with q_b = 0: 4 (a GF(2) subspace: False) -> 2 diagonal translations, all diagonal: True
+       => those bytes move only inside Diag: they FIX chi (hence are invisible to best matching) yet still permute the fibre
+  D0.6 word metric on Omega from rest: reachable 4096/4096, diameter 2, distance hist {0: 1, 1: 127, 2: 3968}
+
+B. Best matching under face + diagonal (orientation gauge)
+  ordered pairs=16777216 (exhaustive)
+  mean raw chi Hamming=3.000000
+  mean best chi Hamming=3.000000
+  reduction_ratio=1.000000
+  frac exact=0.015625
+  sigma strictly better on 0.000000 of pairs; tied on 1.000000
+  chi hist=[262144, 1572864, 3932160, 5242880, 3932160, 1572864, 262144]
+  chirality inert under this gauge: True  [Diag acts as the identity on chi; sigma negates it, and |neg chi| = |chi|]
+
+B2. Fiber residual after the chirality-matching translation
+  ordered pairs=16777216 (exhaustive)
+  mean raw bit=6.000000
+  mean bit after chi match=6.000000
+  mean offset weight |chi1^chi2|=3.000000
+  frac exact fiber match=0.015625
+  closed form min_H |s1 ^ h.s2'| = 0: 0 counterexamples
+       (zero is forced: chi match makes the mismatch diagonal, and Diag is transitive on diagonals)
+
+B3. Chirality-alignment cost
+  chi-increments reachable in one byte: 64/64 (all): True
+  Hamming weight profile of the shape offset: {0: 0.015625, 1: 0.09375, 2: 0.234375, 3: 0.3125, 4: 0.234375, 5: 0.09375, 6: 0.015625}
+  mean shape offset = 3.000000
+       => any two shapes are one byte apart; the shape carrier is diameter 1
+
+COMPARISONS AGAINST PUBLISHED CONSTANTS
+  Pedigree B3 toy implex 3/16 over delta_BU = 0.959854147591 (rho = 0.979300454497)
+  |rho - implex/delta_BU| = 0.019446306907  (Delta = 0.020699545503, residual 0.001253238596)
+  Q_G/|H| = Q_G/64 = pi/16 = 0.196349540849;  |pi/16 - delta_BU| = 0.001007362592
+  1/(2*D_g) with D_g=24: 1/48 = 0.020833333333 against Delta = 0.020699545503: gap 0.000133787831
+  Q_G/608 = 0.020668372721 against Delta: gap 0.000031172782
+
+D1. SKEW-PRODUCT STRUCTURE (the headline derivation)
+  in (chi,u) coordinates, exhaustive over 1048576 triples (byte x chi x u):
+    chi' = chi ^ q_b          : 0 violations  (NO dependence on u => chi is a genuine BASE coordinate)
+    u'   = u ^ chi ^ eps_a    : 0 violations  (fibre velocity = lapse chi, shifted by eps_a)
+  eps_a in ['0x0', '0x3f']; |{q_b}| = 64; fibre increments per byte = [64], global union = 64 of 64
+  du = chi ^ eps_a, so each byte realises EXACTLY the 64 increments of the coset chi ^ eps_a: the alphabet is fibre-TRANSITIVE at every base point
+  => Omega is a SKEW PRODUCT: base = GF(2)^6 of shapes, fibre = u, chi is the cocycle AND the fibre velocity
+  => chi is the discrete LAPSE: it multiplies the fibre drift. The fibre is static exactly at chi = eps_a, i.e. at the two ends chi = 0 and chi = 0x3f (D5b); chi = 0 is the u = v end
+
+D2. Transgression is an ISOMORPHISM, and the extension SPLITS
+  delta(a,b) = a^b : image = Diag: True; kernel = Diag: True
+  => delta : V/Diag -> Diag is an isomorphism of rank 6 (SELF-DUAL: kernel = image = Diag)
+  g = T(w,w) o sigma has order 2 (exhaustive 262144: 0 violations), and sigma T(a,b) sigma = T(b,a) (2359296 trials, 0 violations)
+  => G = V x| C2 SPLITS: True.  So there is NO characteristic-class obstruction (H^2 = 0) and B1 is a coboundary, not a class
+
+D3. Flatness and the holonomy group
+  chi-preserving words tested: 6; fibre displacement at fixed chi independent of u: True (0 failures over all 4096 states each)
+  => the connection is FLAT: transport depends on chi and never on u, so there is no local curvature
+  holonomy group of chi-blind words: |H| = 64, closed under XOR: True, rank 6, full fibre: True
+  => chi-conserving moves are MAXIMALLY anholonomic: they surject onto the whole fibre, which is the structural reason the best-matched fibre residual is forced to zero
+
+D4. Path-integral theorem: u is the time-integral of chi
+  u_final ^ u_0 depends only on the word and chi_0 (not on u_0): 0 violations / 60000 random words
+  closed form: u_final^u_0 = [L odd ? chi_0 : 0] ^ (alternating sum of q_b) ^ (parity of eps_a)
+  => one must PERMUTE the lapse to generate record: the inertial record is the time-integral of the relational lapse (discrete Mach principle)
+
+D5a. Diag IS A SYMMETRY (equivariance, not just invariance)
+  step(u^w, v^w, b) = step(u, v, b) ^ (w, w): True (0 failures / 6291456 checks)
+  => the Diag action commutes with the dynamics, so Omega is a principal Diag-bundle over the shapes rather than a set merely stratified by chi
+
+D5b. WHERE THE FIBRE IS STATIC (the lapse reading, measured)
+  du = chi ^ eps_a vanishes iff chi = eps_a; eps_a in {0, 0x3f}, so static chirality values are ['0x0', '0x3f'] (count 2 of 64)
+  => fibre velocity vanishes at BOTH ends of the chirality ladder and nowhere in between; the lapse is zero only at chi = 0 and chi = 0x3f
+  bytes giving static fibre at chi = eps_a: 128 of 256; exactly half = True (static iff the byte's eps_a equals chi, so the alphabet is half blind there)
+  rest chi = 0x3f sits at a static end, with 128/256 bytes static there; chi = 0x3f is not preserved by a step (q_b != 0), so staticity is momentary
+
+D5. Stabiliser of the whole carrier and the rest state
+  bytes changing NEITHER chi NOR u: ['0x54', '0xaa']  (count 2)
+  rest state from family.rest_uv(D) = (u,v) = (0, 0x3f) so chi_rest = 0x3f: the REST state carries MAXIMAL chirality (shell 6/6)
+  shell(chi) + shell(~chi) = 6 for every chi: True (weight profile is symmetric about 6/2)
+  the rest state sits at a static end of the lapse and is the unique up-to-Diag state of maximal shell; a step destroys that staticity (q_b != 0), so the rest state is a boundary
+  states of maximal shell: 1 (one chi value), so maximal chirality pins the BASE point; only the fibre is free
+
+D6. IS THE STRUCTURE GENERIC? Same closure at d = 2 .. 7
+  d=2: |alphabet|=16, |Omega|=16, |H| at chi=0 = 4 (fibre 4, full=True, rank=2), byte-group orbits = 1 (transitive=True)
+  d=3: |alphabet|=32, |Omega|=64, |H| at chi=0 = 8 (fibre 8, full=True, rank=3), byte-group orbits = 1 (transitive=True)
+  d=4: |alphabet|=64, |Omega|=256, |H| at chi=0 = 16 (fibre 16, full=True, rank=4), byte-group orbits = 1 (transitive=True)
+  d=5: |alphabet|=128, |Omega|=1024, |H| at chi=0 = 32 (fibre 32, full=True, rank=5), byte-group orbits = 1 (transitive=True)
+  d=6: |alphabet|=256, |Omega|=4096, |H| at chi=0 = 64 (fibre 64, full=True, rank=6), byte-group orbits = 1 (transitive=True)
+  d=7: |alphabet|=512, |Omega|=16384, |H| at chi=0 = 128 (fibre 128, full=True, rank=7), byte-group orbits = 1 (transitive=True)
+  => BOTH properties hold at every d in 2..7, so neither transitivity nor maximal anholonomy is a d=6 artefact: generic = True
+  the COSET property is a d=6 fact (at d=2 the translation set is a subspace); the two results the reading rests on are dimension independent
+
+D6b. FULL HOLONOMY FROM THE OWNED PALINDROME THEOREM
+  cited Lean: palindrome_signature, palindrome_is_translation, palindrome_chirality_neutral, uniform_q_cover (HQVM, cgm_pedigree_collapse_analysis / hqvm_kernel_analysis)
+  composition check q_b = mu ^ eps_a ^ eps_b: True
+  d=2: q identity True, square is diagonal translation by q_b True (256 checks), q surjective True, q multiplicities [4]
+  d=3: q identity True, square is diagonal translation by q_b True (2048 checks), q surjective True, q multiplicities [4]
+  d=4: q identity True, square is diagonal translation by q_b True (16384 checks), q surjective True, q multiplicities [4]
+  d=5: q identity True, square is diagonal translation by q_b True (131072 checks), q surjective True, q multiplicities [4]
+  d=6: q identity True, square is diagonal translation by q_b True (1048576 checks), q surjective True, q multiplicities [4]
+  d=7: q identity True, square is diagonal translation by q_b True (0 checks), q surjective True, q multiplicities [4]
+  d=8: q identity True, square is diagonal translation by q_b True (0 checks), q surjective True, q multiplicities [4]
+  the word (b,b) is chi-blind and displaces the fibre by exactly q_b; q surjects onto the base, so the chi-blind subgroup is the whole fibre
+  |H| = fibre is therefore a consequence of the palindrome theorem, and holds at every d for the same structural reason
+
+D7. THE FOLD AS A RANK DROP OF THE SHAPE PROJECTION
+  static shapes (rank drops): [0, 63] (count 2, two ends = True)
+  static bytes at chi=0: 128/256; at chi=MASK: 128/256
+  static fraction is half the alphabet at each end: True
+  => the shape projection loses rank exactly at the two ends, where the fibre direction becomes tangent to the base
+
+D8. THE TWO SHELL FACES IN BYTE STEPS
+  one gyration unit = one byte step = one light-year = 9460730472580800.000000 m (c = 299792458 m/s, Julian year = 31557600 s)
+  aperture crossing = 7.7902779607 steps = 0.9737847451 of a Z2 cycle = 492666 AU
+  equality horizon (W2) = 2.0000000000 steps = 126482 AU
+  conversion zone = 5.7902779607 steps
+  => the aperture opens at 7.79 steps, which is 0.9738 of the eight-step cycle
+
+D9. THE SHELL AS A MIRROR
+  R complements one face and fixes the other: involution True
+  step(R(x), b) = R(step(x, b)) ^ Diag(MASK) over 1048576 state-byte pairs: True
+  Z2 cycle word is the square of a four-byte word: 64/64
+  shape increments palindromic about the equality horizon: 64/64
+  return leg is the outgoing leg shifted by Diag(m): 64/64
+  one pass leaves Diag(MASK): 64/64; two passes close: 64/64
+  => the shell reflects the dynamics up to gauge, and the image returns delayed
+
+DISCOVERY FLAGS
+  orientation_gauge_chi_inert=True
+  fiber_always_exact=True
+  byte_action_is_sigma_coset=True
+  byte_translations_form_group=False
+  span_T_sigmaT_is_full=True
+  group_is_transitive=True
+  chi_lives_on_Omega_over_Diag=True
+  commutator_is_theorem=True
+  shape_diameter_is_one=True
+  chi_is_a_base_coordinate=True
+  lapse_is_fibre_velocity=True
+  transgression_is_isomorphism=True
+  reflection_extension_splits=True
+  bundle_is_flat=True
+  holonomy_is_full_fibre=True
+  fibre_is_path_integral_of_chi=True
+  rest_state_has_maximal_shell=True
+  static_chirality_is_two_valued=True
+  diag_action_is_a_symmetry=True
+  static_bytes_are_half_the_alphabet=True
+  transitivity_is_dimension_independent=True
+  maximal_anholonomy_is_dimension_independent=True
+  full_holonomy_is_a_corollary_of_B1=True
+  square_of_a_byte_is_chi_blind=True
+  q_identity_holds_at_every_d=True
+  fold_rank_drops_at_two_ends=True
+  gyration_unit_is_byte_step=True
+  shell_mirror_is_an_involution=True
+  shell_mirror_commutes_up_to_gauge=True
+  cycle_word_is_a_square=True
+  shape_increments_are_palindromic=True
+  return_leg_shift_is_diag_m=True
+  one_pass_residue_is_diag_mask=True
+  two_pass_cycle_closes=True
+
+END

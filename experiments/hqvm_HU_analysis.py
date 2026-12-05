@@ -318,7 +318,7 @@ def compute_bu_interval(system: StarSystem) -> Dict[str, Any]:
     # Egress face: τ = Δ at d_egress in d_0 units
     # τ = (7591/7392) × Δ × (d / d_0)
     # Set τ = Δ: d_egress = d_0 × (7392/7591)
-    d_egress = d_0 * (7391 / 7591)
+    d_egress = d_0 * (7392 / 7591)
 
     # Ingress face: depth-4 completion at d = 2 × d_0
     d_ingress = 2 * d_0

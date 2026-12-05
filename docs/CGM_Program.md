@@ -156,6 +156,7 @@ The framework reveals a rich hierarchy of geometric memory values accumulated wh
     -   **97.93% Structural Closure:** Providing stability.
     -   **2.07% Dynamic Aperture:** The residual oscillation amplitude enabling interaction and observation (`Δ = 1 − ρ ≈ 0.020699545503`).
 -   **Holonomy Hierarchy:** A consistent scale of path-memory effects runs from the elementary pair angle `ω(ONA↔BU) = 0.097671089129` rad through the dual-pole holonomy `δ_BU ≈ 0.195342178258` rad to the compact commutator `φ_SU2 ≈ 0.587900762654` rad. The palindrome UNA → ONA → BU+ → BU− → ONA → UNA preserves the angle δ_BU while steering its axis by ω_UO.
+-   **Gyroscopic Dynamics:** The founding ancestry condition, read on the executable medium, produces the whole chain from axiom to cosmology. The medium is the hQVM kernel and the founding condition selects it: two conjugate faces and an oriented step, the gyration. In `(χ, u)` coordinates the byte action is a **skew product**, `χ' = χ ⊕ q_b` and `u' = u ⊕ χ ⊕ ε_a`, so chirality is the base coordinate and the **lapse**, and the fibre record is its closed-form time integral and the route memory of the pedigree. `Diag` is a principal gauge structure, the transgression `δ` is a self-dual isomorphism `V/Diag → Diag`, the reflection extension splits, and the connection is flat with full holonomy, so the best-matched residual attains zero by structure. The two values at which the lapse vanishes are the two faces of the balance universal interval, and the same interval carries the angular quantum `Q_G = 4π`, the gravitational ledger, the energy ladder, and the nuclear ruler. The coalescence defect law of the pedigree and the plaquette curvature census of gravity are one binomial law, so gravity is the ledger of ancestry defects and the coalescence process deposits its plaquettes. The Sun and the proton are paired as sources and Earth and the electron as gyration observers, and Earth is the observational phase-centre. Full write-up: [Analysis_Gyroscopic_Dynamics](Findings/Analysis_Gyroscopic_Dynamics.md). Verification: `hqvm_cgm_gyroscopic_dynamics.py` (cites owned pedigree/gravity/constants results; 27 derived discovery flags; the carrier family is checked across `d = 2..7`, where transitivity and full holonomy hold at every dimension).
 
 **The aperture gap Δ and the mass coordinate ruler.** The loop-angle aperture gap `Δ ≈ 0.020699545503` is the small parameter of the framework. It measures the fractional shortfall of actual closure relative to perfect closure. Because Δ is small, it serves as a natural expansion parameter: physical quantities (masses, couplings, corrections) can be expressed as power series in Δ, analogous to how perturbative expansions use a small coupling constant. The coefficients of these expansions are fixed rational numbers from the kernel's combinatorics, not fitted parameters. A "tick" is one unit on the Δ-ruler, corresponding to a multiplicative factor of `2^Δ ≈ 1.0145` in energy. Nuclear grammar and observational mass coordinates use this loop-angle Δ. Electroweak mass polynomials and the W/Z lock use a second aperture `Δ_* ≈ 0.020699553957`, the D³ fixed point of the byte-aperture self-consistency equation (`Analysis_Compact_Geometry`). The same loop-angle aperture that spaces the electroweak and nuclear rulers forces the oriented spectral floor of the Yang–Mills mass-gap construction (Section 5.9).
 
@@ -350,7 +351,7 @@ Compact receipt layouts (16–20 bytes) fit QR Version 1–2; a single flipped p
 
 ## 8. Computational Verification and Reproducibility
 
-Every major claim in this program is backed by runnable Python in `experiments/` and a matching analysis note in `docs/Findings/`. The hQVM kernel test suite documents **283 verified features** across three verification tiers: 165 kernel pytests (Tier A), 112 science-repo executables (Tier B), and 6 formal manuscript proofs (Tier C). This includes CHSH-Tsirelson saturation, quantum teleportation, Peres-Mermin contextuality, the complete K4/wavefunction/holography closure chain, percolation and cohomology obstructions, the byte-generated operator group and its representation theory, nuclear trestleboard placements, Yang–Mills mass-gap readouts, organismal allometry audits, and Moments Fiat receipt geometry. See [hQVM Features Report](Gyroscopic_Computational_Theory/hQVM_Features_Report.md) (local copy; canonical SI twin under `docs/reports/` in [superintelligence](https://github.com/gyrogovernance/superintelligence)).
+Every major claim in this program is backed by runnable Python in `experiments/` and a matching analysis note in `docs/Findings/`. The hQVM kernel test suite documents **412 verified features** in two tiers: 165 kernel features (Tier A) and 247 mathematical-physics and application features (Tier B). This includes CHSH-Tsirelson saturation, quantum teleportation, Peres-Mermin contextuality, the complete K4/wavefunction/holography closure chain, percolation and cohomology obstructions, the byte-generated operator group and its representation theory, nuclear trestleboard placements, Yang–Mills mass-gap readouts, organismal allometry audits, and Moments Fiat receipt geometry. See [hQVM Features Report](Gyroscopic_Computational_Theory/hQVM_Features_Report.md) (local copy; canonical SI twin under `docs/reports/` in [superintelligence](https://github.com/gyrogovernance/superintelligence)).
 
 ### 8.1 Formal assurance in Lean
 
@@ -362,12 +363,13 @@ The repository currently contains:
 
 | Measure | Count |
 |---------|------:|
-| Analysis write-ups (`docs/Findings/Analysis_*.md`) | 38 |
-| Runnable experiment scripts (`experiments/`, excl. tests) | 112 |
-| hQVM physics scripts (`experiments/hqvm_*.py`, `hQVM_CGM_YM_Gap/`) | 72 |
-| Shared library and kernel modules (`experiments/`) | 6 |
-| hQVM verified features (Tiers A-C) | 283 |
-| Python in `experiments/` (all files) | ~91,000 lines |
+| Analysis write-ups (`docs/Findings/Analysis_*.md`) | 41 |
+| Runnable experiment scripts (`experiments/`, excl. tests) | 155 |
+| hQVM physics scripts (`experiments/hqvm_*.py`, `hQVM_CGM_YM_Gap/`) | 81 |
+| hQVM verified features (Tiers A-B) | 412 |
+| Lean claims verified (`experiments_lean/`) | 16 |
+| Python in `experiments/` (all files) | ~112,000 lines |
+| Lean in `experiments_lean/` (all files) | ~3,500 lines |
 
 Scripts cover gravity, the Yang–Mills mass-gap readout, organismal allometry, nuclear structure, electroweak mass geometry, hQVM operator group theory, fine structure, quantum gravity, CMB data checks, axiomatization, Hilbert space representation, holonomy, energy scales, black-hole cosmology, and related topics. Each row below is the single entry point for that topic.
 
@@ -393,6 +395,7 @@ Scripts cover gravity, the Yang–Mills mass-gap readout, organismal allometry, 
 | CMB patterns (Planck: ℓ=37 enhancement p=0.0039) | [Analysis_CMB](Findings/Analysis_CMB.md) | `cgm_cmb_data_analysis_300825.py` |
 | Holonomy: closed-path memory, dual-pole loop angle, continuous–finite realization | [Analysis_Holonomy](Findings/Analysis_Holonomy.md) | `cgm_holonomy_analysis_common.py`, `cgm_holonomy_analysis_1.py`, `cgm_holonomy_analysis_2.py`. Run: `cgm_holonomy_analysis_run.py` |
 | Precession: three connections, pairwise stage precessions, closed-walk spectrum | [Analysis_Precession](Findings/Analysis_Precession.md) | `cgm_precession_analysis_1.py`, `cgm_precession_analysis_2.py`. Run: `cgm_precession_analysis_run.py` |
+| Gyroscopic dynamics: ancestry condition, gyration, lapse and closure interval, angular quantum, gravity as ledger of coalescence defects, energy ladder, nuclear ruler, Sun-proton and Earth-electron pairing, phase-centre | [Analysis_Gyroscopic_Dynamics](Findings/Analysis_Gyroscopic_Dynamics.md) | `hqvm_cgm_gyroscopic_dynamics.py` (cites pedigree/gravity/constants results; 27 derived flags; transitivity/full holonomy generic in `d = 2..7`) |
 | Black hole universe and aperture thermodynamics | [Analysis_BH_Universe](Findings/Analysis_BH_Universe.md), [Analysis_BH_Aperture](Findings/Analysis_BH_Aperture.md) | `cgm_bh_universe_analysis.py`, `cgm_bh_aperture_analysis.py` |
 | Kompaneyets | [Analysis_Kompaneyets](Findings/Analysis_Kompaneyets.md) | `cgm_kompaneyets_analysis.py` |
 | Proto-units | [Analysis_CGM_Units](Findings/Analysis_CGM_Units.md) | `cgm_proto_units_analysis.py` |
