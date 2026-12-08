@@ -881,6 +881,47 @@ def probe_shell_mirror() -> dict:
     }
 
 
+def probe_mirror_quotient() -> dict:
+    """The mirror quotient of the shape base.
+
+    The base is the 64 shapes chi in GF(2)^6 and the mirror sends chi to
+    chi ^ MASK.  MASK is nonzero, so complementation fixes no shape, every
+    orbit has size two, and the quotient has 32 elements.  The mirror carries
+    the Hamming shell k of a shape to shell 6 - k, so a paired shell carries
+    128 * C(6, k) states for k < 3 and the self-paired shell 3 carries
+    64 * C(6, 3); the census sums to 4096.  Exhaustive over all 64 shapes
+    and all 4096 states.
+    """
+    from math import comb
+
+    n_shapes = 1 << D
+    n_fixed = sum(1 for chi in range(n_shapes) if (chi ^ MASK) == chi)
+    orbits = {frozenset((chi, chi ^ MASK)) for chi in range(n_shapes)}
+
+    states = np.arange(N_STATES, dtype=np.int64)
+    shell = popcount_u16(chirality(states) & MASK)
+    shell_counts = [int(np.sum(shell == k)) for k in range(D + 1)]
+
+    observed = [shell_counts[k] + shell_counts[D - k] for k in range(3)]
+    observed.append(shell_counts[3])
+    formula = [128 * comb(D, k) for k in range(3)]
+    formula.append(64 * comb(D, 3))
+
+    return {
+        "n_shapes": n_shapes,
+        "n_fixed": n_fixed,
+        "orbit_sizes": sorted({len(o) for o in orbits}),
+        "n_orbits": len(orbits),
+        "horizons_one_orbit": frozenset((0, MASK)) in orbits,
+        "shell_counts": shell_counts,
+        "shell_counts_binomial": shell_counts == [64 * comb(D, k) for k in range(D + 1)],
+        "paired_census": observed,
+        "census_formula": observed == formula,
+        "census_sum": sum(observed),
+        "n_states": N_STATES,
+    }
+
+
 def probe_square_theorem() -> dict:
     """Full holonomy as a corollary of the Pedigree palindrome theorem.
 
@@ -1459,6 +1500,32 @@ def run(seed: int) -> list[str]:
     )
     lines.append("")
 
+    MQ = probe_mirror_quotient()
+    lines.append("D10. THE MIRROR QUOTIENT OF THE SHAPE BASE")
+    lines.append(
+        f"  chi |-> chi ^ {hex(MASK)} fixes {MQ['n_fixed']} of {MQ['n_shapes']} "
+        f"shapes; orbits of size {MQ['orbit_sizes']}; quotient of "
+        f"{MQ['n_orbits']} elements"
+    )
+    lines.append(
+        f"  the two horizons 0 and {hex(MASK)} lie in one orbit: "
+        f"{MQ['horizons_one_orbit']}"
+    )
+    lines.append(
+        f"  states per Hamming shell = {MQ['shell_counts']} = 64*C(6,k): "
+        f"{MQ['shell_counts_binomial']} over {MQ['n_states']} states"
+    )
+    lines.append(
+        f"  paired census 128*C(6,k) for k<3 and 64*C(6,3): "
+        f"{MQ['paired_census']} = {MQ['census_sum']}, formula "
+        f"{MQ['census_formula']}"
+    )
+    lines.append(
+        "  => the quotient is a 32-element reduction of the base, and the paired "
+        "shells keep the 4096-state census"
+    )
+    lines.append("")
+
     lines.append("DISCOVERY FLAGS")
     lines.append(f"  orientation_gauge_chi_inert={B['chi_inert']}")
     lines.append(f"  fiber_always_exact={B2['mismatches'] == 0}")
@@ -1494,6 +1561,12 @@ def run(seed: int) -> list[str]:
     lines.append(f"  return_leg_shift_is_diag_m={MR['leg_shift_is_m'] == MR['n_micro']}")
     lines.append(f"  one_pass_residue_is_diag_mask={MR['one_pass_residue_is_mask'] == MR['n_micro']}")
     lines.append(f"  two_pass_cycle_closes={MR['two_pass_closes'] == MR['n_micro']}")
+    lines.append(
+        f"  mirror_quotient_is_32_elements={MQ['n_orbits'] == 32 and MQ['n_fixed'] == 0 and MQ['horizons_one_orbit']}"
+    )
+    lines.append(
+        f"  paired_shell_census_sums_to_4096={MQ['census_formula'] and MQ['shell_counts_binomial'] and MQ['census_sum'] == N_STATES}"
+    )
     lines.append("")
     lines.append("END")
     return lines
