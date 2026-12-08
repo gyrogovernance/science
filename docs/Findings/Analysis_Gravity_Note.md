@@ -495,7 +495,7 @@ Expanding the transport integral as a polynomial in the aperture gap Δ yields t
 τ_G⁰ = |Ω| Δ ρ⁵ (1 − 4ρΔ²)
 ```
 
-The isotropic-channel scalar τ_trace = |Ω| Δ ρ⁵ c₄ Δ⁴ is fixed by two independent routes. Route A derives c₄ = −(1 + Tr(σ_iso)) = −7/4 from the isotropic stress trace. Route B derives c₄ = q_W from the closure charge on gyroscopic edge increments, yielding the same value. The two routes are mathematically independent; Route A uses the second-moment structure of the payload bit distribution, while Route B uses the edge-increment structure of the K4 gate composition. τ_trace does not enter the STF coupling depth. The residual of τ_G versus τ_required is about −2.99 × 10⁻⁶.
+The isotropic-channel scalar τ_trace = |Ω| Δ ρ⁵ c₄ Δ⁴ is fixed by two independent routes. Route A derives c₄ = −(1 + Tr(σ_iso)) = −7/4 from the isotropic stress trace. Route B derives c₄ = q_W from the closure charge on gyroscopic edge increments, yielding the same value. The two routes are mathematically independent; Route A uses the second-moment structure of the payload bit distribution, while Route B uses the edge-increment structure of the K4 gate composition. τ_trace does not enter the STF coupling depth. The residual of τ_G versus τ_required is about +1.01 × 10⁻⁷.
 
 ### C.7 Regge Action Verification
 

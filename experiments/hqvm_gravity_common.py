@@ -79,7 +79,12 @@ AF = (
     2 * Z2_HOLONOMY_PATH_TRAVERSE
 )  # Z2 double-cover: holonomy cycle path x 2 for Refractive Depth round-trip (T6: F o F = id)
 v_EW = 246.22
-G_meas = 6.708810e-39
+# Natural-unit G from SI (CODATA central; 22 ppm). G_nat = G_SI * (GeV_J)^2 / (hbar * c^5).
+_GEV_J = 1.602176634e-10
+_G_SI = 6.67430e-11
+_HBAR_SI = 6.62607015e-34 / (2.0 * math.pi)
+_C_SI = 299792458.0
+G_meas = _G_SI * _GEV_J**2 / (_HBAR_SI * _C_SI**5)
 
 # E_CS = E_Planck (Analysis_Energy_Scales 3.2). Not for deriving G (circular).
 E_CS = 1.22e19

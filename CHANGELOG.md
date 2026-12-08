@@ -4,6 +4,23 @@ All notable changes to the CGM Experimental Framework will be documented in this
 
 ---
 
+## [1.3.9.10.1-Gravity_Closure] - 2026-12-08
+
+Gravitational closure reference set to the SI-derived natural-unit value of `G` in `experiments/hqvm_gravity_common.py`. The reported closure residual is 0.101 ppm below CODATA (`τ_G − τ_required ≈ +1.01 × 10⁻⁷`), within the 22 ppm `G` uncertainty.
+
+### Revised
+
+- `experiments/hqvm_gravity_common.py` - SI-derived natural-unit `G` reference
+- `docs/Findings/Analysis_Gyroscopic_Dynamics.md` - closure residual
+- `docs/Findings/Analysis_Gravity.md` - closure residual
+- `docs/Findings/Analysis_Gravity_Note.md` - closure residual
+- `docs/Findings/Analysis_Gravity_Quadratic_Note.md` - closure residual
+- `docs/Gyroscopic_Computational_Theory/hQVM_Features_Report.md` - closure residual
+- `docs/CGM_Program.md` - closure residual
+- `experiments/hqvm_gravity_analysis_4.py` - closure residual comment
+
+---
+
 ## [1.3.9.10-Gyroscopic_Dynamics] — 2026-11-17 to 2026-12-07
 
 The gyroscopic dynamics analysis reads force, orientation, time, memory, and gravity off a single operation on the hQVM register: the exchange of two conjugate faces of a configuration. Written in the coordinates the physics selects, the evolution separates into two equations. The shape of a configuration advances by a step-dependent increment, and a hidden coordinate advances by the current shape, so the shape is the step size of the carrier and the hidden coordinate is the clock that accumulates it. The recursion is verified exhaustively on all 1,048,576 combinations of operation, shape, and face, and at every carrier dimension from two to seven coordinates. When two histories meet, the difference of their routes is deposited as a central charge that no later operation removes, and the charges distribute by the same binomial law that weights the gravitational action. The residual opening of the same closure sets the gravitational depth, the complete solid angle normalizes its flux, and the same opening is the tick of the logarithmic ruler on which the electroweak masses sit. The relational programme of Mach and Barbour is carried in finite, executable form: best matching is the quotient over the diagonal, the objective observables are the shapes, time is the covariance that accumulates in the record, and memory is the residue of coalescence, which appears as mass. The shell mirrors the motion up to a gauge element, and it is also an identification: the quotient by the complement involution carries the two horizons to one point, sums the shell census to 4096, and turns the Z2 excursion into a loop based at that point. One exchange on the finite carrier produces one mass in superposition, since two apparent positions are one state at two records displaced by a diagonal character, and gravity is the balance that keeps identity and individuality simultaneously satisfiable. One accumulation law makes the stretch of a clock and the redshift of a photon one reading. The aperture crossing sits at 59136/7591 steps and the equality horizon at two steps, so the conversion zone between them spans 43954/7591 steps. Three constructions come from published literature and are cited in the text: the selection among the redshift forms, the disk map of a galaxy, and the map from the shell to the microwave sky.

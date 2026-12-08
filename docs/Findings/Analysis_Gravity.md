@@ -650,7 +650,7 @@ Numerical evaluation gives τ_G ≈ 76.237913574. With G₀ = G_kernel exp(−τ
 δG/G = −(τ_G − τ_required)
 ```
 
-Here τ_required is the depth that would reproduce the reference G at the same v and G_kernel. The evaluation yields τ_G − τ_required ≈ −2.99 × 10⁻⁶ and therefore δG/G ≈ +2.99 ppm: one residual, reported as depth or as coupling. The CODATA 2018 uncertainty on G is approximately 22 ppm, so the residual sits well inside metrological uncertainty. A decisive test requires substantially improved G measurements or an independent observable that constrains the same τ_G structure. The prediction is fixed once Δ and ρ are fixed by the closed-form loop angle.
+Here τ_required is the depth that would reproduce the reference G at the same v and G_kernel. The evaluation yields τ_G − τ_required ≈ +1.01 × 10⁻⁷ and therefore δG/G ≈ −0.101 ppm: one residual, reported as depth or as coupling. The CODATA 2018 uncertainty on G is approximately 22 ppm, so the residual sits well inside metrological uncertainty. A decisive test requires substantially improved G measurements or an independent observable that constrains the same τ_G structure. The prediction is fixed once Δ and ρ are fixed by the closed-form loop angle.
 
 ### 5.4 The Effective Metric and Einstein Equations
 
@@ -1064,7 +1064,7 @@ Three results anchor the derivation:
     τ_G = |Ω| Δ ρ⁵ (1 − 4ρΔ²)
     ```
 
-    yields G_pred about +2.99 ppm from the reference measurement, and the exponent 5 is confirmed by three independent arguments (STF dimension, bulk shell count, and carrier-trace polynomial).
+    yields G_pred about 0.101 ppm below the reference measurement, and the exponent 5 is confirmed by three independent arguments (STF dimension, bulk shell count, and carrier-trace polynomial).
 
 The Virial condition 2T + V = 0 is a structural consequence of ancestry preservation. Under coherent closure, net displacement is zero every cycle, and the kernel invariant D = 24 is the discrete witness of this fact: the rest frame is held against dispersion by the same closure. The rest energy relation E = mc2 is then an entailment of closure.
 
@@ -1236,7 +1236,7 @@ The transport measure τ_cycle/Δ = 7591/7392 and the anisotropy measure 5/99 (f
 Expanding the closed form τ_G = |Ω| Δ (1−Δ)⁵ (1−4(1−Δ)Δ²) as a polynomial in Δ produces a finite series through degree nine with coefficients c_n/|Ω| = [0, 1, −5, 6, 14, −55, 79, −60, 24, −4]. The series converges to the closed form exactly at machine precision.
 
 ### C.4 The c₄ Trace Scalar
-The isotropic-channel scalar τ_trace = |Ω| Δ ρ⁵ c₄ Δ⁴ with c₄ = −7/4 is fixed by two independent routes. Route A gives c₄ = −(1 + Tr(σ_iso)) = −7/4 from the isotropic stress trace. Route B gives c₄ = q_W from the closure charge on gyroscopic edge increments. The two routes agree. Route A is a second-moment statement about the payload bit distribution. Route B is an edge-increment statement about K4 gate composition. Both sit on the kernel and use different theorems about different objects. τ_trace belongs to the isotropic pressure / monopole sector. The STF coupling depth is τ_G = |Ω| Δ ρ⁵ (1 − 4ρΔ²), with τ_G − τ_required ≈ −2.99 × 10⁻⁶. Under G ∝ exp(−τ) that depth residual is the same comparison as the +2.99 ppm weak-field offset of the coupling prediction.
+The isotropic-channel scalar τ_trace = |Ω| Δ ρ⁵ c₄ Δ⁴ with c₄ = −7/4 is fixed by two independent routes. Route A gives c₄ = −(1 + Tr(σ_iso)) = −7/4 from the isotropic stress trace. Route B gives c₄ = q_W from the closure charge on gyroscopic edge increments. The two routes agree. Route A is a second-moment statement about the payload bit distribution. Route B is an edge-increment statement about K4 gate composition. Both sit on the kernel and use different theorems about different objects. τ_trace belongs to the isotropic pressure / monopole sector. The STF coupling depth is τ_G = |Ω| Δ ρ⁵ (1 − 4ρΔ²), with τ_G − τ_required ≈ +1.01 × 10⁻⁷. Under G ∝ exp(−τ) that depth residual is the same comparison as the −0.101 ppm weak-field offset of the coupling prediction.
 
 ### C.5 Cycle Count
 The number of Z2 holonomy cycles (8 bytes each) is N_cycles = |Ω| ρ⁵ f_K4 / (τ_cycle/Δ), where f_K4 = 1 − 4ρΔ². This evaluates to N_cycles ≈ 3586.52. The product N_cycles × τ_cycle = τ_G confirms exact agreement with the closed form.

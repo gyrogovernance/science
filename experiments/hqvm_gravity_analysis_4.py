@@ -1166,7 +1166,7 @@ def self_consistency_audit(s_vals, u_vals):
     )
 
     ppm = (G_global - G_meas) / G_meas * 1e6
-    # STF coupling depth: residual ~ +2.99 ppm (CODATA G unc ~ 22 ppm).
+    # STF coupling depth: residual ~ 0.101 ppm below CODATA (CODATA G unc ~ 22 ppm).
     g_ok = abs(ppm) < 10.0
     ok = ok and g_ok
     print(f"  [{'OK' if g_ok else 'FAIL'}] G_global vs G_meas: {ppm:+.3f} ppm")

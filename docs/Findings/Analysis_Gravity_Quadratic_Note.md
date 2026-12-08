@@ -52,7 +52,7 @@ where E_ref(ψ) is the reference-energy function of Section 5. The factor 2 ln(v
 
     g₁ = τ_G + 2 ln(v/E_CS) = −0.6456 < 0
 
-comes from the E_ref(ψ)² denominator: at ψ = 0 the reference energy is v (electroweak), at ψ = 1 it is E_CS (Planck). The sign g₁ < 0 follows because the attenuation from STF propagation exceeds the scale-shifting effect of E_ref(ψ). The weak-field coupling G₀ = G_kernel exp(−τ_G)/v², with v the single measured input; the predicted value lies about +2.99 ppm from the CODATA value [7] (CODATA G uncertainty ≈ 22 ppm).
+comes from the E_ref(ψ)² denominator: at ψ = 0 the reference energy is v (electroweak), at ψ = 1 it is E_CS (Planck). The sign g₁ < 0 follows because the attenuation from STF propagation exceeds the scale-shifting effect of E_ref(ψ). The weak-field coupling G₀ = G_kernel exp(−τ_G)/v², with v the single measured input; the predicted value lies about 0.101 ppm below the CODATA value [7] (CODATA G uncertainty ≈ 22 ppm).
 
 **Step 3: Asymptotic freedom.** With μ = E_ref(ψ) (Section 5),
 

@@ -495,7 +495,7 @@ The gravity analysis links the kernel to gravitation in two layers: discrete inv
 | 263 | **Transport-corrected fine-structure constant** alpha = 0.007297352815, about 33.7 ppb from CODATA 2018, via three geometric corrections in powers of Delta (Thomas-Wigner curvature ratio R = 0.993434896272) | Correction chain vs CODATA |
 | 264 | **Delta self-consistency**: 3-factor reconstruction converges; D^3 fixed-point residual < 10^-15 | Iterative computation |
 | 265 | **Position-dependent coupling**: G(psi) = G0 exp(g1 psi) with g1 = -0.6456 | Three independent routes |
-| 266 | **Weak-field G residual about +2.99 ppm vs CODATA** (tau_G - tau_required = -2.99e-6; CODATA uncertainty about 22 ppm) | G_pred = G_kernel exp(-tau_G)/v^2 |
+| 266 | **Weak-field G residual about 0.101 ppm below CODATA** (tau_G - tau_required = +1.01e-7; CODATA uncertainty about 22 ppm) | G_pred = G_kernel exp(-tau_G)/v^2 |
 | 267 | **c4 = -7/4** fixed by two independent kernel routes | STF + closure charge |
 | 268 | **Per-family Refractive Depth uniformity**: zero variance across all 4 families | Verified |
 | 269 | **Exact point-mass solution**: psi(s) = -(1/g1) ln(1 - g1/s) | Analytical + numerical endpoints |

@@ -230,7 +230,7 @@ The energy scale hierarchy makes specific predictions for particle physics:
 
 The gravity program connects the finite algebraic kernel to continuum field theory and observational tests. Full derivation and status: [Analysis_Gravity](Findings/Analysis_Gravity.md).
 
-**Kernel layer (exact combinatorics).** The Gyroscopic ASI hQVM implements CGM as replayable software. Combinatorial invariants from that implementation fix the gravitational coupling at the electroweak scale without using measured G in the forward calculation. The STF refractive depth τ_G = |Ω|Δρ⁵(1 − 4ρΔ²) yields a weak-field residual of about **+2.99 parts per million** against CODATA (CODATA G uncertainty ≈ 22 ppm). The isotropic-channel scalar c₄ = −7/4 defines τ_trace and does not enter the coupling exponent.
+**Kernel layer (exact combinatorics).** The Gyroscopic ASI hQVM implements CGM as replayable software. Combinatorial invariants from that implementation fix the gravitational coupling at the electroweak scale without using measured G in the forward calculation. The STF refractive depth τ_G = |Ω|Δρ⁵(1 − 4ρΔ²) yields a weak-field residual of about **0.101 parts per million** below CODATA (CODATA G uncertainty ≈ 22 ppm). The isotropic-channel scalar c₄ = −7/4 defines τ_trace and does not enter the coupling exponent.
 
 **Continuum layer (nonlinear gravity).** Position-dependent coupling weakens with field strength. The static point-mass exterior has a closed-form solution. From it the code computes the horizon, photon sphere, impact parameter, Mercury perihelion advance (matching general relativity at solar-system precision), and shadow diameters for Event Horizon Telescope sources.
 

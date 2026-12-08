@@ -168,7 +168,7 @@ where Δ registers the open fraction of the loop, ρ^5 weights transmission acro
 G₀ = G_kernel · exp(−τ_G) / v²
 ```
 
-This expression yields a gravitational coupling 2.99 parts per million above the CODATA measured value, lying within the 22 ppm experimental uncertainty on G and the 20 ppm loop-level ambiguity in the electroweak anchor v [8]. The depth is what separates the scales. The factor exp(−τ_G) suppresses the carrier coupling by about thirty-three orders of magnitude, which is the interval between the electroweak anchor and the measured strength of gravity.
+This expression yields a gravitational coupling 0.101 parts per million below the CODATA measured value, lying within the 22 ppm experimental uncertainty on G and the 20 ppm loop-level ambiguity in the electroweak anchor v [8]. The depth is what separates the scales. The factor exp(−τ_G) suppresses the carrier coupling by about thirty-three orders of magnitude, which is the interval between the electroweak anchor and the measured strength of gravity.
 
 ## 8. The Shell
 
@@ -240,7 +240,7 @@ The exact results are identities on the carrier, and the skew product holds on a
 
 There is one quantization of gravity, Q_G = 4π, the full solid angle of a closed surface. It determines every coupling of the force, from the bare kernel coupling G_kernel = Q_G/D to the Einstein coupling κ = 2·Q_G·G and the aperture amplitude fixed by Q_G·m_a² = 1/2. The two stationary shapes bound the gravitational interval and form the two faces of the shell. The same accumulation law gives a photon and a clock one rate, and the same aperture sets the ruler on which the electroweak and nuclear thresholds sit.
 
-The only measured input is the electroweak anchor v = 246.22 GeV. The depth τ_G = 76.237913574 puts the gravitational coupling 2.99 ppm above the measured value, inside its 22 ppm uncertainty and inside the anchor ambiguity. The chronometer data select the ruler form while the full set prefers ΛCDM, the fine-structure modulation has a predicted amplitude near 4.8 × 10⁻⁴, the static form predicts zero redshift drift, and the galactic acceleration a0 = 1.0401 × 10⁻¹⁰ m/s² falls 13 percent below the SPARC value. All the states above are one phenomenon, gyroscopic dynamics from gravity, at different scales.
+The only measured input is the electroweak anchor v = 246.22 GeV. The depth τ_G = 76.237913574 puts the gravitational coupling 0.101 ppm below the measured value, inside its 22 ppm uncertainty and inside the anchor ambiguity. The chronometer data select the ruler form while the full set prefers ΛCDM, the fine-structure modulation has a predicted amplitude near 4.8 × 10⁻⁴, the static form predicts zero redshift drift, and the galactic acceleration a0 = 1.0401 × 10⁻¹⁰ m/s² falls 13 percent below the SPARC value. All the states above are one phenomenon, gyroscopic dynamics from gravity, at different scales.
 
 ## References
 
