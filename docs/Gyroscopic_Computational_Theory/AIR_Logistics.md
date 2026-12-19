@@ -19,7 +19,7 @@ The framework builds upon a suite of interconnected components developed through
 
 - The **Gyroscope Protocol** provides the work classification system. It categorises human contribution into four types corresponding to the governance capacities, ensuring that labour supports the requirements of coherent governance.
 
-- **Gyroscopic Global Governance** provides the domain architecture. It applies the governance capacities across four coupled domains: economy, employment, education, and ecology.
+- **Gyroscopic Global Governance** provides the domain architecture. It applies the governance capacities across four coupled domains: economy, employment, education, and ecosystem.
 
 - The **Gyroscopic ASI hQVM Kernel** provides the coordination kernel. It is a deterministic finite-state system that routes coordination events through a closed space of possibilities, enabling replay and verification.
 
@@ -72,7 +72,7 @@ These four risks account for known patterns of failure in human and artificial s
 
 The Common Governance Model provides the theoretical foundation for understanding what governance requires. It formalises governance as a set of constraints on how information, inference, and intelligence can operate coherently. Through formal analysis, the model demonstrates that coherent governance requires four distinct capacities:
 
-- **Governance Management Traceability** is the capacity to trace decisions back to Direct Authority and Agency—that is, to identifiable human agents and their observational access. It ensures that authority remains connected through preserved ancestry.
+- **Governance Management Traceability** is the capacity to trace decisions back to Direct Authority and Agency—that is, to identifiable human agents and their observational access. It ensures that authority remains connected through conserved ancestry.
 
 - **Information Curation Variety** is the capacity to maintain diversity and clarity among human and artificial Authority types. It ensures that different forms of evidence remain distinguishable.
 
@@ -94,9 +94,9 @@ Gyroscopic Global Governance applies the four capacities across four coupled dom
 
 - **Education** concerns the formation and maintenance of human capacities. It is where Direct Authority and Direct Agency are developed and renewed.
 
-- **Ecology** concerns the overall balance of systems. It reflects how the other three domains interact and whether their combined operation remains sustainable.
+- **Ecosystem** concerns the overall balance of systems. It reflects how the other three domains interact and whether their combined operation remains sustainable.
 
-The first three domains maintain their own records of governance activity. Ecology is derived from the combined state of the other three. It does not require separate record-keeping; it emerges from cross-domain analysis.
+The first three domains maintain their own records of governance activity. Ecosystem is derived from the combined state of the other three. It does not require separate record-keeping; it emerges from cross-domain analysis.
 
 AIR operates across all four domains. It provides the routing and recording mechanisms that allow governance events in any domain to be tracked, classified, and verified.
 

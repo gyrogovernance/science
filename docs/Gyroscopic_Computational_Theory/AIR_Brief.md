@@ -262,7 +262,7 @@ The hQVM Kernel provides:
 
 ### Theoretical Foundation: Gyroscopic Global Governance
 
-Alignment Infrastructure Routes is the operational expression of Gyroscopic Global Governance (GGG), a framework for post-AGI coordination. GGG demonstrates that properly aligned human-AI systems can resolve systemic coordination failures that lead to poverty, unemployment, and ecological degradation.
+Alignment Infrastructure Routes is the operational expression of Gyroscopic Global Governance (GGG), a framework for post-AGI coordination. GGG demonstrates that properly aligned human-AI systems can resolve systemic coordination failures that lead to poverty, unemployment, and ecosystemic degradation.
 
 ---
 

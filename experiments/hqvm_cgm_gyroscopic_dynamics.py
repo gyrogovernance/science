@@ -77,6 +77,7 @@ from gyroscopic.hQVM.constants import (  # noqa: E402
     M_A,
     Q_G,
 )
+import hqvm_cgm_gyroscopic_dynamics_4 as gd4  # noqa: E402
 
 # Physical scale: one gyration unit is the distance light travels in one
 # Julian year, in metres.  The dimensionless shape increment chi is measured
@@ -1524,6 +1525,9 @@ def run(seed: int) -> list[str]:
         "  => the quotient is a 32-element reduction of the base, and the paired "
         "shells keep the 4096-state census"
     )
+    lines.append("")
+
+    lines.extend(gd4.compute())
     lines.append("")
 
     lines.append("DISCOVERY FLAGS")

@@ -1,6 +1,6 @@
 # Analysis: Pedigree Collapse
 
-## Ancestry Preservation on a Finite Carrier: Coalescence, Reconstruction and Path Memory
+## Ancestry Conservation on a Finite Carrier: Coalescence, Reconstruction and Path Memory
 
 **Citation:** Korompilias, B. (2025). Common Governance Model: Mathematical Physics Framework. Zenodo. https://doi.org/10.5281/zenodo.17521384
 
@@ -45,6 +45,28 @@ T(n) is the number of oriented triples that can be formed from n points. With tw
 A relation of descent that carries a directional distinction consequently involves three states. Two of them are contributors and the third is the result. The two contributor positions are not interchangeable, because exchanging them replaces one cyclic order of the triple by the other. In a biological pedigree the two positions are the maternal and the paternal one. The binary branching of a pedigree is therefore the genealogical form of the three-point requirement, and the distinction between the two parental positions is the genealogical form of chirality. The requirement of three reference points for chirality appears independently in the analysis of energy scales [11], where it accounts for the threefold structure of the first condition.
 
 The kernel contains a state that plays the part of the origin for these statements. It is the state whose chirality word has all six bits set, and it is left unchanged by two of the four elementary gates of the kernel. The gate that complements both faces has no fixed state at all. It cannot be produced by a single byte, and it can be produced by a word that reads the same in both directions. A reversal of orientation is thus available on the kernel only through a composite operation, and no state is indifferent to it.
+
+### 2.1 The common-source angle
+
+The exchange of the two contributors is the only nontrivial permutation of a pair, so it is an involution. The orientation of the pair is its antisymmetric component, in which the two contributors enter with opposite sign, and the exchange reverses that sign. A rotation by θ has square R(2θ), and R(π) is negation on the oriented component, so the square root of the exchange is the quarter turn θ = π/2. The common-source angle is therefore a quarter turn. It is the square root of the exchange, and the exchange is a half turn on the oriented component.
+
+The same angle is the unique angle of complete independence between two directions. At a point of S² the metric is dθ² + sin²θ dφ², so the two coordinate directions have inner product zero exactly at θ = π/2. At a smaller angle the projection of one direction on the other is positive, and at a larger angle it is negative. Complete independence occurs only at the right angle.
+
+The three stage angles partition one observable horizon,
+
+```
+θ_CS + θ_UNA + θ_ONA = π.
+```
+
+The UNA threshold is the amplitude u_p = cos θ_UNA = 1/√2, so θ_UNA = π/4, and the ONA threshold is the equal diagonal tilt θ_ONA = π/4. The partition gives
+
+```
+θ_CS = π/2,        θ_CS = θ_UNA + θ_ONA.
+```
+
+On the sphere the same values are lune fractions. A lune of dihedral angle θ has solid angle 2θ, so CS occupies (π/2)/(2π) = 1/4 of Q_G = 4π, UNA and ONA occupy 1/8 each, and the three occupy one hemisphere, the observable horizon.
+
+The angle is also the threshold of the root operation. The aperture is the derivative of the square root at the full phase horizon, m_a = f'(2π) = 1/(2√(2π)) for f(x) = √x, with the normalization Q_G m_a² = 1/2 [9]. Euclid's construction of √a inscribes a triangle in a semicircle, and Thales' theorem fixes the inscribed angle at π/2, so the root is extracted only at the right angle. The percolation form is the identity |Reach(A)| = root(A)² of section 9.1, in which the observable cluster is the square of the surviving transport root. At full rank the root is |H| = 64. At d = 6 the turn-normalized instruction scale contains 256 ticks, one per byte, and the horizon contains 64 states, so the horizon spans 64/256 = 1/4 of the turn. The common-source angle, the angle of root extraction and the horizon fraction of the instruction scale agree at π/2.
 
 ## 3. The Modal Conditions Applied to an Ensemble of Lineages
 
@@ -425,7 +447,7 @@ Section 8.4 gives a gyrogroup law on the 4096 states whose gyration is the face 
 
 ### 10.2 The descent triple as a gyrotriangle
 
-Section 2 derives the triple of two contributors and one result from the requirement of three references, and counts oriented triangles as 0, 2 and 8 on two, three and four points. In a gyrovector space a triangle has an angular defect equal to the gyration angle of two of its sides [14]. The physical question is whether the descent triple is a gyrotriangle whose defect reproduces the route difference of its two contributor bytes under the law of section 8.4. An affirmative answer would make chirality necessity and branching necessity properties of one geometric figure.
+Section 2 derives the triple of two contributors and one result from the requirement of three references, and counts oriented triangles as 0, 2 and 8 on two, three and four points. In a gyrovector space a triangle has an angular defect equal to the gyration angle of two of its sides [14]. Section 2.1 fixes the common-source angle at π/2 as the square root of the exchange, so the remaining question is whether the defect of the descent gyrotriangle reproduces the route difference of its two contributor bytes on each of the 64 classes under the law of section 8.4. An affirmative answer would make chirality necessity and branching necessity properties of one geometric figure.
 
 ### 10.3 Ancestry statistics and the balance residual
 
@@ -449,7 +471,7 @@ Within genealogy, the coefficient of inbreeding records how often two routes mee
 
 [2] Korompilias, B. *CGM Program: Research Programme Guide.* CGM research corpus.
 
-[3] Korompilias, B. *Analysis: Gravity. Gravitational Theory in the Common Governance Model: Causal Preservation of Ancestry through Identity and Individuality.* CGM research corpus.
+[3] Korompilias, B. *Analysis: Gravity. Gravitational Theory in the Common Governance Model: Causal Conservation of Ancestry through Identity and Individuality.* CGM research corpus.
 
 [4] Korompilias, B. *Analysis: CGM Holonomy. Path Memory in the Common Governance Model: Continuous Structure and Finite Realization.* CGM research corpus.
 
@@ -457,7 +479,7 @@ Within genealogy, the coefficient of inbreeding records how often two routes mee
 
 [6] Korompilias, B. *Analysis: hQVM CGM Group Theory Applied Through the hQVM Kernel.* CGM research corpus.
 
-[7] Korompilias, B. *Analysis: hQVM Percolation. Percolation in the Common Governance Model: The Universality Rule of Ancestry Preservation.* CGM research corpus.
+[7] Korompilias, B. *Analysis: hQVM Percolation. Percolation in the Common Governance Model: The Universality Rule of Ancestry Conservation.* CGM research corpus.
 
 [8] Korompilias, B. *Analysis: hQVM CGM Genomics. Genomics in the Common Governance Model through the Holonomic Quantum Virtual Machine.* CGM research corpus.
 

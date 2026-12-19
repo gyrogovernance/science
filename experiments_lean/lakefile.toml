@@ -1,7 +1,7 @@
 name = "cgm_experiments"
 version = "0.1.0"
 defaultTargets = ["CGMLean"]
-moreLeanArgs = ["-s", "65536"]
+moreLeanArgs = ["-s", "65536", "-DautoImplicit=false"]
 
 [[require]]
 name = "mathlib"

@@ -1,9 +1,12 @@
 # CGM Science Dataset (Main)
 
 **File:** `cgm_dataset_main.jsonl`  
-**Version:** 1.0.1  
-**Date:** 2026-12-05  
-**Total Records:** 1,006
+**Version:** 1.3.0  
+**Date:** 2026-12-10  
+**Total Records:** 1,279
+
+Every non-empty document in `docs/Findings/` is represented. `Analysis_AliCE.md`
+is a zero-byte placeholder and is intentionally out of scope.
 
 ## Overview
 
@@ -112,6 +115,19 @@ from datasets import load_dataset
 dataset = load_dataset('json', data_files='cgm_dataset_main.jsonl')
 # Returns a DatasetDict with a 'train' split
 print(dataset['train'][0])
+```
+
+### Auditing the dataset
+
+`helpers/dataset_audit.py` validates the file against this specification and the
+current source documents: schema and controlled vocabularies, dangling `source`
+paths, verbatim `context` grounding, coverage of `docs/Findings`, and sources
+modified after the version date. It is read-only unless asked to repair:
+
+```powershell
+.\.venv\Scripts\python.exe helpers\dataset_audit.py
+.\.venv\Scripts\python.exe helpers\dataset_audit.py --fix-contexts   # normalize-only matches
+.\.venv\Scripts\python.exe helpers\dataset_audit.py --reground 0.9  # high-confidence re-grounding
 ```
 
 ## License & Citation

@@ -14,14 +14,14 @@
 
 This document demonstrates that a discrete geometric framework predicts specific nuclear and fusion observables with high precision and zero free nuclear parameters. The framework derives a single logarithmic energy coordinate from the electroweak scale. This coordinate places electroweak masses, nuclear binding energies, and isomeric excitations on the same ruler. The primary empirical results are:
 
-*   The Th-229m isomeric excitation energy is predicted to be 8.3563 eV. The measured value is 8.3557 eV (relative error 6.95e-05).
-*   The deuteron binding energy is predicted to be 2.2242 MeV. The measured value is 2.2240 MeV (relative error 8.77e-05).
+*   The Th-229m isomeric excitation energy is predicted to be 8.3563 eV. The measured value is 8.3557335(8) eV (relative error 6.95e-05).
+*   The deuteron binding energy is predicted to be 2.2242 MeV. The measured value is 2.224566(84) MeV derived from the PDG 2024 masses (relative error 1.67e-04).
 *   Nuclear grammar uses the loop-angle aperture gap Δ as the shared ruler unit. The W/Z mass ratio recovers the kernel self-consistency aperture Δ_* to absolute agreement 7.899e-10 (`Analysis_Compact_Geometry.md`).
 *   An algebraic mapping of nuclear quantum numbers preserves chirality shell and parity across 314/314 alpha parents and 801/801 beta parents in the IAEA LiveChart catalog.
 *   The seven canonical nuclear magic numbers 2, 8, 20, 28, 50, 82, and 126 emerge as large-gap closures in a Nilsson spectrum whose spin-orbit and deformation couplings are fixed by the same geometric constants chain that sets the electroweak ruler.
 *   The Coulomb barriers for seven fusion fuels map to a single structural rung on this ruler. Known resonances for five of these fuels align with structural percolation thresholds.
 
-These results follow from the Common Governance Model (CGM), a Hilbert-style axiomatization of fundamental physics and information science. CGM begins from a single foundational principle about ancestry preservation and develops subsequent structure through a four-stage sequence of recursive operations. Within that construction, the Holonomic Quantum Virtual Machine (hQVM) is the discrete realization of CGM on a finite 4096-state register. This executable kernel supplies exact combinatorial, spectral, and percolation data with no freely adjustable parameters.
+These results follow from the Common Governance Model (CGM), a Hilbert-style axiomatization of fundamental physics and information science. CGM begins from a single foundational principle about ancestry conservation and develops subsequent structure through a four-stage sequence of recursive operations. Within that construction, the Holonomic Quantum Virtual Machine (hQVM) is the discrete realization of CGM on a finite 4096-state register. This executable kernel supplies exact combinatorial, spectral, and percolation data with no freely adjustable parameters.
 
 This analysis introduces three procedures to map physical observables onto the kernel. Following the nomenclature of architectural drafting, we refer to these procedures as the Level, the Square, and the Compass. The Level locates an absolute energy on the shared logarithmic ruler and identifies the nearest grammar class. The Square assigns that placement to an energy sector and returns the percolation coverage for fusion contexts. The Compass traces the transition between two energies as an explicit sequence of moves. The entire analytical workspace, which unifies these tools on a single coordinate system, is termed the trestleboard.
 
@@ -164,7 +164,7 @@ Th-229m     n = 1680.15   class (6,2)   tick = +0.00484   |rel| = 6.947e-05
 Deuteron BE n =  809.51   class (3,0)   tick = -1.27248   |rel| bare = 1.809e-02
 ```
 
-The deuteron full formula `v·Δ³ + v·Δ⁴·(2/√5)` closes at `|rel| = 8.768e-05` against the measured 2.2240 MeV. The 1.272-tick Level residual is a code-atom resolution limit of the underlying kernel lattice.
+The deuteron full formula `v·Δ3 + v·Δ4·(2/√5)` closes at `|rel| = 1.668e-04` against the measured 2.224566(84) MeV derived from the PDG 2024 masses. The 1.272-tick Level residual is a code-atom resolution limit of the underlying kernel lattice.
 
 ### 2.5 The Square and Sector Placement
 
@@ -285,7 +285,7 @@ The Square, Compass, and Level are three readings of one object, the CGM energy 
 
 ### 3.1 The Reachable Manifold and the Square-Root Cluster Theorem
 
-The kernel reachable set `Ω` contains 4096 states. Ancestry preservation forces `Ω` to factorize as a product of two conjugate faces `U` and `V`, each of size 64, so `|Ω| = |H|^2 = 4096` with `|H| = 64` the constitutional horizon. Under a fiber-complete restriction, which preserves the bipartite carrier factorization into the faces `U` and `V`, the reachable cluster from rest satisfies the square-root cluster theorem:
+The kernel reachable set `Ω` contains 4096 states. Ancestry conservation forces `Ω` to factorize as a product of two conjugate faces `U` and `V`, each of size 64, so `|Ω| = |H|^2 = 4096` with `|H| = 64` the constitutional horizon. Under a fiber-complete restriction, which preserves the bipartite carrier factorization into the faces `U` and `V`, the reachable cluster from rest satisfies the square-root cluster theorem:
 
 ```
 |Reach(A)| = root(A)^2 = (2^r(A))^2
@@ -499,7 +499,7 @@ E_tensor = 0.0404 MeV
 E_total  = 2.2242 MeV
 ```
 
-The measured deuteron binding is 2.2240 MeV (Particle Data Group few-nucleon summary, Navas et al., Phys. Rev. D 110, 030001, 2024), so the full formula closes to a relative error of 8.77e-05, well within the 5e-04 threshold. The bare term alone has relative error 1.81e-02, which the tensor correction removes.
+The measured deuteron binding derived from the PDG 2024 masses (Navas et al., Phys. Rev. D 110, 030001, 2024) is $m_p+m_n-m_d = 2.224566(84)$ MeV, so the full formula closes to a relative error of $1.67\times10^{-4}$, well within the $5\times10^{-4}$ threshold. The bare term alone has relative error 1.81e-02, which the tensor correction removes.
 
 ### 5.2 The Tensor Fraction and the Discrete Pion
 
@@ -668,7 +668,7 @@ The Mayer-Jensen shell model accounts for the harmonic oscillator closures 2, 8,
 
 The six payload bits of GENE_Mac are the six generators of the Euclidean group SE(3) in three dimensions. Three bits belong to Frame 0 and carry the rotational content of the algebra. Three bits belong to Frame 1 and carry the translational content. Frame 1 therefore supplies the three spatial modes of a three-dimensional harmonic oscillator. A shell of total quantum number `n` contains `(n+1)(n+2)/2` spatial orbitals. Frame 0 supplies spin one-half, so each spatial orbital `(n, l)` splits into the two branches `j = l + 1/2` and `j = l − 1/2` with degeneracy `2j+1`, subject to the oscillator selection rule that `l` and `n` share parity.
 
-The CGM framework assigns a preferred orientation to this ordering. The Common Source stage introduces a left-handed bias that fixes chirality and ancestry throughout the construction. Within each oscillator shell, the sign of that bias determines which `j` branch is filled first when levels are ordered by increasing energy. Under the left-chiral assignment required by the CS axiom, the aligned branch `j = l + 1/2` sits lower than `j = l − 1/2`. This ordering is consistent with the same left-biased ancestry preservation that governs the decay routing of Sections 6.2 through 6.5. When chirality is reversed, the intruder set 28, 50, 82, and 126 no longer appears among the large-gap closures, and only the harmonic oscillator remnant 2, 8, and 20 remains dominant in the gap ranking.
+The CGM framework assigns a preferred orientation to this ordering. The Common Source stage introduces a left-handed bias that fixes chirality and ancestry throughout the construction. Within each oscillator shell, the sign of that bias determines which `j` branch is filled first when levels are ordered by increasing energy. Under the left-chiral assignment required by the CS axiom, the aligned branch `j = l + 1/2` sits lower than `j = l − 1/2`. This ordering is consistent with the same left-biased ancestry conservation that governs the decay routing of Sections 6.2 through 6.5. When chirality is reversed, the intruder set 28, 50, 82, and 126 no longer appears among the large-gap closures, and only the harmonic oscillator remnant 2, 8, and 20 remains dominant in the gap ranking.
 
 Before the energy spectrum is evaluated, the left-chiral fill order provides a structural guide to where intruder closures must land. If the highest-`j` subshell within each major shell is filled first, the cumulative counts 28, 50, 82, and 126 appear together with the oscillator closures 2, 8, and 20. Under right chirality the highest-`j` subshell is filled last and those intruder counts move to the full-shell boundaries 40, 70, 112, and 168. This ordering exercise anticipates the intruder set but does not replace the gap definition. The authoritative identification of a magic closure is a large adjacent gap in the filled single-particle spectrum. The canonical set therefore splits into a chirality-invariant harmonic-oscillator subset {2, 8, 20} and a chirality-selective intruder subset {28, 50, 82, 126}.
 
@@ -1075,7 +1075,7 @@ The eV-band census also includes U-235m near 76 eV (Ponce et al., Phys. Rev. C 9
 
 Reference astrophysical S-factors for holdout tests reside in `data/catalogs/fusion/` with provenance in `data/catalogs/fusion/SOURCE.txt`. D-T, D-D, D-3He, and T-T use the Bosch–Hale Padé fits (Nucl. Fusion 32, 611, 1992). p-11B uses the Tentori–Belloni piecewise fit (Nucl. Fusion 63, 086001, 2023). 3He-3He uses the Solar Fusion II quadratic (Adelberger et al., Rev. Mod. Phys. 83, 195, 2011). p-6Li uses the Trojan Horse Method quadratic fit recorded in that catalog.
 
-The electroweak anchor `v` and the W and Z masses used in the mass-ratio recovery of the kernel aperture `Δ_*` follow the PDG 2024 review (Navas et al., Phys. Rev. D 110, 030001, 2024). The deuteron binding energy used for the strong-scale check is 2.2240 MeV (PDG few-nucleon summary).
+The electroweak anchor `v` and the W and Z masses used in the mass-ratio recovery of the kernel aperture `Δ_*` follow the PDG 2024 review (Navas et al., Phys. Rev. D 110, 030001, 2024). The deuteron binding energy used for the strong-scale check is 2.224566(84) MeV, derived from the PDG 2024 masses.
 
 The terrestrial fusion viability boundary is the Rider cutoff `Z1 Z2 ≥ 7` (with `Z1 Z2 ≥ 8` absolute) together with the p-11B bremsstrahlung-to-fusion power ratio 1.19, both taken from Rider, LLNL High Energy Density Science seminar, 19 January 2023, "Is There a Better Route to Fusion?" (slides: https://heds-center.llnl.gov/sites/heds_center/files/2023-03/01-19-23_slides_-_rider_.pdf).
 

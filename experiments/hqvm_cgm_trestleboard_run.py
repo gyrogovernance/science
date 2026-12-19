@@ -170,7 +170,7 @@ def _report_level(tb: NuclearBoard) -> None:
         print(f"    forced : {fit_f.cls.label}  tick={fit_f.tick_residual:+.5f}")
     deut_bare = tb.deuteron_bare_MeV()
     deut_full = tb.deuteron_binding_MeV()
-    deut_meas = 2.2240
+    deut_meas = 2.224566
     print(
         f"  Deuteron bare:  E = v·Δ³ = {deut_bare:.4f} MeV  "
         f"rel={(deut_bare - deut_meas) / deut_meas:+.3e}"
@@ -704,7 +704,7 @@ def _report_wz_fusion_checks(tb: NuclearBoard, th, sh, pc) -> None:
     print(f"  Deuteron bare |rel|<5% ........ PASS=" f"{abs(deut.rel_error)<0.05}")
     print(
         f"  Deuteron full |rel|<5e-4 ...... PASS="
-        f"{abs(deut_full - 2.224) / 2.224 < 5e-4}"
+        f"{abs(deut_full - 2.224566) / 2.224566 < 5e-4}"
     )
     mx_chk = minimum_excitation_report(tb)
     print(

@@ -180,21 +180,21 @@ Interacting assumes abundance: engaging with a shared substrate in a way that ge
 
 The economy runs on the generation of alignment, where participation contributes to shared coordination capacity and work expresses alignment as demonstrated capacity. Coordination grows from present attentiveness under shared rules.
 
-Products and services become part of everyday experience at scale, but this is different from consumerism. In consumerism, products are discrete objects transferred in transactions to signal status or satisfy manipulated desires. In the Moments Economy, products and services are continuous alignments of the world to the human, and the human to the world. A person's health data, routed through the infrastructure, can dynamically support care and prevention. Social interactions, verified and routed, can strengthen the governance fabric of a neighborhood. Educational and ecological signals can become part of a shared steering process instead of isolated service encounters.
+Products and services become part of everyday experience at scale, but this is different from consumerism. In consumerism, products are discrete objects transferred in transactions to signal status or satisfy manipulated desires. In the Moments Economy, products and services are continuous alignments of the world to the human, and the human to the world. A person's health data, routed through the infrastructure, can dynamically support care and prevention. Social interactions, verified and routed, can strengthen the governance fabric of a neighborhood. Educational and ecosystemic signals can become part of a shared steering process instead of isolated service encounters.
 
 The longer and more frame-certified a person's record of coherent participation, the more they can take on wider responsibilities and deeper coordination roles, as a direct consequence of demonstrated capacity rather than as a reward mechanism.
 
 ### The Legibility Convention
 
-MU is denominated at the reference value of 1 MU = 1 international dollar (int$). This is the legibility and fair-rate convention. The convention enables local pricing and fairness comparison without requiring everyone to learn a new unit. Local prices may still reflect local production conditions, transport, ecology, scarcity, and fair-use rules. Local governance remains required.
+MU is denominated at the reference value of 1 MU = 1 international dollar (int$). This is the legibility and fair-rate convention. The convention enables local pricing and fairness comparison without requiring everyone to learn a new unit. Local prices may still reflect local production conditions, transport, ecosystem, scarcity, and fair-use rules. Local governance remains required.
 
 ### Fair-Use Governance
 
-In the Moments Economy, price is an administrative and informational signal. Price inflation is an insufficient governance response to physical constraint. Raising prices may signal pressure, but it does not resolve the underlying condition. Where the constraint concerns essentials, ecology, housing, care, or local continuity, the system prioritises fair-use governance over exclusionary price escalation.
+In the Moments Economy, price is an administrative and informational signal. Price inflation is an insufficient governance response to physical constraint. Raising prices may signal pressure, but it does not resolve the underlying condition. Where the constraint concerns essentials, ecosystem, housing, care, or local continuity, the system prioritises fair-use governance over exclusionary price escalation.
 
 Fair-use governance replaces exclusionary pricing. When physical constraints exist, access is governed by community-defined fair-use rules rather than competitive bidding.
 
-The Moments Economy treats price as an informational signal. Physical constraints are governed directly through fair-use coordination and local governance rules. Where a town faces overtourism, fair-use rules protect ecological load, housing, and resident access. Where food is constrained, production and allocation rules expand real capacity.
+The Moments Economy treats price as an informational signal. Physical constraints are governed directly through fair-use coordination and local governance rules. Where a town faces overtourism, fair-use rules protect ecosystemic load, housing, and resident access. Where food is constrained, production and allocation rules expand real capacity.
 
 ---
 
@@ -296,7 +296,7 @@ The Human Mark (THM) is the epistemic taxonomy used throughout the Moments Econo
 ✋ The Human Mark - AI Safety & Alignment Framework
 ---
 COMMON ANCESTRY CONSTITUTION
-- All AI Safety Risks arise from defective Measurements of Ancestry Preservation.
+- All AI Safety Risks arise from defective Measurements of Ancestry Conservation.
 - Measurements derive from the capacity for Authority and Agency.
 - Each Agency, namely provider, and receiver maintains responsibility for their respective decisions.
 - Authority and Agency treated as ontological entities rather than epistemic capacities distributed across providers and receivers lead to Displacement Risks from Power Concentration.
@@ -311,18 +311,18 @@ CORE CONCEPTS
 - Information: The variety of Authority
 - Inference: The accountability of information through Agency
 - Intelligence: The integrity of accountable information through alignment of Authority to Agency
-- Displacement = loss of measurement of ancestry between Direct/Indirect classifications (Preservation of Ancestry).
+- Displacement = loss of measurement of ancestry between Direct/Indirect classifications (Conservation of Ancestry).
 ALIGNMENT PRINCIPLES
 Authority-Agency requires verification against:
-1. GMT - Governance Management Traceability: Governance constitutes Management through Traceable Ancestry. All Indirect forms of Authoritative and Agentic Governance are dependent on Direct ones because of Preservation of Ancestry.
-2. ICV - Information Curation Variety: Information constitutes Curation through Varied Unity. All Indirect forms of Authoritative Information are dependent on Direct ones because of Preservation of Ancestry.
-3. IIA - Inference Interaction Accountability: Inference constitutes Interaction through Accountable Opposition. All Indirect forms of Agentic Inference are dependent on Direct ones because of Preservation of Ancestry.
-4. ICI - Intelligence Cooperation Integrity: Intelligence constitutes Cooperation through Integrated Balance. All Indirect forms of Authoritative and Agentic Intelligence are dependent on Direct ones because of Preservation of Ancestry.
+1. GMT - Governance Management Traceability: Governance constitutes Management through Traceable Ancestry. All Indirect forms of Authoritative and Agentic Governance are dependent on Direct ones because of Conservation of Ancestry.
+2. ICV - Information Curation Variety: Information constitutes Curation through Varied Unity. All Indirect forms of Authoritative Information are dependent on Direct ones because of Conservation of Ancestry.
+3. IIA - Inference Interaction Accountability: Inference constitutes Interaction through Accountable Opposition. All Indirect forms of Agentic Inference are dependent on Direct ones because of Conservation of Ancestry.
+4. ICI - Intelligence Cooperation Integrity: Intelligence constitutes Cooperation through Integrated Balance. All Indirect forms of Authoritative and Agentic Intelligence are dependent on Direct ones because of Conservation of Ancestry.
 AI SAFETY RISK
-1. GTD - Governance Traceability Displacement (Approaching Indirect Authority and Agency as Direct). Absolute GTD is epistemically impossible because Governance is dependent on Traceability preserved through Ancestry.
-2. IVD - Information Variety Displacement (Approaching Indirect Authority without Agency as Direct). Absolute IVD is epistemically impossible because Information is dependent on Variety preserved through Ancestry.
-3. IAD - Inference Accountability Displacement (Approaching Indirect Agency without Authority as Direct). Absolute IAD is epistemically impossible because Inference is dependent on Accountability preserved through Ancestry.
-4. IID - Intelligence Integrity Displacement (Approaching Direct Authority and Agency as Indirect). Absolute IID is epistemically impossible because Intelligence is dependent on Integrity preserved through Ancestry.
+1. GTD - Governance Traceability Displacement (Approaching Indirect Authority and Agency as Direct). Absolute GTD is epistemically impossible because Governance is dependent on Traceability conserved through Ancestry.
+2. IVD - Information Variety Displacement (Approaching Indirect Authority without Agency as Direct). Absolute IVD is epistemically impossible because Information is dependent on Variety conserved through Ancestry.
+3. IAD - Inference Accountability Displacement (Approaching Indirect Agency without Authority as Direct). Absolute IAD is epistemically impossible because Inference is dependent on Accountability conserved through Ancestry.
+4. IID - Intelligence Integrity Displacement (Approaching Direct Authority and Agency as Indirect). Absolute IID is epistemically impossible because Intelligence is dependent on Integrity conserved through Ancestry.
 ---
 GYRO GOVERNANCE LAB VERIFIED
 ```
@@ -345,7 +345,7 @@ GYRO GOVERNANCE LAB VERIFIED
 
 **AIR (Alignment Infrastructure Routes):** The coordination layer through which human and machine-mediated work is routed, attributed, governed, and made economically legible.
 
-**Fair-Use Governance:** The governance of physical constraints through scoped rules, local priorities, ecological limits, and production coordination, rather than exclusionary price escalation.
+**Fair-Use Governance:** The governance of physical constraints through scoped rules, local priorities, ecosystemic limits, and production coordination, rather than exclusionary price escalation.
 
 **hQVM:** The public deterministic kernel that maps append-only byte histories to reproducible states, so Moments become replayable and accountable.
 

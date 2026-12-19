@@ -391,6 +391,8 @@ The cycle closes to 97.93%, with a 2.07% aperture gap:
 
 This gap, like the irrationality of √2, prevents exact closure while maintaining a precise, repeating geometric structure.
 
+The depth-four cycle has two passes with distinct roles, and they are ordered. BU-Egress closes the observable configuration, and it is authority, the capacity to determine an outcome and assert it as settled. BU-Ingress reconstructs the prior conditions from the record that closure leaves, and it is agency, the capacity to act from a recovered history. Egress comes first, since a record must be closed before it can be recovered. The residual δ_BU is what Ingress carries forward, so authority determines the magnitude of the closure and agency carries its remainder.
+
 #### 7.3 The Riemann surface of the square root
 
 For the complex square root, the function z → √z is multivalued: each nonzero z has two square roots. To make the function single-valued and continuous, one passes to a Riemann surface with two sheets, connected at a branch point at z = 0.

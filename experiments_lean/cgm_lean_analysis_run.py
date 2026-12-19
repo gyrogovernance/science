@@ -23,7 +23,7 @@ PROJECT_MODULES = (
     "cgm_axiomatization_data", "cgm_3D_6DoF_analysis",
     "cgm_Hilbert_Space_analysis", "cgm_holonomy_analysis",
     "hqvm_common", "hqvm_data", "hqvm_kernel_analysis", "hqvm_ym_gap_analysis",
-    "cgm_pedigree_collapse_analysis",
+    "cgm_pedigree_collapse_analysis", "hqvm_gyroscopic_dynamics_analysis",
     "cgm_lean_analysis",
 )
 

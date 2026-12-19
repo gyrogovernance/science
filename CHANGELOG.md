@@ -4,6 +4,33 @@ All notable changes to the CGM Experimental Framework will be documented in this
 
 ---
 
+## [1.4-Common_Governance_Model] - 2026-12-13 to 2026-12-19
+
+
+**Documentation**
+- Major rewrite of the main paper: `docs/CGM_Paper.md` (~2.7k lines changed), plus corresponding updates to `CGM_Logic.md` and `CGM_Program.md`
+- Almost all Finding write-ups under `docs/Findings/` touched, biggest changes in the Gyroscopic Dynamics and Gravity analyses
+- AIR/Gyroscopic Computational Theory docs and dataset specs/README updated
+- `README.md`, `CHANGELOG.md` and `.zenodo.json` updated
+
+**Datasets**
+- `cgm_dataset_main.jsonl` regenerated (~2k lines changed)
+- New helper `helpers/dataset_audit.py`
+
+**Experiments (Python)**
+- 3D/6DOF and Hilbert-space analysis scripts extended; alpha and pedigree-collapse scripts adjusted with refreshed result files
+- Gyroscopic dynamics work expanded and updated
+- Trestleboard, gravity, and percolation scripts/results updated
+
+**Lean experiments**
+- `experiments_lean/` updated: axioms, environment, manifest, and results refreshed; the big change is in `hqvm_gyroscopic_dynamics_analysis.lean`
+- New `GyroCrypt/` directory and a lakefile version bump
+
+**Untracked leftovers**
+- `_tmpgen/` and `docs/CGM_Paper.md.bak` look like temporary artifacts worth cleaning up before committing.
+
+---
+
 ## [1.3.9.10.1-Gravity_Closure] - 2026-12-08
 
 Gravitational closure reference set to the SI-derived natural-unit value of `G` in `experiments/hqvm_gravity_common.py`. The reported closure residual is 0.101 ppm below CODATA (`τ_G − τ_required ≈ +1.01 × 10⁻⁷`), within the 22 ppm `G` uncertainty.
@@ -57,7 +84,7 @@ The gyroscopic dynamics analysis reads force, orientation, time, memory, and gra
 
 Selected exact claims of the Common Governance Model now sit beside the Python experiments as machine-checked theorems. Lean does not replace the runnable certificates; it proves the finite and algebraic identities those certificates name, under an audited axiom set, and checks the exported model against the frozen Holonomic Quantum Virtual Machine. Chirality at the horizon means one travel direction keeps the observable focus and the other leaves it. The first non-absoluteness condition means that at the next depth the two travel orders are not forced equal everywhere. The memory side of universal balance means that a closed balanced loop can reconstruct those earlier conditions. On every three-site abstract model of the right kind, chirality and first non-absoluteness already imply that memory rule. On a four-site model they need not: the early pair can hold while memory fails, so ingress remains a real further condition of the axiomatization. The aperture gap that sets observation’s residual has a proved rational enclosure whose nearest integer tick is uniquely five and matches the frozen kernel constant. Holonomy path composition, inverses, and the dual-pole identities are theorems for the declared stage angles. The continuum Hilbert story is the cyclic orbit of a normalized seed under a declared isometry pair, and the usual first-order phase shortcut is not unitary. The Yang–Mills finite carrier is packaged with 4096 states and fifteen grade-2 channels, with any continuum transfer stated as an explicit hypothesis. Index and reproduce steps: `experiments_lean/README.md`. Program home: section 8.1.
 
-Pedigree collapse asks what ancestry preservation does when many lineages share that same finite carrier. Identity requires every reached state to remain traceable to one origin. Individuality requires distinct operations to remain distinguishable. The smallest oriented relation that can carry a directional distinction has three members: two contributors and one result. A pedigree is that relation iterated. On 4096 states the ancestral slots of a deep pedigree outnumber the carrier, so distinct histories must share ancestors. The mean time for two lineages to meet is exact, `16900096/4095` generations at full alphabet rank, and it splits into two transient classes with different expectations. Each meeting closes a loop whose route difference is a central translation, equally likely among sixty-four possibilities and nontrivial in 63 of 64 cases. Sixteen two-byte words end in every state. Exchanging the two parental roles is the face exchange of the carrier; together with those translations it forms a gyrogroup on the 4096 states whose gyration is the face exchange exactly when the two routes truly differ. That algebra is the microscopic source of the plaquettes whose residues already appear in holonomy and gravity. Public write-up: `docs/Findings/Analysis_Pedigree_Collapse.md`, with Python certificate and Lean module `cgm_pedigree_collapse_analysis.lean`.
+Pedigree collapse asks what ancestry conservation does when many lineages share that same finite carrier. Identity requires every reached state to remain traceable to one origin. Individuality requires distinct operations to remain distinguishable. The smallest oriented relation that can carry a directional distinction has three members: two contributors and one result. A pedigree is that relation iterated. On 4096 states the ancestral slots of a deep pedigree outnumber the carrier, so distinct histories must share ancestors. The mean time for two lineages to meet is exact, `16900096/4095` generations at full alphabet rank, and it splits into two transient classes with different expectations. Each meeting closes a loop whose route difference is a central translation, equally likely among sixty-four possibilities and nontrivial in 63 of 64 cases. Sixteen two-byte words end in every state. Exchanging the two parental roles is the face exchange of the carrier; together with those translations it forms a gyrogroup on the 4096 states whose gyration is the face exchange exactly when the two routes truly differ. That algebra is the microscopic source of the plaquettes whose residues already appear in holonomy and gravity. Public write-up: `docs/Findings/Analysis_Pedigree_Collapse.md`, with Python certificate and Lean module `cgm_pedigree_collapse_analysis.lean`.
 
 ### Added
 
@@ -219,7 +246,7 @@ The physics analyses treat the hQVM as the machine that checks CGM predictions. 
 
 ## [1.3.9.1-CGM_hQVM_Allometry] - 2026-07-28 to 2026-07-31
 
-Gravity and the Yang–Mills mass-gap construction treat ancestry preservation as continuum balance under displacement and as an aperture floor on gauge excitations. This release carries the same requirement into organismal transport. An organism is read as a bounded source-to-bulk delivery system that must keep distinguishable parts reconstructable from a common metabolic origin. Empirical allometric exponents are identified with evaluations of a source-accessibility exponent `a = d ln C / d ln M` on the hQVM carrier at chirality dimension `d = 6`.
+Gravity and the Yang–Mills mass-gap construction treat ancestry conservation as continuum balance under displacement and as an aperture floor on gauge excitations. This release carries the same requirement into organismal transport. An organism is read as a bounded source-to-bulk delivery system that must keep distinguishable parts reconstructable from a common metabolic origin. Empirical allometric exponents are identified with evaluations of a source-accessibility exponent `a = d ln C / d ln M` on the hQVM carrier at chirality dimension `d = 6`.
 
 The Square-Root Cluster Theorem supplies the holographic floor `a_SR = 1/2`. Three-dimensional geometric similarity supplies the surface exponent `a_surf = 2/3`. The QuBEC thermal shell mean `⟨N⟩ = 3` at `d = 6` fixes the West–Brown–Enquist network exponent `a_bulk = ⟨N⟩/(⟨N⟩+1) = 3/4`, the Kleiber relation. Circulatory time and service radius close at `a_time = 1/4` and `a_service = 1/12`. A continuous flux fraction `μ` interpolates between surface and network endpoints at fixed dimensionality and is identified, as a modeling step, with the chirality-register excitation coordinate. Three independent consistency relations on the family of carriers `hQVM(d)` each select `d = 6`. The continuum aperture `Δ` places a chemical activation energy `E_a = kT/(2Δ) ≈ 0.645 eV` at mammalian core temperature inside the Metabolic Theory of Ecology band. External trait catalogs audit the closed channel basis under OLS and RMA protocols. Development as percolation coverage and city/company scaling are reported as Tier C structural readings.
 
@@ -269,7 +296,7 @@ The construction begins on the finite 4096-state hQVM carrier rather than on the
 
 Compact geometry and percolation fixed the electroweak ruler and the coverage hierarchy on the hQVM kernel. This release carries that same discrete geometry into nuclear structure and fusion phenomenology. Electroweak masses, nuclear binding energies, isomeric excitations, Coulomb barriers, and nuclear shell closures are placed on one logarithmic energy coordinate whose spacing unit is the aperture gap Δ recovered from the W and Z mass ratio. Three readout procedures, the Level, the Square, and the Compass, locate energies, report percolation coverage, and trace explicit move sequences between scales. The shared workspace is the trestleboard.
 
-The forced nuclear class predicts the Th-229m optical isomer and the strong bare scale plus tensor correction reconstructs the deuteron binding energy, both with relative errors near 10⁻⁴ and with no free nuclear parameters. Alpha and beta transitions act as carrier words that preserve chirality shell and shell-parity across the IAEA LiveChart ground-state census. Fusion barriers for seven fuels land on the strong-family rung of the ruler. Measured resonances for five of seven fuels align with percolation landmarks, and the kernel coverage θ(p) supplies a resonance-independent floor under the astrophysical S-factor baseline. The same carrier algebra derives the seven canonical magic numbers 2, 8, 20, 28, 50, 82, and 126 as large-gap closures in a mixed Nilsson spectrum at `(κ, μ) = (1/32, 1/5)`, with κ and μ fixed by the BU holonomy and STF bulk dimension rather than fit to the closure set. Left chirality places j = l + 1/2 below j = l − 1/2, the same ancestry-preservation bias that routes decay. Chirality reversal removes the intruder set 28, 50, 82, and 126 from the dominant gap ranking. Δn = 2 quadrupole mixing is required for those intruders to dominate over the harmonic oscillator remnant.
+The forced nuclear class predicts the Th-229m optical isomer and the strong bare scale plus tensor correction reconstructs the deuteron binding energy, both with relative errors near 10⁻⁴ and with no free nuclear parameters. Alpha and beta transitions act as carrier words that preserve chirality shell and shell-parity across the IAEA LiveChart ground-state census. Fusion barriers for seven fuels land on the strong-family rung of the ruler. Measured resonances for five of seven fuels align with percolation landmarks, and the kernel coverage θ(p) supplies a resonance-independent floor under the astrophysical S-factor baseline. The same carrier algebra derives the seven canonical magic numbers 2, 8, 20, 28, 50, 82, and 126 as large-gap closures in a mixed Nilsson spectrum at `(κ, μ) = (1/32, 1/5)`, with κ and μ fixed by the BU holonomy and STF bulk dimension rather than fit to the closure set. Left chirality places j = l + 1/2 below j = l − 1/2, the same ancestry-conservation bias that routes decay. Chirality reversal removes the intruder set 28, 50, 82, and 126 from the dominant gap ranking. Δn = 2 quadrupole mixing is required for those intruders to dominate over the harmonic oscillator remnant.
 
 ### Added
 
@@ -292,7 +319,7 @@ The forced nuclear class predicts the Th-229m optical isomer and the strong bare
 
 ## [1.3.8-hQVM_Cohomology] - 2026-07-13 to 2026-07-15
 
-The hQVM carrier is a finite state machine, yet its transport graph carries richer local structure than reachability records. This release builds the cohomology layer of the CGM construction chain: a finite covering system on the hQVM transition category that classifies the algebraic obstructions preventing a generator restriction from preserving ancestry globally. Where percolation reports the size of the reachable set, cohomology reports the type of the obstruction that shrank it.
+The hQVM carrier is a finite state machine, yet its transport graph carries richer local structure than reachability records. This release builds the cohomology layer of the CGM construction chain: a finite covering system on the hQVM transition category that classifies the algebraic obstructions preventing a generator restriction from conserving ancestry globally. Where percolation reports the size of the reachable set, cohomology reports the type of the obstruction that shrank it.
 
 The shell populations are derived from the exterior-algebra grading on the six chirality modes, giving a discrete Poincare duality that explains the binomial census instead of only enumerating it. The parity homomorphism is the 1-cocycle whose kernel excludes odd shells under even-weight restriction. The Grothendieck comparison of Boolean Walsh sections against the Hilbert lift on the bipartite carrier delivers a measured constant, K_G^R(2) = square root of 2, and the relaxation gap localizes to the CHSH 2x2 projection. Lefschetz fixed-point and dynamical zeta counts complete the finite obstruction census. The residual aperture Delta = 1 - rho links the BU holonomy to the closure fraction as the obstruction scalar of the same story.
 
@@ -313,13 +340,13 @@ The shell populations are derived from the exterior-algebra grading on the six c
 
 ## [1.3.7-hQVM_Percolation] - 2026-07-02 to 2026-07-06
 
-Ancestry preservation is not an abstract axiom alone. On the hQVM kernel it fixes the shape of connectivity. The 4096-state reachable set Omega is a holographic product of two 64-element constitutional horizons, and restricting the 256 byte generators severs access to that root in a controlled way. The reachable cluster from rest then shrinks as the square of the surviving transport dimension, not as a generic bond-percolation cluster built from scalar nodes.
+Ancestry conservation is not an abstract axiom alone. On the hQVM kernel it fixes the shape of connectivity. The 4096-state reachable set Omega is a holographic product of two 64-element constitutional horizons, and restricting the 256 byte generators severs access to that root in a controlled way. The reachable cluster from rest then shrinks as the square of the surviving transport dimension, not as a generic bond-percolation cluster built from scalar nodes.
 
 This release delivers a percolation programme on that architecture. The Square-Root Cluster Theorem states the rule under fiber-complete restriction. Byte operators act as unclosed spinorial half-cycles on the full product and connect maximally; canonical word operators compose depth-four closure and confine reachability to the 128 horizon states from rest. Five separable percolation thresholds turn on at distinct generator fractions on a single restriction dial, each a stronger recovery of the same root. Every label is exact because reachability, shell support, and event flags are computed by exhaustive census on 4096 states. The hQVM(d) family generalizes the kernel across chirality dimension d with closed-form register-protocol thresholds and square-root scaling verified for d = 1 through 8. Percolation-derived transport closes to the gravitational self-energy identities of the gravity manuscript, linking discrete generator restriction to the exterior integral already established there.
 
 ### Added
 
-- `docs/Findings/Analysis_hQVM_Percolation.md`: universality rule of ancestry preservation; spinorial state space; square-root theorem; byte and word regimes; Q6-class and micro-reference register protocols; critical hierarchy; structural observables; gravity bridge; Appendix A benchmark specification for representation studies.
+- `docs/Findings/Analysis_hQVM_Percolation.md`: universality rule of ancestry conservation; spinorial state space; square-root theorem; byte and word regimes; Q6-class and micro-reference register protocols; critical hierarchy; structural observables; gravity bridge; Appendix A benchmark specification for representation studies.
 - `docs/Findings/Analysis_hQVM_Percolation_Note.md`: companion note with cross-disciplinary reading paths, document and repository map, observable-to-mechanism structure, composition-depth regimes, and Hilbert-lift connection.
 - `experiments/hqvm_percolation_analysis_1.py` through `_4.py`, `hqvm_percolation_analysis_run.py`, and `hqvm_percolation_analysis_results.txt`: byte-regime percolation, word-regime confinement, structural completeness, and deterministic verification gates.
 - `experiments/hqvm_percolation_analysis_5.py` and `hqvm_percolation_analysis_5_results.txt`: hQVM(d) finite-size scaling, exact GF(2) rank distributions, and asymptotic register-protocol thresholds.

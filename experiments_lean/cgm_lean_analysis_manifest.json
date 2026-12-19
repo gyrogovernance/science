@@ -4815,7 +4815,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 5,
-      "statement": "This document states the construction of CGM as a chain of minimal necessities. Each step resolves a specific failure mode left by the previous step, ensuring that ancestry remains preservable under recursive operations. It is written to resolve the ambiguities that remain when reading the separate formal documents.",
+      "statement": "This document states the construction of CGM as a chain of minimal necessities. Each step resolves a specific failure mode left by the previous step, ensuring that ancestry remains conservable under recursive operations. It is written to resolve the ambiguities that remain when reading the separate formal documents.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -4879,7 +4879,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 13,
-      "statement": "Traceability means the operational moment can be reconstructed given the public sequence of operations and the transition law. This reconstructibility is called ancestry preservation.",
+      "statement": "Traceability means the operational moment can be reconstructed given the public sequence of operations and the transition law. This reconstructibility is called ancestry conservation.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -4927,7 +4927,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 19,
-      "statement": "If ancestry is to be preserved under change, two demands must hold jointly: - Identity: The origin must remain recoverable. - Individuality: Operations must produce distinguishable outcomes.",
+      "statement": "If ancestry is to be conserved under change, two demands must hold jointly: - Identity: The origin must remain recoverable. - Individuality: Operations must produce distinguishable outcomes.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -4975,7 +4975,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 27,
-      "statement": "Ancestry preservation under displacement requires that operations remain traceable to their origin. A horizon is the boundary where traceability reaches an extremal, asymmetric configuration: one direction preserves the relation to the source, and the other departs from it. At the horizon, the relationship between operations and their origin saturates.",
+      "statement": "Ancestry conservation under displacement requires that operations remain traceable to their origin. A horizon is the boundary where traceability reaches an extremal, asymmetric configuration: one direction preserves the relation to the source, and the other departs from it. At the horizon, the relationship between operations and their origin saturates.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -5007,7 +5007,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 31,
-      "statement": "In the continuum readout, gravity constitutes the balance condition that preserves ancestry under displacement. The horizon is the boundary of that gravitational preservation.",
+      "statement": "In the continuum readout, gravity constitutes the balance condition that conserves ancestry under displacement. The horizon is the boundary of that gravitational conservation.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -5519,7 +5519,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 111,
-      "statement": "Dual-pole holonomy measures residual phase after a balanced loop. Relative to the aperture scale m_a, the structural fraction rho is almost full; the residual opening is Delta. Within CGM, positive Delta is required for ancestry to remain preservable under dual balance: it is the irreducible rate-distortion gap of a dual channel. If holonomy saturated the aperture completely, reconstruction would lack a residual window and ancestry would freeze.",
+      "statement": "Dual-pole holonomy measures residual phase after a balanced loop. Relative to the aperture scale m_a, the structural fraction rho is almost full; the residual opening is Delta. Within CGM, positive Delta is required for ancestry to remain conservable under dual balance: it is the irreducible rate-distortion gap of a dual channel. If holonomy saturated the aperture completely, reconstruction would lack a residual window and ancestry would freeze.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -5823,7 +5823,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 159,
-      "statement": "When the transitions vary smoothly, the most economical continuous model of “composing displacements while preserving ancestry” is the same structure that appears in special relativity as velocity composition.",
+      "statement": "When the transitions vary smoothly, the most economical continuous model of “composing displacements while conserving ancestry” is the same structure that appears in special relativity as velocity composition.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -6143,7 +6143,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 202,
-      "statement": "Percolation studies which restricted operation sets preserve ancestry globally on the reachable set. The question is: given a subset A of the byte alphabet, does the system still reach all 4096 states from rest with reconstructible ledger ancestry?",
+      "statement": "Percolation studies which restricted operation sets conserve ancestry globally on the reachable set. The question is: given a subset A of the byte alphabet, does the system still reach all 4096 states from rest with reconstructible ledger ancestry?",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -6239,7 +6239,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 214,
-      "statement": "Gravity is the continuum condition preserving ancestry under displacement. The horizon is the boundary of that preservation.",
+      "statement": "Gravity is the continuum condition conserving ancestry under displacement. The horizon is the boundary of that conservation.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -6463,7 +6463,7 @@
       "kind": "document_paragraph",
       "source": "docs/CGM_Logic.md",
       "line": 242,
-      "statement": "- Modal logic: Encodes the five conditions and verifies consistency, independence, and entailments. - Hilbert space: Provides continuous unitary flows and closure verification on the horizon sector. - Lie and gyrogroup: Fixes the unique three-dimensional, six-degree-of-freedom structure. - Finite machine: Realizes the bipartite carrier, horizons, cover, holonomy, and depth structure on the reachable set. - Percolation: Tests ancestry preservation under restricted alphabets. - Gravity and constants: Reads out the same invariants as physical couplings.",
+      "statement": "- Modal logic: Encodes the five conditions and verifies consistency, independence, and entailments. - Hilbert space: Provides continuous unitary flows and closure verification on the horizon sector. - Lie and gyrogroup: Fixes the unique three-dimensional, six-degree-of-freedom structure. - Finite machine: Realizes the bipartite carrier, horizons, cover, holonomy, and depth structure on the reachable set. - Percolation: Tests ancestry conservation under restricted alphabets. - Gravity and constants: Reads out the same invariants as physical couplings.",
       "status": "mapped",
       "role": "source_anchor",
       "mapping": {
@@ -18330,11 +18330,11 @@
       "id": "MODAL-A1-A2-NOT-A5-AT-4",
       "source_hashes": {
         "experiments/cgm_axiomatization_analysis.py": "dbbe1df97f39792c9285c9bed7ea6e3605ddbe6b128893533ec0825ef9add20d",
-        "docs/CGM_Logic.md": "b803570f73902a464a34d2b8ddd31d4e5e1bb8a15ffd5d2b7fcacece9f09417a",
-        "docs/Findings/Analysis_Axiomatization.md": "c53ac661334b8a7667c4a3b7a53987498b6805af6ab68414a25042918a9ff2ae"
+        "docs/CGM_Logic.md": "6b0d0a8b35ff38a686849941b5cd4136a44679303d02712fb91b6296f26e031a",
+        "docs/Findings/Analysis_Axiomatization.md": "fdc9c516401d43a201e07b517142b92f27bf43da3f452f65e34e78fd1f951b37"
       },
       "proof_hashes": {
-        "cgm_axiomatization_analysis.lean": "31c8e9d4aebae5b2b9713da42b72e0601fc0ec06757bb970e4090fbdc4d7e5ca",
+        "cgm_axiomatization_analysis.lean": "7c34b3b054e4a0447baabf640e4770fd7b2cd1e12ece465637bae72f3815a929",
         "cgm_axiomatization_data.lean": "e256465aa25e704b72b09d6a6588b05a2e709df1df57ce20bf15d7bf3cb69a7d",
         "cgm_axiomatization_analysis.py": "3676b036ecb3a7dcf1395d88195a3dfb83ddd7c87269b30372031ac2ea707507"
       },
@@ -18368,10 +18368,10 @@
       "id": "MODAL-A1-A2-TO-A5-AT-3",
       "source_hashes": {
         "experiments/cgm_axiomatization_analysis.py": "dbbe1df97f39792c9285c9bed7ea6e3605ddbe6b128893533ec0825ef9add20d",
-        "docs/Findings/Analysis_Axiomatization.md": "c53ac661334b8a7667c4a3b7a53987498b6805af6ab68414a25042918a9ff2ae"
+        "docs/Findings/Analysis_Axiomatization.md": "fdc9c516401d43a201e07b517142b92f27bf43da3f452f65e34e78fd1f951b37"
       },
       "proof_hashes": {
-        "cgm_axiomatization_analysis.lean": "31c8e9d4aebae5b2b9713da42b72e0601fc0ec06757bb970e4090fbdc4d7e5ca",
+        "cgm_axiomatization_analysis.lean": "7c34b3b054e4a0447baabf640e4770fd7b2cd1e12ece465637bae72f3815a929",
         "cgm_axiomatization_data.lean": "e256465aa25e704b72b09d6a6588b05a2e709df1df57ce20bf15d7bf3cb69a7d",
         "cgm_axiomatization_analysis.py": "3676b036ecb3a7dcf1395d88195a3dfb83ddd7c87269b30372031ac2ea707507"
       },
@@ -18408,10 +18408,10 @@
       "id": "MODAL-FORMULA-SATISFACTION",
       "source_hashes": {
         "experiments/cgm_axiomatization_analysis.py": "dbbe1df97f39792c9285c9bed7ea6e3605ddbe6b128893533ec0825ef9add20d",
-        "docs/Findings/Analysis_Axiomatization.md": "c53ac661334b8a7667c4a3b7a53987498b6805af6ab68414a25042918a9ff2ae"
+        "docs/Findings/Analysis_Axiomatization.md": "fdc9c516401d43a201e07b517142b92f27bf43da3f452f65e34e78fd1f951b37"
       },
       "proof_hashes": {
-        "cgm_axiomatization_analysis.lean": "31c8e9d4aebae5b2b9713da42b72e0601fc0ec06757bb970e4090fbdc4d7e5ca"
+        "cgm_axiomatization_analysis.lean": "7c34b3b054e4a0447baabf640e4770fd7b2cd1e12ece465637bae72f3815a929"
       },
       "status": "verified",
       "evidence": [
@@ -18528,8 +18528,8 @@
       "source_hashes": {
         "experiments/cgm_alpha_analysis.py": "c070300653b2f04d1965bdae750350832c71fbe021ce3890e1be7f61cc04be3a",
         "experiments/cgm_bsm_analysis.py": "5fc13e388ee439a5574bee4c8f72bb26bd9ec945ea0c0585e7b9438e20f39a81",
-        "experiments/hqvm_gravity_common.py": "4d8b8bd00d0765ffe8593589ed1e31e403ff11b7a774872f02513bd9d970f39c",
-        "experiments/hqvm_corrections_analysis_1.py": "a837eff022012cc93eac1c43f1103f9b0ed9531700e021e8010ff60f1d5c3b23",
+        "experiments/hqvm_gravity_common.py": "457ba71ffd4d8e9078729fd9ca1862cc42350435e01ed9c4f08e386a8bb40319",
+        "experiments/hqvm_corrections_analysis_1.py": "fe923ed1aefa81094fe46d4dd8c45b2bd4a81272b66e7db91b12c9e727ac3533",
         "experiments/hqvm_corrections_analysis_2.py": "e221693232906ad41359983eee624bf304c12ace6b01effe82927f95864822d1",
         "docs/Findings/Analysis_CGM_Constants.md": "13a448680119c30d39253c576a98c79b6aeedbdf148d0911929dfd3c46b12b59",
         "docs/Findings/Analysis_Fine_Structure.md": "f39ff5324279ee6f286487266d3be3fcd80e5ad4796d6436de865a00782da4e8"
@@ -18608,7 +18608,7 @@
         "docs/Findings/Analysis_3D_6DOF_Proof.md": "bd9a0b4dbef3c56ea751c5a85a28611f71453e2f6033d715ea2c201345e20630"
       },
       "proof_hashes": {
-        "cgm_3D_6DoF_analysis.lean": "ac40ab6225e83500bb26413ddf14630e1c50d9be88001b3f1919d7e9ca0beb9e"
+        "cgm_3D_6DoF_analysis.lean": "d60b801fc912f54e7607c95cb59251c4b42a93e44efc30f62a4c7f3460302801"
       },
       "status": "verified",
       "evidence": [
@@ -18680,7 +18680,7 @@
       "source_hashes": {
         "experiments/hQVM_CGM_YM_Gap/Yang_Mills_Mass_Gap_common.py": "3b62e66763f0e0b36453107709f853726183ffd51a7179ce2a1982e42f56ea81",
         "experiments/hQVM_CGM_YM_Gap/Yang_Mills_Mass_Gap_1.py": "6065d87459b7872df04597dcb389b2f9c94c4e16d9afd59abdca49a0fea511b0",
-        "docs/Findings/Analysis_hQVM_CGM_YM_Mass_Gap.md": "0bede46b1a7f015f5cc129c76328b6893af298b5508f1f7570894502acb6efd9"
+        "docs/Findings/Analysis_hQVM_CGM_YM_Mass_Gap.md": "9d27bd923a9a318ca638e42e7991a6a75c72df7a8c412760df01b1c40b356a82"
       },
       "proof_hashes": {
         "hqvm_ym_gap_analysis.lean": "c7fb62b8d801c252288de7be34456d52ef5be7ab7a065749e26792e4a304b30e",

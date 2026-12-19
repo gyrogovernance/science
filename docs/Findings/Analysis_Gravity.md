@@ -1,6 +1,6 @@
 # Analysis: Gravity
 
-## Gravitational Theory in the Common Governance Model: Causal Preservation of Ancestry through Identity and Individuality
+## Gravitational Theory in the Common Governance Model: Causal Conservation of Ancestry through Identity and Individuality
 
 ## 1. Introduction
 
@@ -13,7 +13,7 @@ The Holonomic Quantum Virtual Machine (hQVM) is the algorithm that realizes the 
 Results of this analysis:
 
 *   The modal conditions fix three spatial dimensions and six mechanical degrees of freedom. The finite algorithm that realizes those conditions supplies a discrete Gauss law whose dimensionless coupling is π/6, with the angular factor 4π as the flux quantum through any closed surface.
-*   With the electroweak scale as the single dimensional energy anchor, that discrete law predicts Newton's constant to within about three parts per million of the CODATA reference. The fractional offset in G is the transmission image of the same residual in refractive depth, one comparison reported once as coupling and once as depth.
+*   With the electroweak scale as the single dimensional energy anchor, that discrete law predicts Newton's constant to within about 0.101 parts per million of the CODATA reference. The fractional offset in G is the transmission image of the same residual in refractive depth, one comparison reported once as coupling and once as depth.
 *   The continuum theory has a position-dependent gravitational coupling, an exact point-mass exterior, and an effective metric of the form f = 1 − 2ψ. The horizon lies about 15% inward of the Schwarzschild radius; the predicted shadow area is 80% of the GR value. Weak-field solar-system tests recover general relativity at part-per-billion precision.
 *   Gravitational self-energy is finite: E_self = −Mc²/4. Observable mass is four fifths of bare mass. Force is the flux of stress across a closed boundary; gravity's field stress is an inward tension at positive energy density, so the field supplies its own binding. The classical 4/3 inertial factor is incomplete stress accounting; with Laue closure (the static Virial identity) the inertial mass equals the dressed mass.
 *   Antimatter has the same positive gravitational mass as matter. Its gravitomagnetic spin coupling has the opposite sign, with magnitude set by the same anisotropy ratio that fixes the angular structure of gravitational radiation.
@@ -100,7 +100,7 @@ L = T - V
 
 where L is the total freedom, T is the kinetic energy, and V is the potential energy. Freedom is a phase of asymmetry defined through symmetry. Conservation of symmetric asymmetry (parity violation) encodes patterns of chirality in all observable and unobservable phenomena (left- and right-handedness), while also giving rise to three-dimensional space and six degrees of freedom.
 
-The Common Source assumption requires that all distinguishable physical structure preserve ancestry through common origination:
+The Common Source assumption requires that all distinguishable physical structure conserve ancestry through common origination:
 
 ```text
 S → ([R]S ↔ S ∧ ¬([L]S ↔ S))
@@ -132,9 +132,9 @@ With ONA the six-mode spatial payload is complete. The three translational modes
 
 ### 2.4 Intelligence Integrity: Balance Universal (BU)
 
-> **Definition:** Gravity is the universal principle of balance establishing freedom of identity and individuality through preservation of ancestry.
+> **Definition:** Gravity is the universal principle of balance establishing freedom of identity and individuality through conservation of ancestry.
 
-The definition has three load-bearing terms. Identity requires preservation of ancestry; individuality requires distinguishable displacement from that ancestry. If either requirement were absent, the other would be meaningless: preservation without variance erases structure, while variance without preservation erases origin. Balance is the condition under which both remain simultaneously satisfiable under recursive operations. Without depth-four closure, the operational variance from UNA and the reference preservation from ONA would diverge irreconcilably, and the system would lose all memory of its origin.
+The definition has three load-bearing terms. Identity requires conservation of ancestry; individuality requires distinguishable displacement from that ancestry. If either requirement were absent, the other would be meaningless: conservation without variance erases structure, while variance without conservation erases origin. Balance is the condition under which both remain simultaneously satisfiable under recursive operations. Without depth-four closure, the operational variance from UNA and the reference preservation from ONA would diverge irreconcilably, and the system would lose all memory of its origin.
 
 Balance Universal is the interaction among these six degrees of freedom: the three rotational ones from UNA and the three translational ones from ONA. Their joint closure at depth four leaves a residual vibration whose amplitude is the 2.07% aperture. Balance Universal comprises two propositions, Balance Egress and Balance Ingress.
 
@@ -144,7 +144,7 @@ Depth-four balance is reached only after the non-absolute stages. That fixed pre
 
 Composing displacements in a curved geometry yields a non-associative operation, and the gyration operator of gyrogroup algebra [8, 9] restores associativity up to that automorphism. In the continuous physical limit, accumulated gyration appears as rotational structure, and angular momentum measures the conserved gyration. Directional distinction and ancestry persist through translation.
 
-The axioms are constructive. Preserving ancestry under operational displacement forces a specific computational architecture, and the operational sequence of balance dictates the machine that realizes it. In the informational reading of that same closure, Balance Universal is intelligence: the capacity to preserve ancestry while maintaining both identity and individuality under recursive operations. The physical and informational readings are the same BU condition, developed further in Section 7.
+The axioms are constructive. Conserving ancestry under operational displacement forces a specific computational architecture, and the operational sequence of balance dictates the machine that realizes it. In the informational reading of that same closure, Balance Universal is intelligence: the capacity to conserve ancestry while maintaining both identity and individuality under recursive operations. The physical and informational readings are the same BU condition, developed further in Section 7.
 
 #### 2.4.1 BU-Egress: Depth-Four Closure
 Egress Balance (BU-Egress) is the statement that four-step compositions commute across all accessible configurations.
@@ -249,7 +249,7 @@ The two corners share one axis and add, so the loop rotates the frame by the dua
 
 with k(π/4) ≈ 0.485116 and k(m_a) ≈ 0.100748. The opposition threshold π/4 and the Balance amplitude m_a fix this angle with no further freedom. The closure ratio ρ = δ_BU/m_a and the aperture gap Δ = 1 − ρ then follow as definitions. Numerically, m_a ≈ 0.199471140201, ρ ≈ 0.979300454497, and Δ ≈ 0.020699545503. Appendix G collects these constants.
 
-This angle is the curvature unit of the discrete manifold. Continuum preservation of ancestry under displacement identifies the dual-pole rotation with curvature, so each plaquette of the finite carrier carries δ_BU as its Regge deficit [52]. Section 4 defines the plaquettes and shells; Section 5 sums the deficit into the refractive depth that sets the Newtonian coupling.
+This angle is the curvature unit of the discrete manifold. Continuum conservation of ancestry under displacement identifies the dual-pole rotation with curvature, so each plaquette of the finite carrier carries δ_BU as its Regge deficit [52]. Section 4 defines the plaquettes and shells; Section 5 sums the deficit into the refractive depth that sets the Newtonian coupling.
 
 The magnitude of the rotation and its direction separate. The angle δ_BU depends only on the Balance amplitude and the opposition threshold. The fuller traversal UNA → ONA → BU+ → BU− → ONA → UNA preserves that angle while rotating its axis, through the conjugation R_pal = A⁻¹ R_BU A with A the UNA-ONA gyration [33, 34]. The coupling strength is therefore a single number fixed by the balance geometry, while the direction of the curvature follows the surrounding configuration.
 
@@ -290,7 +290,7 @@ The Laplacian (∇²) measures how a field spreads outward from a source, and th
 
 ### 3.2 Gravitational Causality
 
-Under the same definition, causality takes the form of a strict operational sequence. Operational coherence against dispersion follows that sequence, whose physical structure is the four-stage cycle of ancestry preservation.
+Under the same definition, causality takes the form of a strict operational sequence. Operational coherence against dispersion follows that sequence, whose physical structure is the four-stage cycle of ancestry conservation.
 
 In standard physics zero momentum is an arbitrary coordinate choice. With unity and opposition non-absolute, kinetic individuality comes first, so pure rest has to be maintained dynamically. Memory reconstruction fails if the configuration disperses without bound. Under coherent operational closure the shell displacement over every operational cycle is the invariant D = 24, computed across all 64 mass configurations. In the continuum, that closure appears as bounded spatial spread. With I = ∫ ρ r² d³x the second moment of the mass distribution,
 
@@ -304,9 +304,9 @@ For a stationary bound configuration the left-hand side vanishes. With the isotr
 2T + V = 0
 ```
 
-The condition is a strict logical consequence of ancestry preservation. The total energy T + V = −T stays finite and negative. Because gravitational binding holds the momentum of the configuration at zero, the rest energy relation E = mc2 follows from operational closure.
+The condition is a strict logical consequence of ancestry conservation. The total energy T + V = −T stays finite and negative. Because gravitational binding holds the momentum of the configuration at zero, the rest energy relation E = mc2 follows from operational closure.
 
-The Virial terms map onto the four-stage recursion. Kinetic energy T follows the translational degrees of freedom (ONA), and binding potential V follows the rotational degrees of freedom (UNA). Their depth-four closure at Balance Universal leaves a residual vibration at 2.07% aperture amplitude. Under BU-Egress the identity channel closes algebraically. Under BU-Ingress the prior conditions are reconstructed from the closed state through geometric propagation. At gravitational horizons the depth-four algebraic identity remains available, while reconstructive propagation reaches its geometric limit where the metric coefficient f vanishes.
+The Virial terms map onto the four-stage recursion. Kinetic energy T follows the rotational degrees of freedom (UNA), and binding potential V follows the translational degrees of freedom (ONA). Their depth-four closure at Balance Universal leaves a residual vibration at 2.07% aperture amplitude. Under BU-Egress the identity channel closes algebraically. Under BU-Ingress the prior conditions are reconstructed from the closed state through geometric propagation. At gravitational horizons the depth-four algebraic identity remains available, while reconstructive propagation reaches its geometric limit where the metric coefficient f vanishes.
 
 Halting momentum requires continuous internal stress, which measures the physical exertion of preserving the causal sequence. Confining directional momentum produces a symmetric stress tensor:
 
@@ -318,7 +318,7 @@ Isotropic pressure occupies the one-dimensional trace sector and governs overall
 
 Local momentum balance reads ∂_t(ρ v_i) + ∂_j Π_{ij} = 0. The force on a region is the flux of stress through its closed boundary, F_i = −∮ Π_{ij} n_j dA, and Q_G = 4π gives the solid-angle measure of that surface.
 
-Under this account Newton's three laws express a single divergence structure. Persistence corresponds to UNA: the binding term V keeps the spread bounded, so with no stress flux through the boundary the total momentum stays constant. Response to interaction corresponds to ONA: the momentum flux term 2T enters dP_i/dt through the boundary flux. Closure corresponds to BU: because force is the divergence of a symmetric stress, internal forces cancel in pairs in the total. CS, the chirality seed, precedes all three laws. This reading matches the T → ONA, V → UNA assignment above and requires no separate assignment of Egress and Ingress to stress components.
+Under this account Newton's three laws express a single divergence structure. Persistence corresponds to ONA: the binding term V keeps the spread bounded, so with no stress flux through the boundary the total momentum stays constant. Response to interaction corresponds to UNA: the momentum flux term 2T enters dP_i/dt through the boundary flux. Closure corresponds to BU: because force is the divergence of a symmetric stress, internal forces cancel in pairs in the total. CS, the chirality seed, precedes all three laws. This reading matches the T → UNA, V → ONA assignment above and requires no separate assignment of Egress and Ingress to stress components.
 
 ## 4. The hQVM Kernel
 
@@ -1052,7 +1052,7 @@ Inflationary observables follow on the Δ ruler. The coordinate ψ is optical de
 The Planck anchor E_CS is the UV focus of optical conjugacy (E_UV E_IR = E_CS v/(4π²)), the endpoint E_ref(1) of the depth coordinate, and the limit where optical redshift z_opt = 1/(1−ψ) − 1 diverges. Metric redshift from f = 1 − 2ψ diverges at ψ = 1/2. The point-mass exterior satisfies 0 ≤ ψ ≤ 1/2, so the UV anchor is a ruler position. Every IR measurement carries a UV conjugate through K. Holographic closure |H|² = |Ω| and r_s/R_H ≈ 1 place the observable universe on the Schwarzschild threshold in the interior read.
 
 ## 7. Implications and Conclusion
-This manuscript derived gravity from a single requirement, the Preservation of Ancestry, in the explicit form given by the formal Definition: Gravity is the universal principle of balance establishing freedom of identity and individuality through preservation of ancestry. The field equation, the coupling constant structure, the spin-2 character, and the nonlinear extension to the Einstein equations follow as entailments.
+This manuscript derived gravity from a single requirement, the Conservation of Ancestry, in the explicit form given by the formal Definition: Gravity is the universal principle of balance establishing freedom of identity and individuality through conservation of ancestry. The field equation, the coupling constant structure, the spin-2 character, and the nonlinear extension to the Einstein equations follow as entailments.
 
 Three results anchor the derivation:
 
@@ -1066,7 +1066,7 @@ Three results anchor the derivation:
 
     yields G_pred about 0.101 ppm below the reference measurement, and the exponent 5 is confirmed by three independent arguments (STF dimension, bulk shell count, and carrier-trace polynomial).
 
-The Virial condition 2T + V = 0 is a structural consequence of ancestry preservation. Under coherent closure, net displacement is zero every cycle, and the kernel invariant D = 24 is the discrete witness of this fact: the rest frame is held against dispersion by the same closure. The rest energy relation E = mc2 is then an entailment of closure.
+The Virial condition 2T + V = 0 is a structural consequence of ancestry conservation. Under coherent closure, net displacement is zero every cycle, and the kernel invariant D = 24 is the discrete witness of this fact: the rest frame is held against dispersion by the same closure. The rest energy relation E = mc2 is then an entailment of closure.
 
 The nonlinear extension closes analytically. The position-dependent coupling G(ψ) = G₀ exp(g₁ψ) follows from optical conjugacy, the Δ ruler, and STF attenuation, with g₁ fixed by kernel invariants. The point-mass solution ψ(s) = −(1/g₁) ln(1 − g₁/s) is exact, and the effective metric f = 1 − 2ψ satisfies the Einstein field equations through a scalar-tensor representation in which ψ is algebraically slaved to the closure structure. Under the Lagrange multiplier the propagating scalar of ω_BD = 0 Brans-Dicke theory is absent, so γ = 1, η_N = 0, and there is no scalar gravitational radiation. PPN parameters γ = 1 and β_eff(ψ) = 1 + |g₁|ψ/2 satisfy the Cassini and lunar-ranging constraints, and the position-dependent activation has no analogue in constant-parameter theories.
 
@@ -1115,9 +1115,9 @@ The vacuum refractive index is n = 1/√(1 − 2ψ), originating from the two Z2
 
 Coupling constants emerge from the BU invariants Q_G, δ_BU, and m_a as derived parameters. The gravitational coupling follows from kernel invariants, aperture geometry, and one energy anchor (v). The electromagnetic coupling follows from the same aperture geometry at a different depth. Their product is fixed by the closure ratio alone. The shell structure has both a monopole (1 component) and a quadrupole (5 components) decomposition, which is the spectral room for the full Standard Model. Under the companion compact geometry analysis (Analysis_Compact_Geometry.md), electroweak, lepton, and quark mass coordinates sit on the same Δ ruler, with the W/Z ratio recovering Δ to 8.34 × 10⁻¹⁰. The CKM closure ansatz and a full SU(3) colour derivation are active research leads pending predeclared null-model audits.
 
-The same closure structure has two readings. In the physical reading, the BU condition is the operational realization of the normative gravity definition under displacement. In the informational reading, the same BU condition is intelligence, defined operationally as preserving ancestry while maintaining both identity and individuality under recursive operations. Under the hQVM kernel this cycle is a deterministic transport rule. Curvature is the derived observable of transport non-commutativity, read from plaquette holonomy and accumulated as the Regge action τ_G. The coupling G(ψ) is the continuum projection of this accumulated holonomy under the aperture ruler.
+The same closure structure has two readings. In the physical reading, the BU condition is the operational realization of the normative gravity definition under displacement. In the informational reading, the same BU condition is intelligence, defined operationally as conserving ancestry while maintaining both identity and individuality under recursive operations. Under the hQVM kernel this cycle is a deterministic transport rule. Curvature is the derived observable of transport non-commutativity, read from plaquette holonomy and accumulated as the Regge action τ_G. The coupling G(ψ) is the continuum projection of this accumulated holonomy under the aperture ruler.
 
-Under the normative definition, causality is preserved through ancestry preservation under displacement. Light is the common advance rate of reconstructible spatial displacement. Mass is accumulated ancestry structure. Inertia is the invariance of that ancestry under motion. Curvature redistributes spatial and temporal measure so the light rate remains locally preserved. The same closed structure yields the quarter binding energy, the stress resolution of the 4/3 factor, the 4/5 dressing of bare mass, and the causal completion of quantum evolution as a reconstructible record.
+Under the normative definition, causality is conserved through ancestry conservation under displacement. Light is the common advance rate of reconstructible spatial displacement. Mass is accumulated ancestry structure. Inertia is the invariance of that ancestry under motion. Curvature redistributes spatial and temporal measure so the light rate remains locally preserved. The same closed structure yields the quarter binding energy, the stress resolution of the 4/3 factor, the 4/5 dressing of bare mass, and the causal completion of quantum evolution as a reconstructible record.
 
 ---
 ## Appendix A: Formal Modal Logic

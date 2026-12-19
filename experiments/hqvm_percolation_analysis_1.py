@@ -17,12 +17,12 @@ It is the FIRST of three complementary scripts:
   * hqvm_percolation_analysis_run.py  -- runner for the full study (1, 2, 3).
 
 Percolation in CGM is NOT the classical imposition of random edge-deletion
-onto a pre-existing graph.  It is the study of how preservation of ancestry
+onto a pre-existing graph.  It is the study of how conservation of ancestry
 propagates through Omega as a function of the available transition alphabet.
 
 The transition structure IS the observational process.  The question is:
 under what conditions on the available byte alphabet does the system achieve
-global preservation of ancestry (constitutional spanning)?
+global conservation of ancestry (constitutional spanning)?
 
 All classification axes are CGM-native:
   - Family (K4 gauge sector: id, S, C, F)

@@ -2,7 +2,7 @@
 
 > Specification for a dataset for training AI systems on the Common Governance Model (CGM).
 
-This document defines a **single-file dataset format** (`cgm_dataset.jsonl`) that can be incrementally constructed from the CGM documentation (e.g., `README.md`, `docs/CGM_Program.md`, analysis notes, etc.).
+This document defines a **single-file dataset format** (`cgm_dataset_main.jsonl`) that can be incrementally constructed from the CGM documentation (e.g., `README.md`, `docs/CGM_Program.md`, analysis notes, etc.).
 
 The goals are:
 
@@ -17,7 +17,7 @@ The goals are:
 
 The dataset is stored as a **JSON Lines** file:
 
-- File name: `cgm_dataset.jsonl`
+- File name: `cgm_dataset_main.jsonl`
 - Each line: one JSON object (a “record” or “example”)
 - No arrays at top level; each line is independent
 
@@ -76,6 +76,8 @@ Use one of:
 - `axiom`: Foundational conditions and logical axioms.
 - `derivation`: Mathematical or logical derivations (e.g., 3D necessity).
 - `invariant`: Geometric or physical invariants (e.g., `Q_G = 4π`).
+- `representational`: Hilbert-space, operator, and concrete-model constructions (e.g., GNS representation, `L²(S²)` realization).
+- `interpretation`: The physical or philosophical reading the documents assign to a formal result.
 - `prediction`: Concrete predictions CGM makes about observables.
 - `cosmology`: Cosmological interpretation and results.
 - `particle_physics`: Particle physics and energy scales.

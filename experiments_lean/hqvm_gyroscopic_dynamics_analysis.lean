@@ -150,7 +150,7 @@ theorem wTwo_shape_step (m : Fin 64) (s : State) :
     fin_cases m <;> decide
   simp only [step, chirality]
   rw [h0, h1, hb]
-  bv_decide
+  simp [BitVec.xor_assoc, BitVec.xor_comm, xor_left_comm]
 
 set_option maxRecDepth 100000 in
 /-- The square of W2 closes with the identity on every state. -/
@@ -172,7 +172,7 @@ theorem wTwo_cycle_closes (m : Fin 64) (s : State) :
     [familyZero m, familyOne m, familyZero m, familyOne m] by rfl]
   simp only [runWord, step, State.mk.injEq]
   rw [h0, h1, hb]
-  constructor <;> bv_decide
+  constructor <;> simp [BitVec.xor_assoc, xor_left_comm]
 
 /-- The family-10 byte of micro-reference m. -/
 def familyTwo (m : Fin 64) : ByteData := byteTable[2 * m.val]!
@@ -214,7 +214,7 @@ theorem familyWord_step (m : Fin 64) (s : State) :
     simp only [familyThree, familyOne]; fin_cases m <;> decide
   simp only [familyWord, runWord, step, State.mk.injEq]
   rw [hA0, hA1, hA2, hA3, hB01, hB23, hB13]
-  constructor <;> bv_decide
+  constructor <;> simp [BitVec.xor_assoc]
 
 set_option maxRecDepth 100000 in
 /-- The eight-byte Z2 cycle closes with the identity on every state. -/
@@ -227,5 +227,336 @@ theorem zTwo_cycle_closes (m : Fin 64) (s : State) :
     rw [BitVec.xor_assoc, BitVec.xor_self, BitVec.xor_zero]
 
 end Mirror
+
+section Clock
+
+/- The clock obstruction. One F-cycle displaces by Diag(0x3f) and two
+   cycles close (familyWord_step, zTwo_cycle_closes), so the record
+   reached after n cycles depends only on n % 2. Any elapsed-time
+   assignment that is additive over concatenation and depends only on
+   that record is therefore zero on one cycle: the record group has
+   order two, and the only additive hom from an order-two group to the
+   reals is zero. This does not rule out a clock on ordered histories;
+   it rules out recovering one from the endpoint record alone. -/
+
+/-- An additive, parity-dependent time on cycle counts is zero at one
+    cycle. `T` is any candidate elapsed time as a function of the number
+    of completed F-cycles, `hadd` its additivity over concatenation, and
+    `hpar` the fact that it depends only on the record, which is the
+    endpoint parity (order two). -/
+theorem cycle_time_zero (T : ℕ → ℝ) (hadd : ∀ a b, T (a + b) = T a + T b)
+    (hpar : ∀ a b, a % 2 = b % 2 → T a = T b) : T 1 = 0 := by
+  have h0 : T 0 = 0 := by
+    have h := hadd 0 0
+    simp only [Nat.zero_add] at h
+    linarith
+  have h2 : T 2 = T 0 := hpar 2 0 (by norm_num)
+  have h12 : T 2 = T 1 + T 1 := by simpa using hadd 1 1
+  linarith
+
+/-- The same statement in group form: every additive hom from the
+    order-two record group to the reals vanishes. -/
+theorem zmod_two_hom_eq_zero (f : ZMod 2 →+ ℝ) : f = 0 := by
+  ext x
+  fin_cases x
+  · simp
+  · have h : (2 : ℕ) • f 1 = 0 := by
+      rw [← map_nsmul]
+      have h2 : (2 : ℕ) • (1 : ZMod 2) = 0 := by decide
+      rw [h2, map_zero]
+    simpa using h
+
+/-- The positive companion: additivity alone is satisfiable with a nonzero
+    value, by the lift T n = n TF of the half-cycle count. The obstruction is
+    therefore the parity dependence (endpoint memory), not additivity. -/
+theorem lift_clock_exists (TF : ℝ) (hTF : TF ≠ 0) :
+    ∃ T : ℕ → ℝ, (∀ a b, T (a + b) = T a + T b) ∧ T 1 ≠ 0 := by
+  refine ⟨fun n => n * TF, fun a b => by push_cast; ring, ?_⟩
+  simpa using hTF
+
+end Clock
+
+section Anchors
+
+/- Exact identities used by the dimensionful split of c and h
+   (hqvm_cgm_gyroscopic_dynamics_4.py). None of these fixes a value;
+   each states which combination is structural and which is degenerate. -/
+
+/-- The aperture identity Q_G m_a^2 = 1/2 with Q_G = 4 pi and
+    m_a = 1/(2 sqrt(2 pi)). -/
+theorem aperture_identity :
+    4 * Real.pi * (1 / (2 * Real.sqrt (2 * Real.pi))) ^ 2 = 1 / 2 := by
+  have hp : Real.pi ≠ 0 := Real.pi_ne_zero
+  have hs : Real.sqrt (2 * Real.pi) ≠ 0 := by positivity
+  field_simp
+  rw [Real.sq_sqrt (by positivity)]
+  ring
+
+/-- The c-power bookkeeping factor 2 pi / G_kernel equals 12. -/
+theorem cycle_factor : 2 * Real.pi / (Real.pi / 6) = 12 := by
+  have hp : Real.pi ≠ 0 := Real.pi_ne_zero
+  field_simp
+  ring
+
+/-- Stage actions are threshold angles in aperture units, S_X = theta_X / m_a. The
+    horizon partition theta_CS = theta_UNA + theta_ONA with theta_CS = pi/2 and
+    theta_ONA = pi/4 gives S_CS = 2 S_ONA exactly, for any aperture. -/
+theorem stage_action_closure (ma : ℝ) :
+    (Real.pi / 2) / ma = 2 * ((Real.pi / 4) / ma) := by ring
+
+/-- The commutator quantum is the ONA action. With m_a = 1/(2 sqrt(2 pi)),
+    K_QG = S_ONA = S_CS/2 = (pi/4)/m_a. -/
+noncomputable def kqg : ℝ := (Real.pi / 4) / (1 / (2 * Real.sqrt (2 * Real.pi)))
+
+/-- K_QG times the aperture is the ONA angle pi/4. -/
+theorem kqg_times_aperture : kqg * (1 / (2 * Real.sqrt (2 * Real.pi))) = Real.pi / 4 := by
+  unfold kqg
+  field_simp
+
+/-- The square of the action quantum is pi^3/2. -/
+theorem kqg_square : kqg ^ 2 = Real.pi ^ 3 / 2 := by
+  unfold kqg
+  have hp : Real.pi ≠ 0 := Real.pi_ne_zero
+  have hs : Real.sqrt (2 * Real.pi) ≠ 0 := by positivity
+  field_simp
+  rw [Real.sq_sqrt (by positivity)]
+  ring
+
+/-- The CS and ONA actions multiply to a cube of pi: since S_CS = 2 K_QG,
+    S_CS S_ONA = 2 K_QG^2 = pi^3. -/
+theorem cs_ona_action_product : 2 * kqg * kqg = Real.pi ^ 3 := by
+  have h : kqg ^ 2 = Real.pi ^ 3 / 2 := kqg_square
+  rw [sq] at h
+  linarith
+
+/-- The CS action times the aperture returns the CS angle pi/2. -/
+theorem cs_action_times_aperture :
+    (Real.pi / 2) / (1 / (2 * Real.sqrt (2 * Real.pi))) *
+      (1 / (2 * Real.sqrt (2 * Real.pi))) = Real.pi / 2 := by
+  field_simp
+
+/-- The full solid angle is six copies of the cube-root phase 2 pi/3, the phase
+    whose imaginary part sqrt(3)/2 enters the geometric mean action. -/
+theorem solid_angle_six_cube_root_phases : 4 * Real.pi = 6 * (2 * Real.pi / 3) := by ring
+
+/-- The action quantum is a function of the solid-angle quantum alone:
+    K_QG = (pi/4) sqrt(2 Q_G) with Q_G = 4 pi. The quantum of gravity fixes the
+    quantum of action up to the ONA angle pi/4. -/
+theorem kqg_from_solid_angle : kqg = (Real.pi / 4) * Real.sqrt (2 * (4 * Real.pi)) := by
+  unfold kqg
+  have h4 : Real.sqrt (2 * (4 * Real.pi)) = 2 * Real.sqrt (2 * Real.pi) := by
+    have h : 2 * (4 * Real.pi) = 4 * (2 * Real.pi) := by ring
+    rw [h, Real.sqrt_mul (by norm_num : (0:ℝ) ≤ 4)]
+    norm_num
+  rw [h4]
+  field_simp
+
+/-- The vacuum constants carry the full solid angle. With Coulomb's law written
+    through the electrostatic anchor C_e = alpha hbar c and the elementary
+    charge, eps0 = e^2 / (4 pi alpha hbar c), the magnetic constant is
+    mu0 = 1/(eps0 c^2) = 4 pi alpha hbar / (e^2 c) = Q_G alpha hbar / (e^2 c). -/
+theorem vacuum_permeability_from_solid_angle
+    (alpha hbar c e : ℝ) (ha : alpha ≠ 0) (hh : hbar ≠ 0) (hc : c ≠ 0) (he : e ≠ 0) :
+    (1 : ℝ) / ((e ^ 2 / (4 * Real.pi * alpha * hbar * c)) * c ^ 2) =
+      4 * Real.pi * alpha * hbar / (e ^ 2 * c) := by
+  field_simp
+
+/-- The base coupling has two equivalent forms, delta^4/m = (delta/m)^4 m^3. -/
+theorem alpha_base_form (d m : ℝ) (hm : m ≠ 0) :
+    d ^ 4 / m = (d / m) ^ 4 * m ^ 3 := by
+  field_simp
+
+/-- A mass-only electroweak anchor degenerates the split: with v = M c^2 the
+    gravity combination G v^2 / (hbar c^5) equals G M^2 / (hbar c), the same
+    product that the electrostatic relation fixes. Hence no split of c and
+    h follows from a mass anchor. -/
+theorem mass_anchor_degeneracy (G M c hbar : ℝ) (hc : c ≠ 0) (hh : hbar ≠ 0) :
+    G * (M * c ^ 2) ^ 2 / (hbar * c ^ 5) = G * M ^ 2 / (hbar * c) := by
+  field_simp
+
+/-- The conversion-factor gauge: under c -> lam*c, hbar -> hbar/lam^5 the
+    gravity closure product hbar*c^5 is invariant, since the rescaled product
+    is (hbar/lam^5)*(lam*c)^5 = hbar*c^5. -/
+theorem gauge_closure_invariant (hbar c lam : ℝ) (hl : lam ≠ 0) :
+    (hbar / lam ^ 5) * (lam * c) ^ 5 = hbar * c ^ 5 := by
+  field_simp
+
+/-- Under the same gauge alpha rescales by lam^4, so the machine-to-SI
+    conversion factor lambda is fixed by the alpha ratio:
+    alpha0/alpha = lam^4 with lam = (alpha0/alpha)^(1/4). -/
+theorem gauge_alpha_rescale (C hbar c lam : ℝ) (hl : lam ≠ 0) :
+    C / ((hbar / lam ^ 5) * (lam * c)) = lam ^ 4 * (C / (hbar * c)) := by
+  field_simp
+end Anchors
+
+section LeptonLayer
+
+/- The lepton carrier layer closes the dimensional ledger left open by the
+   c/hbar split (hqvm_cgm_gyroscopic_dynamics_4.py, section II). Placing the
+   electron on the Delta-ruler makes r = m c^2 / v a carrier quantity, and the
+   gravity closure acquires a lepton form. These theorems certify the algebra
+   only; none of them fixes a value.
+
+   Two carrier relations are used throughout:
+
+     (G)   G = gamma_G * hbar * c^5 / v^2        the gravity anchor
+     (M)   r = m * c^2 / v                      the lepton mass relation
+
+   and the electrostatic anchor C_e = alpha * hbar * c appears only where it
+   is named explicitly. -/
+
+/-- The alpha-free companion: from the gravity anchor and the lepton mass
+    relation alone,
+
+      G m^2 / (hbar c) = gamma_G r^2.
+
+    The electrostatic anchor does not enter. The right-hand side is the gravity
+    kernel times the square of the lepton's depth on the Delta-ruler. -/
+theorem lepton_gravity_companion
+    (G gamma_G hbar c v m r : ℝ)
+    (hG : G = gamma_G * hbar * c ^ 5 / v ^ 2)
+    (hM : r = m * c ^ 2 / v)
+    (hv : v ≠ 0) (hc : c ≠ 0) (hm : m ≠ 0) (hh : hbar ≠ 0) :
+    G * m ^ 2 / (hbar * c) = gamma_G * r ^ 2 := by
+  rw [hG, hM]
+  field_simp
+
+/-- The full closure: with the electrostatic anchor C_e = alpha * hbar * c, the
+    gravitational-to-electromagnetic force ratio for a lepton of mass m is
+
+      G m^2 / C_e = gamma_G * (m c^2 / v)^2 / alpha.
+
+    The right-hand side uses only carrier quantities: gamma_G from the gravity
+    kernel and m c^2 / v from the lepton layer. -/
+theorem lepton_gravity_closure
+    (G gamma_G alpha hbar c v m : ℝ)
+    (hG : G = gamma_G * hbar * c ^ 5 / v ^ 2)
+    (hv : v ≠ 0) (hc : c ≠ 0) (hm : m ≠ 0) (ha : alpha ≠ 0) (hh : hbar ≠ 0) :
+    G * m ^ 2 / (alpha * hbar * c) = gamma_G * (m * c ^ 2 / v) ^ 2 / alpha := by
+  rw [hG]
+  field_simp
+
+/-- The alpha-free companion is the closure with alpha removed: dividing the
+    closure by alpha and using C_e = alpha hbar c recovers
+    G m^2 / (hbar c) = gamma_G (m c^2 / v)^2. -/
+theorem lepton_closure_divides_by_alpha
+    (G gamma_G alpha hbar c v m : ℝ)
+    (hG : G = gamma_G * hbar * c ^ 5 / v ^ 2)
+    (hh : hbar ≠ 0) (hc : c ≠ 0) (hv : v ≠ 0) (hm : m ≠ 0) :
+    G * m ^ 2 / (alpha * hbar * c) = gamma_G * (m * c ^ 2 / v) ^ 2 / alpha
+      → G * m ^ 2 / (hbar * c) = gamma_G * (m * c ^ 2 / v) ^ 2 := by
+  intro h
+  rw [hG] at h ⊢
+  field_simp
+
+end LeptonLayer
+
+section Horizon
+
+/- Horizon thermodynamics of the static exterior (Analysis_Gravity 5.4).
+   With f = 1 - 2 psi and psi(s) = -(1/g1) log(1 - g1/s) in units of the
+   gravitational radius, the horizon psi = 1/2 sits at s_h = g1/(1 - e^(-g1/2))
+   and the surface gravity is kappa = -psi'(s_h) = e^(g1/2)/s_h^2. The ratio to
+   the Schwarzschild value 1/(4 s_h^2) at the same horizon is (sinh x / x)^2
+   with x = g1/4, which is 1 + g1^2/48 + O(g1^4). -/
+
+/-- The horizon of the exterior is where the potential reaches 1/2. -/
+theorem horizon_location (g1 : ℝ) (hg1 : g1 ≠ 0) :
+    -(1 / g1) * Real.log (1 - g1 / (g1 / (1 - Real.exp (-g1 / 2)))) = 1 / 2 := by
+  have h1 : 1 - Real.exp (-g1 / 2) ≠ 0 := by
+    intro h
+    have : Real.exp (-g1 / 2) = 1 := by linarith
+    have h0 : -g1 / 2 = 0 := Real.exp_strictMono.injective (by rw [this, Real.exp_zero])
+    exact hg1 (by linarith)
+  have h2 : g1 / (g1 / (1 - Real.exp (-g1 / 2))) = 1 - Real.exp (-g1 / 2) := by
+    field_simp
+  rw [h2]
+  rw [show 1 - (1 - Real.exp (-g1 / 2)) = Real.exp (-g1 / 2) by ring]
+  rw [Real.log_exp]
+  field_simp
+
+/-- With u = e^(g1/4) the horizon radius is s_h = g1/(1 - 1/u^2) and the
+    dimensionless surface gravity is 4 kappa r_g = 4 u^2/s_h^2. Since
+    g1/4 = log u, this equals (sinh x / x)^2 at x = g1/4. -/
+theorem surface_gravity_ratio (g1 : ℝ) (hg1 : g1 ≠ 0) :
+    (Real.sinh (g1 / 4) / (g1 / 4)) ^ 2
+      = 4 * (Real.exp (g1 / 2) / (g1 / (1 - Real.exp (-g1 / 2))) ^ 2) := by
+  have h4 : g1 / 4 ≠ 0 := div_ne_zero hg1 (by norm_num)
+  have hexp2 : Real.exp (-(g1 / 4)) = 1 / Real.exp (g1 / 4) := by
+    rw [Real.exp_neg, one_div]
+  have hsinh : Real.sinh (g1 / 4) = (Real.exp (g1 / 4) - 1 / Real.exp (g1 / 4)) / 2 := by
+    rw [Real.sinh_eq, hexp2]
+  rw [hsinh]
+  have hx : (1 - Real.exp (-g1 / 2)) = (Real.exp (g1 / 4) ^ 2 - 1) / Real.exp (g1 / 4) ^ 2 := by
+    have hneg : Real.exp (-g1 / 2) = 1 / Real.exp (g1 / 4) ^ 2 := by
+      rw [show -g1 / 2 = -((g1 / 4) + (g1 / 4)) by ring, Real.exp_neg]
+      rw [Real.exp_add]
+      rw [show Real.exp (g1 / 4) * Real.exp (g1 / 4) = Real.exp (g1 / 4) ^ 2 by ring]
+      rw [one_div]
+    rw [hneg]
+    field_simp
+  rw [hx]
+  have hE : Real.exp (g1 / 2) = Real.exp (g1 / 4) * Real.exp (g1 / 4) := by
+    rw [← Real.exp_add]
+    congr 1
+    ring
+  rw [hE]
+  have hE0 : Real.exp (g1 / 4) ≠ 0 := Real.exp_ne_zero _
+  set u := Real.exp (g1 / 4)
+  have hu : 0 < u := Real.exp_pos _
+  have hu1 : u ≠ 1 := by
+    intro h
+    have h0 : Real.exp (g1 / 4) = Real.exp 0 := by rw [Real.exp_zero]; exact h
+    have : g1 / 4 = 0 := Real.exp_strictMono.injective h0
+    exact h4 this
+  have h2 : u ^ 2 - 1 ≠ 0 := by
+    intro h
+    have h1 : u ^ 2 = 1 := by linarith
+    have : u = 1 := by nlinarith [hu]
+    exact hu1 this
+  have hlog : Real.log u = g1 / 4 := by rw [show u = Real.exp (g1 / 4) from rfl, Real.log_exp]
+  have hg4 : g1 = 4 * Real.log u := by rw [hlog]; ring
+  rw [hg4]
+  have hu' : u = Real.exp (4 * Real.log u / 4) := by rw [mul_div_cancel_left₀ _ (by norm_num)]; exact (Real.exp_log hu).symm
+  conv_lhs => rw [hu']
+  conv_rhs => rw [hu']
+  have hL : 4 * Real.log u / 4 = Real.log u := mul_div_cancel_left₀ _ (by norm_num)
+  rw [hL, Real.exp_log hu]
+  field_simp
+  ring
+end Horizon
+
+section Torsion
+
+/- The membrane analogy (Prandtl) on the shape base: the 64 shapes form the
+   6-cube, and the fibre is static exactly at the two horizons chi = 0 and
+   chi = 63 (fibre_static_iff), so the membrane is pinned there. The deflection
+   by shell f solves the shell-quotient Poisson equation
+   L f k = k (f k - f (k-1)) + (6-k) (f k - f (k+1)) = 1
+   and the torsion constant of the section is four times the weighted volume
+   (the factor four is the lattice normalization, fixed against the continuum
+   circle where it reproduces J = pi R^4/2). -/
+
+/-- The membrane deflection by shell, the exact solution of L f = 1. -/
+noncomputable def membrane (k : ℕ) : ℝ :=
+  k * (6 - k) * (973/540 - (103/540) * k * (6 - k) + (1/135) * k ^ 2 * (6 - k) ^ 2)
+
+/-- The deflection satisfies the discrete Poisson equation with unit source. -/
+theorem membrane_poisson (k : ℕ) (h1 : 1 ≤ k) (h6 : k ≤ 5) :
+    (k:ℝ) * (membrane k - membrane (k-1)) + (6-k) * (membrane k - membrane (k+1)) = 1 := by
+  interval_cases k <;> norm_num [membrane]
+
+/-- The weighted membrane volume over the shell populations. -/
+theorem membrane_volume :
+    ∑ k ∈ Finset.range 7, (Nat.choose 6 k : ℝ) * membrane k = 1096/3 := by
+  norm_num [Finset.sum_range_succ, membrane, Nat.choose]
+
+/-- The torsion constant of the shape base, 4 V = 4384/3 = 32 * 137/3. -/
+theorem torsion_constant :
+    4 * ∑ k ∈ Finset.range 7, (Nat.choose 6 k : ℝ) * membrane k = 4384/3 := by
+  rw [membrane_volume]
+  norm_num
+
+end Torsion
 
 end HQVM

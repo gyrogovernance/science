@@ -186,19 +186,19 @@ Pulse may display MU using the reference denomination 1 MU = 1 international dol
 
 Settlement remains in MU under Shell rules.
 
-The convention enables local pricing and fairness comparison in a familiar unit. Local prices may still reflect local production conditions, transport, ecology, scarcity, and fair-use rules. Local governance remains required.
+The convention enables local pricing and fairness comparison in a familiar unit. Local prices may still reflect local production conditions, transport, ecosystem, scarcity, and fair-use rules. Local governance remains required.
 
 ## 12. Fair-Use Governance and Price
 
-In the Moments Economy, price is an administrative and informational signal. Physical constraints on essentials, ecology, housing, and care are governed through Community Shell fair-use rules.
+In the Moments Economy, price is an administrative and informational signal. Physical constraints on essentials, ecosystem, housing, and care are governed through Community Shell fair-use rules.
 
-The wallet replaces exclusionary pricing with fair-use rules in essentials contexts. When constraints exist, it checks local Community Shells for routing rules. These may include maximum daily allocation limits, local-priority access during disruptions, household-based caps, ecological limits, reservation windows, and waiting lists.
+The wallet replaces exclusionary pricing with fair-use rules in essentials contexts. When constraints exist, it checks local Community Shells for routing rules. These may include maximum daily allocation limits, local-priority access during disruptions, household-based caps, ecosystemic limits, reservation windows, and waiting lists.
 
 Fair-use rules are held in Community Shells. Each rule has a scope, affected resource, duration, issuer, revision history, appeal process, and sunset condition. The wallet enforces only rules valid for the resource and transaction context.
 
 ## 13. Community, Project, and Offer Shells
 
-Community Shells coordinate shared constraints, local priorities, supplier relations, ecological limits, and collective allocations. Persons, entitlements, and Direct agency remain outside Shell ownership.
+Community Shells coordinate shared constraints, local priorities, supplier relations, ecosystemic limits, and collective allocations. Persons, entitlements, and Direct agency remain outside Shell ownership.
 
 ### Anti-Capture Governance
 
@@ -218,7 +218,7 @@ Project Shells coordinate production and follow a defined lifecycle:
 
 proposal -> capacity target -> participants -> milestones -> routing schedule -> attestations -> dispute path -> completion seal -> archive.
 
-Projects can include housing builds, farm seasons, school repairs, energy microgrids, care rotas, local manufacturing, and ecological restoration.
+Projects can include housing builds, farm seasons, school repairs, energy microgrids, care rotas, local manufacturing, and ecosystemic restoration.
 
 Fair-use rules manage immediate constraints. Project Shells and Offer Shells convert unmet demand into production coordination. If food, housing, care, tools, or infrastructure are insufficient, Pulse exposes the constraint as a coordination opportunity: create offers, invite contributors, open Project Shells, route surplus MU, and organise the work needed to expand real capacity.
 

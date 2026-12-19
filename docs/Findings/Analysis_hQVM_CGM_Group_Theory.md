@@ -2104,7 +2104,7 @@ The continuous BU loop angle follows from the gyrogroup expression. The finite k
 
 The group theory developed here connects three layers of the CGM and hQVM program.
 
-The continuous CGM layer derives chirality, order-sensitive composition, comparable displacement, and balance from ancestry preservation. Its kinematic realization contains three rotational and three translational degrees of freedom. Gyrogroup composition supplies path memory through gyration. The BU dual-pole loop supplies a continuous holonomy angle and axis [1, 2, 12].
+The continuous CGM layer derives chirality, order-sensitive composition, comparable displacement, and balance from ancestry conservation. Its kinematic realization contains three rotational and three translational degrees of freedom. Gyrogroup composition supplies path memory through gyration. The BU dual-pole loop supplies a continuous holonomy angle and axis [1, 2, 12].
 
 The finite hQVM layer realizes the same requirement chain as an ordered byte algorithm. Its 24-bit carrier stores two conjugate twelve-bit faces. Six oriented dipole modes define the transport geometry. The 256-byte alphabet factorizes into four family phases and sixty-four transport classes. The reachable manifold contains 4096 states arranged as the product of two sixty-four-element factors [3, 6].
 
@@ -2163,7 +2163,7 @@ Compiled signatures, exact routing, Walsh and group harmonic transforms, and equ
 
 [14] Korompilias, B. *hQVM Features Report*, Deutsch-Jozsa and Bernstein-Vazirani feature entries. CGM research corpus.
 
-[15] Korompilias, B. *Analysis: hQVM Percolation. Percolation in the Common Governance Model: The Universality Rule of Ancestry Preservation.* CGM research corpus.
+[15] Korompilias, B. *Analysis: hQVM Percolation. Percolation in the Common Governance Model: The Universality Rule of Ancestry Conservation.* CGM research corpus.
 
 [16] Korompilias, B. *Analysis: Compact Geometry. Spectral Algebra of the Electroweak Mass Spectrum.* CGM research corpus.
 

@@ -6,7 +6,7 @@ The Common Governance Model, abbreviated CGM, requires that distinguishable tran
 
 This analysis maps genomic objects onto those carrier structures. A nucleotide maps to a two-bit alphabet element. A codon corresponds to a point of the sixty-four-state constitutional horizon. An overlapping four-mer is a directed de Bruijn edge on that horizon and compiles to one hQVM byte. An ordered codon pair is represented as a point of Omega and is the ribosomal coarse-graining of the overlapping byte walk. The genetic code is a quotient of codon space whose synonymous fibers retain individuality beneath a shared translated meaning. Sense-neutral one-base variation spans a four-dimensional outer plane. Semantic identity is protected by a two-dimensional Balance Universal fold at the middle codon base, and that concentration is confirmed independently by amino-acid hydropathy, with tRNA identity elements concentrating on the anticodon triplet. Stop and serine supply the two independent generators that complete that fold plane. Stop acts as the oriented temporal boundary. Serine acts as the fold-fixed semantic bridge, and that role is matched by the anticodon-blind seryl-tRNA synthetase under multi-pole gauge degeneracy.
 
-Translation advances an ordered walk on Omega. Transcription initiation selects the family gauge sheet. Splice junctions articulate the fold hinge. Replication forms conjugate path holonomies on replichores. Codon-pair context bias decomposes radially by chirality shell as the pair-level projection of the same subthermal transport relation. The standard genetic code occupies a constrained Aff_S6 orbit whose hard constraint shell has 512 labeled realizations and factors as the product of the sixty-four codon-space translations with the order-eight group of independent bit swaps inside the three codon letters. Variant NCBI tables that open the fold wall do so at the two BU generator keys, and the realized reassignments of code evolution avoid the interior of the complete wobble boxes and explore the three-dimensional singular sector of the cycle space. The genome therefore reads as a scale-recursive holonomic carrier that preserves ancestry by complementary storage, six-mode transport, quotient closure, and residual path memory.
+Translation advances an ordered walk on Omega. Transcription initiation selects the family gauge sheet. Splice junctions articulate the fold hinge. Replication forms conjugate path holonomies on replichores. Codon-pair context bias decomposes radially by chirality shell as the pair-level projection of the same subthermal transport relation. The standard genetic code occupies a constrained Aff_S6 orbit whose hard constraint shell has 512 labeled realizations and factors as the product of the sixty-four codon-space translations with the order-eight group of independent bit swaps inside the three codon letters. Variant NCBI tables that open the fold wall do so at the two BU generator keys, and the realized reassignments of code evolution avoid the interior of the complete wobble boxes and explore the three-dimensional singular sector of the cycle space. The genome therefore reads as a scale-recursive holonomic carrier that conserves ancestry by complementary storage, six-mode transport, quotient closure, and residual path memory.
 
 ---
 
@@ -609,7 +609,7 @@ Known programmed frameshift sites on viral and cellular genes should concentrate
 
 ## 16. Conclusion
 
-The genome reads as a scale-recursive holonomic carrier that preserves ancestry by combining complementary storage, six-mode variation, quotient closure, and residual path memory.
+The genome reads as a scale-recursive holonomic carrier that conserves ancestry by combining complementary storage, six-mode variation, quotient closure, and residual path memory.
 
 A nucleotide maps to a two-bit distinction. A codon corresponds to a six-bit horizon state. A four-mer is a de Bruijn edge and an eight-bit hQVM instruction. An ordered codon pair is represented as a point of the 4096-state carrier. The genetic code is a quotient of codon space whose synonymous fibers preserve individuality beneath a common translated identity. Sense-neutral variation spans the four-dimensional outer plane. Semantic identity is protected by a two-dimensional BU fold at the middle base. Stop and serine provide the two independent generators that complete this fold plane, with stop as the oriented temporal boundary and serine as the fold-invariant semantic bridge.
 
@@ -631,7 +631,7 @@ The finite and continuous layers meet through chirality, double-cover organizati
 
 [5] Korompilias, B. *QuBEC Theory: Thermodynamics, Transport, Transform Algebra, and Operator Lowering of the Occupied QuBEC.* CGM research corpus.
 
-[6] Korompilias, B. *Analysis: hQVM Percolation. Percolation in the Common Governance Model: The Universality Rule of Ancestry Preservation.* CGM research corpus.
+[6] Korompilias, B. *Analysis: hQVM Percolation. Percolation in the Common Governance Model: The Universality Rule of Ancestry Conservation.* CGM research corpus.
 
 [7] Korompilias, B. *Analysis: Gravity. Gravitational Attenuation from the hQVM Kernel.* CGM research corpus.
 

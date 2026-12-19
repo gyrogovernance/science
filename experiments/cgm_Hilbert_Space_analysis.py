@@ -868,9 +868,9 @@ try:
         "  The su(2)-type nested-commutator conditions ([X,[X,Y]] = aY, [Y,[X,Y]] = -aX)"
     )
     print(
-        "  arise at higher order (e.g., O(t^5)/O(t^7)); see the extended Dynkin-series check"
+        "  arise at higher order (e.g., O(t^5)/O(t^7)); the exact Lyndon decomposition to degree 12"
     )
-    print("  (verified numerically to O(t^7) in this repo).")
+    print("  is computed in cgm_3D_6DoF_analysis.py (section 2c).")
     print()
 
     # Test su(2) structure symbolically
@@ -881,16 +881,18 @@ try:
     print("  (This holds when X,Y satisfy su(2) commutation relations)")
     print()
 
-    print("CONCLUSION (symbolic): Proposition BU-Egress + higher-order BCH conditions")
-    print("  + simplicity + compactness uniquely select su(2).")
+    print("CONCLUSION (symbolic): Proposition BU-Egress fixes the O(t^2) sectoral commutator.")
+    print("  su(2) is fixed by simplicity and compactness together with the")
+    print("  gyration-group count; the higher-order coefficients enter as support.")
 
 except ImportError:
     print("SymPy unavailable; using theoretical BCH result.")
     print("Delta = 2 t^2 [X,Y] + O(t^4); t^3 terms cancel. The su(2)-type conditions")
     print("([X,[X,Y]] = aY, [Y,[X,Y]] = -aX) enter at higher order (O(t^5)/O(t^7)).")
     print(
-        "Proposition BU-Egress + higher-order BCH + simplicity + compactness select su(2)."
+        "Proposition BU-Egress fixes the O(t^2) sectoral commutator. su(2) is fixed"
     )
+    print("by simplicity and compactness together with the gyration-group count;")
     print("This is standard in Lie theory (see Hall, Lie Groups, Ch. 3).")
 
 print()

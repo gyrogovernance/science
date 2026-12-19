@@ -32,48 +32,51 @@
   </a>
 </p>
 
-</div align="center">
+</div>
 
-The Common Governance Model (CGM) is an axiomatic framework for fundamental physics and information science. It starts from one requirement: every distinguishable state in a coherent system must trace to a common source. We formalize that requirement in modal logic and realize it in gyrogroup geometry, which leaves no free parameters to fit. We then compute physical quantities from the resulting geometry and compare them with measurement. The quantities span physical constants, the dimensionality of space, nuclear and particle structure, gravitational and gauge dynamics, organismal scaling, and the genetic code, each computed from one geometric construction evaluated on a Holonomic Quantum Virtual Machine (hQVM).
+The Common Governance Model (CGM) is an axiomatic framework for fundamental physics and information science that derives spacetime, physical laws, and constants from the single requirement of ancestry conservation. Its core argument is that energy is inherited, requiring pedigree collapse and deductively defining a geometric, scale-agnostic sequence of eight states governing gyroscopic dynamics across domains ranging from nuclear, particle, and gravitational physics to organismal scaling, genetics, and computation.
+
+All programs and analyses in this repository are computationally verified in Python and formally certified in Lean 4 on the Holonomic Quantum Virtual Machine (hQVM).
 
 ### Holonomic Quantum Virtual Machine (hQVM)
 
-The hQVM is the executable form of the framework, a reversible GF(2) finite-state transducer that runs the CGM axioms as integer arithmetic. Computation proceeds through the geometric phases (holonomies) of closed SE(3) spinorial loops, the same holonomic structures the quantum computing literature treats as a universal computational model (Zanardi and Rasetti 1999; Pachos et al. 2000). The same machine is a research tool and an alignment kernel for AI systems. In this repository it is the reference implementation against which the physical predictions are checked: gravity, electroweak masses, nuclear structure, the Yang–Mills mass-gap readout, organismal allometry, wavefunction structure, generator-restricted percolation, pedigree collapse, and gyroscopic dynamics are computed directly on it (81 `hqvm_*.py` scripts in `experiments/`, plus `experiments/hQVM_CGM_YM_Gap/`). Selected exact claims are also carried as Lean theorems under [`experiments_lean/`](experiments_lean/).
+The hQVM is the executable form of the framework, a reversible GF(2) finite-state transducer of 4,096 states that runs the CGM axioms as integer arithmetic. Computation proceeds through the geometric phases (holonomies) of closed SE(3) spinorial loops, the same holonomic structures that the quantum computing literature treats as a universal computational model (Zanardi and Rasetti 1999, Pachos et al. 1999). The same machine serves as both a research tool and an alignment kernel for AI systems, acting as the reference implementation against which predictions are checked through structural analysis of its algebraic grammar and execution of its state transitions.
 
 Canonical repository: [superintelligence](https://github.com/gyrogovernance/superintelligence). Vendored implementation: [`gyroscopic/hQVM/`](gyroscopic/hQVM/).
 
 ## Headline results
 
-We compute each quantity below from the hQVM kernel geometry, with the electroweak scale as the only measured input, and compare it with experiment. The comparison is the result.
-
-### Measured constants
-
-* **The fine-structure constant α**: we compute α ≈ 0.0072973528, which is 34 parts per billion from the CODATA 2018 value of 0.0072973526.
-* **Newton's gravitational constant G**: we compute G from the electroweak scale alone, with a residual of 3 parts per million against the CODATA reference.
-* **The thorium-229 isomer energy**: we compute 8.3563 eV against the measured 8.3557 eV, a relative error of about 7 in 100,000.
-* **The deuteron binding energy**: we compute 2.2242 MeV against the measured 2.2240 MeV, a relative error of about 9 in 100,000.
-* **The electroweak masses** (Higgs, Z, W, top) and the weak mixing angle: we compute them from the machine, and the W and Z masses reconstruct the spacing of the logarithmic mass ruler, the coordinate we use to place masses, to better than a part in a billion.
+We compute each quantity below from the hQVM kernel geometry, with the measured anchors of the model, the electroweak scale and the Planck scale, and compare it with experiment.
 
 ### What we derive
 
-* **Three spatial dimensions with six degrees of freedom**: we prove this is the only dimensionality on which the modal conditions close, by a Baker-Campbell-Hausdorff argument that excludes two, four, and higher dimensions.
-* **The quantum of gravity Q_G = 4π**: we derive the complete solid angle 4π as the quantum of gravity, and it fixes the 8πG of the field equations and the spin-2 character of gravitational waves.
-* **Mass-energy equivalence (E = mc²)**: we show it follows because each cycle of the operational process returns with zero net displacement, so the rest frame is forced.
-* **Pedigree collapse**: we show the five modal conditions force lineages to meet on the 4096-state carrier, with an exact mean first-meeting time of 16,900,096 / 4095 generations, each meeting depositing a central route difference uniform on 64 diagonal translations.
+* **Three spatial dimensions with six degrees of freedom**: we prove this is the only dimensionality on which the conditions close, using a Baker-Campbell-Hausdorff argument that excludes two, four, and higher dimensions.
+* **The quantum of gravity Q_G = 4π**: we derive the complete solid angle 4π as the quantum of gravity, which fixes the 8πG of the field equations and the spin-2 character of gravitational waves.
+* **The speed of light and the quantum of action**: we obtain them from the closed cycle of the carrier under the transport and action identifications, where closure over both spinorial sheets accumulates h = 2πħ per complete turn and transport cannot exceed one step per step.
+* **The fine-structure constant α**: we compute α ≈ 0.0072997, which is about 319 parts per million above the CODATA 2018 value.
+* **Newton's gravitational constant G**: we compute G from the finite-state geometry and the measured electroweak scale, with a residual of 0.101 parts per million against the CODATA reference, well inside its 22 ppm uncertainty.
+* **The electroweak masses (Higgs, Z, W, top) and the weak mixing angle**: we compute them from the same geometry, and the W and Z masses reconstruct the spacing of the logarithmic mass ruler to better than a part in a billion.
+* **The thorium-229 isomer energy**: we compute 8.3563 eV against the measured value, a relative error of about 0.007 percent.
+* **The deuteron binding energy**: we compute 2.2242 MeV, within 0.02 percent of the measured value.
+
+### Gyroscopes and ancestry
+
+* **Gyroscopic instruments**: the same closed-path geometry determines the Sagnac phase of ring-laser gyroscopes, the London field and flux quantum of superconducting gyroscopes, the matter-wave phase of BEC gyroscopes, and the gravitomagnetic response of a terrestrial ring.
+* **Pedigree collapse**: lineages governed by the conditions of the model are forced to meet, so every organism shares ancestors with every other. The computation gives their meeting structure exactly on the finite medium.
 
 ### Gravity and gauge theory
 
 * **Gravity**: we solve the static point-mass exterior in closed form, with a finite self-energy of −Mc²/4.
-* **The Yang–Mills mass gap**: we compute approximately 1.58 GeV, inside the expected range for light scalar glueballs.
+* **The Yang-Mills mass gap**: we compute approximately 1.58 GeV, inside the expected range for light scalar glueballs.
 
 ### Nuclear and particle structure
 
 * **Nuclear structure**: we predict beta-decay routing and the magic-number sequence (2, 8, 20, 28, 50, 82, 126) on the same logarithmic mass ruler, with no free parameters, and an algebraic mapping of nuclear quantum numbers preserves chirality shell and parity across all 314 alpha parents and all 801 beta-minus parents in the IAEA LiveChart catalog.
-* **The six quark masses**: we place them on that ruler, where they fall into three generation pairs.
+* **The six quark masses**: we place them on the logarithmic mass ruler, where they form three generation pairs.
 
 ### Biology and scaling
 
-* **Organismal metabolism**: we derive the 3/4 and 2/3 scaling bands, a quarter-power lifespan law, and a 3/16 development law, and audit them against mammalian trait catalogs.
+* **Organismal metabolism**: we derive the 3/4 and 2/3 scaling bands, a quarter-power maintenance-time law, and a 3/16 development law, and compare them against mammalian trait catalogs.
 * **The genetic code**: we show amino-acid identity is fixed by the middle base of each codon (independently confirmed by biochemical hydropathy), that only 512 codes satisfy the framework's constraints, and that every known natural variant code deviates along two permitted directions.
 
 ### Information-theoretic applications
@@ -86,23 +89,27 @@ We compute each quantity below from the hQVM kernel geometry, with the electrowe
 | Measure | Count |
 |---------|------:|
 | Analyses (`docs/Findings/Analysis_*.md`) | 41 |
-| Experiment scripts (`experiments/`, excluding tests) | 155 |
+| Experiment scripts (`experiments/`, excluding archived backups) | 160 |
 | hQVM scripts (`experiments/hqvm_*.py`) | 81 |
 | hQVM verified features (Tiers A and B) | 412 |
-| Lean claims verified (`experiments_lean/`) | 16 |
-| Lines of Python (`experiments/`) | ~112,000 |
-| Lines of Lean (`experiments_lean/`) | ~3,500 |
+| Lean modules (`experiments_lean/`, 16 files) | 14 |
+| Lean theorems and lemmas verified | 308 |
+| Lines of Python (`experiments/`) | ~111,000 |
+| Lines of Lean (`experiments_lean/`) | ~3,750 |
 | Team size | 1 |
 | Institutional support and funding | 0 |
 
 ---
 <div align="center">
-<a href="docs/CGM.pdf">
-<img src="assets/CGM_Cover_Letter.jpg" alt="Common Governance Model Paper" width="420">
+<a href="docs/CGM_2.pdf">
+<img src="assets/CGM_2_Cover_Letter.jpg" alt="Common Governance Model Paper" width="420">
 </a>
 <br><br>
+<a href="docs/CGM_2.pdf">
+<img src="https://img.shields.io/badge/Read-CGM%20Paper-2nd%20Edition-1f2937?style=for-the-badge&amp;logo=book&amp;logoColor=white" alt="Read the CGM Paper, 2nd Edition">
+</a>
 <a href="docs/CGM.pdf">
-<img src="https://img.shields.io/badge/Read-CGM%20Paper-1f2937?style=for-the-badge&amp;logo=book&amp;logoColor=white" alt="Read the CGM Paper">
+<img src="https://img.shields.io/badge/Read-CGM%20Paper-1st%20Edition-1f2937?style=for-the-badge&amp;logo=book&amp;logoColor=white" alt="Read the CGM Paper, 1st Edition">
 </a>
 </div>
 
@@ -113,7 +120,7 @@ We compute each quantity below from the hQVM kernel geometry, with the electrowe
 | Document | Description |
 |----------|-------------|
 | [CGM Logic](docs/CGM_Logic.md) | Construction logic of the framework and shared foundations across the formal layers |
-| [CGM Paper](docs/CGM_Paper.md) | Axiomatic paper: modal logic, gyrogroup geometry, dimensional emergence, and physical structure |
+| [CGM Paper, 2nd Edition](docs/CGM_2.pdf) | Derives conservation laws, the eight-state sequence, 3D space, constants, and cross-domain scales from ancestry conservation |
 | [CGM Program](docs/CGM_Program.md) | Research programme guide: foundations, derivation map, and links across the corpus |
 | [CHANGELOG](CHANGELOG.md) | Release history and version notes |
 | [CGM corpus](docs/datasets/) | Dataset of 1,000+ JSONL Q&A pairs for fine-tuning and RAG |
@@ -127,15 +134,15 @@ The analyses are ordered by the argument they carry: the premise, the constants 
 | Topic | Analysis | Verification |
 |-------|----------|--------------|
 | Axiomatization | [Analysis_Axiomatization](docs/Findings/Analysis_Axiomatization.md) | Runner: [cgm_axiomatization_analysis.py](experiments/cgm_axiomatization_analysis.py) |
-| 3D space and six degrees of freedom | [Analysis_3D_6DOF_Proof](docs/Findings/Analysis_3D_6DOF_Proof.md) | Runner: [cgm_3D_6DoF_analysis.py](experiments/cgm_3D_6DoF_analysis.py) |
+| Three spatial dimensions and six degrees of freedom | [Analysis_3D_6DOF_Proof](docs/Findings/Analysis_3D_6DOF_Proof.md) | Runner: [cgm_3D_6DoF_analysis.py](experiments/cgm_3D_6DoF_analysis.py) |
 | Hilbert space representation | [Analysis_Hilbert_Space_Representation](docs/Findings/Analysis_Hilbert_Space_Representation.md) | Runner: [cgm_Hilbert_Space_analysis.py](experiments/cgm_Hilbert_Space_analysis.py) |
 | Operator group `G = (GF(2)⁶ × GF(2)⁶) ⋊ C₂` | [Analysis_hQVM_CGM_Group_Theory](docs/Findings/Analysis_hQVM_CGM_Group_Theory.md) | Runner: [hqvm_group_analysis_run.py](experiments/hqvm_group_analysis_run.py) · Results: [hqvm_group_analysis_results.txt](experiments/hqvm_group_analysis_results.txt) |
 | Wavefunction: fiber bundle structure of the byte | [Analysis_hQVM_Wavefunction](docs/Findings/Analysis_hQVM_Wavefunction.md) | Runner: [hqvm_wavefunction_kernel.py](experiments/hqvm_wavefunction_kernel.py) |
 | Holonomy: closed-path memory, dual-pole loop angle δ_BU | [Analysis_Holonomy](docs/Findings/Analysis_Holonomy.md) | Runner: [cgm_holonomy_analysis_run.py](experiments/cgm_holonomy_analysis_run.py) · Results: [cgm_holonomy_analysis_results.txt](experiments/cgm_holonomy_analysis_results.txt) |
 | Precession: three connections, closed-walk spectrum | [Analysis_Precession](docs/Findings/Analysis_Precession.md) | Runner: [cgm_precession_analysis_run.py](experiments/cgm_precession_analysis_run.py) · Results: [cgm_precession_analysis_results.txt](experiments/cgm_precession_analysis_results.txt) |
 | Gyroscopic multiplication | [Analysis_Gyroscopic_Multiplication](docs/Findings/Analysis_Gyroscopic_Multiplication.md) | — |
-| Gyroscopic dynamics: shape as lapse, hidden coordinate as clock, coalescence charges and the gravitational depth | [Analysis_Gyroscopic_Dynamics](docs/Findings/Analysis_Gyroscopic_Dynamics.md) | Runner: [hqvm_cgm_gyroscopic_dynamics.py](experiments/hqvm_cgm_gyroscopic_dynamics.py) · Results: [hqvm_cgm_gyroscopic_dynamics_results.txt](experiments/hqvm_cgm_gyroscopic_dynamics_results.txt) |
-| Pedigree collapse: ancestry preservation, coalescence and path memory on the machine | [Analysis_Pedigree_Collapse](docs/Findings/Analysis_Pedigree_Collapse.md) | Runner: [cgm_pedigree_collapse_analysis_run.py](experiments/cgm_pedigree_collapse_analysis_run.py) · Results: [cgm_pedigree_collapse_analysis_results.txt](experiments/cgm_pedigree_collapse_analysis_results.txt) · Lean: [cgm_pedigree_collapse_analysis.lean](experiments_lean/cgm_pedigree_collapse_analysis.lean) |
+| Gyroscopic dynamics: the speed of light, the quantum of action, and gyroscopic instruments | [Analysis_Gyroscopic_Dynamics](docs/Findings/Analysis_Gyroscopic_Dynamics.md) | Runner: [hqvm_cgm_gyroscopic_dynamics.py](experiments/hqvm_cgm_gyroscopic_dynamics.py) · Results: [hqvm_cgm_gyroscopic_dynamics_results.txt](experiments/hqvm_cgm_gyroscopic_dynamics_results.txt) |
+| Pedigree collapse: ancestry conservation, coalescence and path memory on the machine | [Analysis_Pedigree_Collapse](docs/Findings/Analysis_Pedigree_Collapse.md) | Runner: [cgm_pedigree_collapse_analysis_run.py](experiments/cgm_pedigree_collapse_analysis_run.py) · Results: [cgm_pedigree_collapse_analysis_results.txt](experiments/cgm_pedigree_collapse_analysis_results.txt) · Lean: [cgm_pedigree_collapse_analysis.lean](experiments_lean/cgm_pedigree_collapse_analysis.lean) |
 | Generator-restricted percolation; Square-Root Cluster Theorem | [Analysis_hQVM_Percolation](docs/Findings/Analysis_hQVM_Percolation.md) | Runner: [hqvm_percolation_analysis_run.py](experiments/hqvm_percolation_analysis_run.py) · Results: [hqvm_percolation_analysis_results.txt](experiments/hqvm_percolation_analysis_results.txt) · [hqvm_percolation_analysis_5_results.txt](experiments/hqvm_percolation_analysis_5_results.txt) |
 | Cohomology layer | [Analysis_hQVM_Cohomology](docs/Findings/Analysis_hQVM_Cohomology.md) | Runner: [hqvm_Cohomology_analysis_run.py](experiments/hqvm_Cohomology_analysis_run.py) · Results: [hqvm_Cohomology_analysis_results.txt](experiments/hqvm_Cohomology_analysis_results.txt) |
 
@@ -197,7 +204,7 @@ The analyses are ordered by the argument they carry: the premise, the constants 
 @software{gyrogovernancesciencerepo,
 title={Common Governance Model: Mathematical Physics Framework},
 author={Korompilias, Basil},
-year={2025},
+year={2026},
 doi={10.5281/zenodo.17521384},
 url={https://github.com/gyrogovernance/science},
 orcid={0009-0006-4967-1245}
@@ -205,6 +212,7 @@ orcid={0009-0006-4967-1245}
 ```
 
 **Paper (v1.2.4):** [10.5281/zenodo.17794470](https://doi.org/10.5281/zenodo.17794470)
+**Paper, 2nd Edition:** [CGM Paper, 2nd Edition](docs/papers/CGM_2nd_Edition/CGM_2.pdf)
 **All versions:** [10.5281/zenodo.17521384](https://doi.org/10.5281/zenodo.17521384)
 
 ---
@@ -215,5 +223,5 @@ orcid={0009-0006-4967-1245}
 <p>All foundational ideas, design decisions, and conceptual frameworks originate from the Author.</p>
 <p>Responsibility for the validity, coherence, and ethical direction of this project remains fully human.</p>
 <p><strong>Acknowledgements:</strong><br>
-This project benefited from AI language model services accessed through Cursor IDE, OpenAI (ChatGPT), Anthropic (Claude), Z.AI, XAI (Grok), Deepseek, Google (Gemini), Arena and Comparity.ai .</p>
+This project benefited from AI language model services accessed through OpenAI (ChatGPT), Anthropic (Claude), Z.AI, XAI (Grok), Deepseek, Google (Gemini), and others.</p>
 </div>

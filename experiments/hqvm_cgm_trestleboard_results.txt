@@ -54,10 +54,10 @@ CGM TRESTLEBOARD — Square · Compass · Level · Percolation · σ · ⟨σv�
   Deuteron BE: n=809.51
     all    : Strong bare (v·Δ³)  tick=-1.27248 rel=+1.842e-02  [bare (no holonomy)]
     forced : Strong bare (v·Δ³)  tick=-1.27248
-  Deuteron bare:  E = v·Δ³ = 2.1838 MeV  rel=-1.809e-02
+  Deuteron bare:  E = v·Δ3 = 2.1838 MeV  rel=-1.834e-02
   Deuteron full:  E = v·Δ³ + v·Δ⁴·(2/√5) = 2.2242 MeV
-  Deuteron meas:  2.2240 MeV
-  full |rel| = 8.768e-05
+  Deuteron meas:  2.2246 MeV
+  full |rel| = 1.668e-04
 
 4) SQUARE
 =====

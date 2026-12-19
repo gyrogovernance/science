@@ -1,6 +1,6 @@
 # Analysis: Gravity Note
 
-## Gravitational Theory in the Common Governance Model: Causal Preservation of Ancestry through Identity and Individuality
+## Gravitational Theory in the Common Governance Model: Causal Conservation of Ancestry through Identity and Individuality
 
 [Work in Progress]
 
@@ -26,7 +26,7 @@ L = T - V
 
 where L is the total freedom, T is the kinetic energy, and V is the potential energy. Freedom is a phase of asymmetry defined through symmetry. Conservation of symmetric asymmetry (parity violation) encodes patterns of chirality in all observable and unobservable phenomena (left- and right-handedness), while also giving rise to three-dimensional space and six degrees of freedom.
 
-The Common Source assumption requires that all distinguishable physical structure preserve ancestry through common origination:
+The Common Source assumption requires that all distinguishable physical structure conserve ancestry through common origination:
 
 ```text
 S → ([R]S ↔ S ∧ ¬([L]S ↔ S))
@@ -65,9 +65,9 @@ The formula states that depth-two opposition (contradictory composition outcomes
 > Propositions: Balance Universal (BU)
 >> **Degrees of freedom:** 6 (coordinated closure with δ = 0)
 
-Gravity is the universal principle of balance establishing freedom of identity and individuality through preservation of ancestry.
+Gravity is the universal principle of balance establishing freedom of identity and individuality through conservation of ancestry.
 
-Identity requires preservation of ancestry; individuality requires distinguishable displacement from that ancestry. If either requirement were absent, the other would be meaningless: preservation without variance erases structure, while variance without preservation erases origin. Balance is the condition under which both remain simultaneously satisfiable under recursive operations. Without depth-four closure, the operational variance from UNA and the reference preservation from ONA would diverge irreconcilably, and the system would lose all memory of its origin. Balance Universal comprises two propositions.
+Identity requires conservation of ancestry; individuality requires distinguishable displacement from that ancestry. If either requirement were absent, the other would be meaningless: conservation without variance erases structure, while variance without conservation erases origin. Balance is the condition under which both remain simultaneously satisfiable under recursive operations. Without depth-four closure, the operational variance from UNA and the reference preservation from ONA would diverge irreconcilably, and the system would lose all memory of its origin. Balance Universal comprises two propositions.
 
 Balance Egress (BU-Eg) mandates depth-four algebraic closure:
 
@@ -87,13 +87,13 @@ The consequent states that once balance holds, the closed configuration retains 
 
 The dual nature of balance is the resulting state of the conditions of an operational displacement cost manifesting as gravitational attraction. Mass represents the accumulated memory of this balance. In the relativistic limit, this structure maps directly to the gravitoelectric and gravitomagnetic fields [2].
 
-Composing displacements in a curved geometry yields a non-associative operation, which gyrogroup algebra [5, 6] corrects through the gyration operator. Accumulated gyration manifests as rotational structure in the continuous physical limit. Angular momentum is the physical expression of this conserved gyration, preserving directional distinction and ancestry through translation.
+Composing displacements in a curved geometry yields a non-associative operation, which gyrogroup algebra [5, 6] corrects through the gyration operator. Accumulated gyration manifests as rotational structure in the continuous physical limit. Angular momentum is the physical expression of this conserved gyration, conserving directional distinction and ancestry through translation.
 
-The axioms of CGM are constructive. The necessity of preserving ancestry under operational displacement forces a specific computational architecture. The operational sequence of balance dictates the architecture of the machine that realizes it.
+The axioms of CGM are constructive. The necessity of conserving ancestry under operational displacement forces a specific computational architecture. The operational sequence of balance dictates the architecture of the machine that realizes it.
 
 ## 2. Computational Theory
 
-The necessity of preserving ancestry under operational displacement forces a specific computational architecture. An algorithmic kernel (Holonomic Quantum Virtual Machine hQVM) [12] realises the CGM conditions computationally. The kernel supplies the combinatorial invariants needed to anchor a continuous field theory, fixing physical constants directly from compact geometry.
+The necessity of conserving ancestry under operational displacement forces a specific computational architecture. An algorithmic kernel (Holonomic Quantum Virtual Machine hQVM) [12] realises the CGM conditions computationally. The kernel supplies the combinatorial invariants needed to anchor a continuous field theory, fixing physical constants directly from compact geometry.
 
 **2.1. The Common Source and the Archetype**
 
@@ -181,7 +181,7 @@ F = W₂ ∘ W₂'   (The holonomy: two depth-4 involutions compose)
 
 where W₂' is the conjugate half-word under the family fiber. The composition F is the minimal closed holonomy cycle.
 
-This two-pass return is the algebraic origin of the spin-2 signature of gravity [4, 5]. The factor of 2 in the gravitational coupling is a mathematical consequence of the Z₂ holonomy cycle required to preserve ancestry.
+This two-pass return is the algebraic origin of the spin-2 signature of gravity [4, 5]. The factor of 2 in the gravitational coupling is a mathematical consequence of the Z₂ holonomy cycle required to conserve ancestry.
 
 The two-pass structure implies that the bulk degrees of freedom accessible to the gravitational cycle are bounded by the horizon structure, a relation realized concretely in the kernel as the code-theoretic identity |H|² = |Ω| [12]. This discrete holographic identity is a theorem of the carrier's self-dual code structure [19], and the continuous Gauss law of Section 4.1 is its continuum projection.
 
@@ -191,7 +191,7 @@ The two-pass structure implies that the bulk degrees of freedom accessible to th
 
 where G is the gravitational coupling constant and Q_G = 4π is the horizon flux quantum. The factor 2 records the two depth-four passes of the holonomy cycle.
 
-This closure structure defines intelligence operationally. Intelligence is the capacity to preserve ancestry while maintaining both identity and individuality under recursive operations. The single-byte transition rule realises this cycle as four required acts:
+This closure structure defines intelligence operationally. Intelligence is the capacity to conserve ancestry while maintaining both identity and individuality under recursive operations. The single-byte transition rule realises this cycle as four required acts:
 
 ```text
 Measure:   intron = byte XOR 0xAA            (CS, common reference)
@@ -370,14 +370,14 @@ where α₀ is the base electromagnetic coupling and ζ is the gravitational ape
 
 ## 5. Conclusion
 
-This analysis has derived the gravitational field, its coupling constants, and its observational signatures from a single foundational requirement: the preservation of ancestry through identity and individuality. Gravity is the emergent balance that allows coherent observation to persist against operational displacement.
+This analysis has derived the gravitational field, its coupling constants, and its observational signatures from a single foundational requirement: the conservation of ancestry through identity and individuality. Gravity is the emergent balance that allows coherent observation to persist against operational displacement.
 
 The necessity of this preservation forces a specific computational architecture. The Holonomic Quantum Virtual Machine kernel is the minimal finite system satisfying the conditions for coherent observation. Its structure is a mathematical consequence of the spinorial double cover, the SE(3) algebra of spatial generators, and the depth-4 commutator closure. The kernel supplies combinatorial invariants that anchor the continuous field theory without free parameters.
 
 The quantum of gravity and the aperture gap fix the dimensionless coupling through the discrete Gauss law and the symmetric trace-free attenuation across the bulk shells. The dimensional gravitational coupling requires only the electroweak scale as a single energy anchor. The resulting position-dependent coupling weakens where the gravitational field is strongest, acting as a geometric regulator that resolves the divergent self-energy of Newtonian gravity into the exact finite result.
 
 ```text
-E_self = −Mc²/4   (The finite structural cost of preserving ancestry)
+E_self = −Mc²/4   (The finite structural cost of conserving ancestry)
 M_obs = (4/5) M_bare   (Observable mass after the gravitational field binds its 20% share)
 ```
 

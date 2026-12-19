@@ -20,6 +20,7 @@ private def projectModules : Array Name := #[
   `hqvm_kernel_analysis,
   `hqvm_ym_gap_analysis,
   `cgm_pedigree_collapse_analysis,
+  `hqvm_gyroscopic_dynamics_analysis,
   `cgm_lean_analysis
 ]
 

@@ -7,6 +7,8 @@ set_option maxRecDepth 100000
 
 namespace CGM.Modal
 
+variable {W : Type*} {n : Nat}
+
 structure Frame (W : Type*) where
   left : W → W → Prop
   right : W → W → Prop
@@ -227,6 +229,8 @@ end CGM.Modal
 namespace CGM.Modal
 
 open HQVM
+
+variable {W : Type*} {n : Nat}
 
 /- Swap/complement gate frame: left = swap, right = complement, source = rest. -/
 def omegaFrame : Frame State where

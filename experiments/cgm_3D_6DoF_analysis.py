@@ -213,6 +213,175 @@ except ImportError:
     print("Reference: Hall, Lie Groups, Lie Algebras, and Representations (2nd ed.)")
     print()
 
+# ============================================================================
+# 2c. EXACT BCH DIFFERENCE AND LYNDON COEFFICIENTS (DEPENDENCY-FREE)
+# ============================================================================
+
+print("2c. EXACT BCH DIFFERENCE AND LYNDON COEFFICIENTS")
+print("-" * 80)
+
+from fractions import Fraction
+from math import factorial as _factorial
+
+
+def _poly_mul(a, b, nmax):
+    out = {}
+    for wa, ca in a.items():
+        for wb, cb in b.items():
+            if len(wa) + len(wb) <= nmax:
+                key = wa + wb
+                out[key] = out.get(key, Fraction(0)) + ca * cb
+    return {w: c for w, c in out.items() if c}
+
+
+def _poly_add(a, b, sign=1):
+    out = dict(a)
+    for w, c in b.items():
+        out[w] = out.get(w, Fraction(0)) + sign * c
+    return {w: c for w, c in out.items() if c}
+
+
+def _exp_letter(letter, nmax):
+    return {(letter,) * k: Fraction(1, _factorial(k)) for k in range(nmax + 1)}
+
+
+def _power(a, k, nmax):
+    r = {(): Fraction(1)}
+    for _ in range(k):
+        r = _poly_mul(r, a, nmax)
+    return r
+
+
+def _bch_series(nmax):
+    """log(exp(X) exp(Y)) truncated at word length nmax, with X = 0 and Y = 1."""
+    p = _poly_mul(_exp_letter(0, nmax), _exp_letter(1, nmax), nmax)
+    w = _poly_add(p, {(): Fraction(1)}, -1)
+    series = {}
+    for k in range(1, nmax + 1):
+        series = _poly_add(series, _power(w, k, nmax), Fraction((-1) ** (k + 1), k))
+    return series
+
+
+def _is_lyndon(word):
+    return all(word < word[i:] + word[:i] for i in range(1, len(word)))
+
+
+def _lyndon_basis(nmax):
+    words = []
+    for n in range(1, nmax + 1):
+        for mask in range(2 ** n):
+            word = tuple((mask >> (n - 1 - i)) & 1 for i in range(n))
+            if _is_lyndon(word):
+                words.append(word)
+    return sorted(words, key=lambda w: (len(w), w))
+
+
+def _standard_bracketing(word, cache):
+    if word in cache:
+        return cache[word]
+    if len(word) == 1:
+        cache[word] = {word: Fraction(1)}
+        return cache[word]
+    for i in range(1, len(word)):
+        if _is_lyndon(word[i:]) and _is_lyndon(word[:i]):
+            pu = _standard_bracketing(word[:i], cache)
+            pv = _standard_bracketing(word[i:], cache)
+            cache[word] = _poly_add(_poly_mul(pu, pv, 99), _poly_mul(pv, pu, 99), -1)
+            return cache[word]
+    raise RuntimeError(word)
+
+
+N_BCH = 12
+_L = _bch_series(N_BCH)
+_Lswap = {tuple(1 - x for x in word): c for word, c in _L.items()}
+Delta = _poly_add(_L, _Lswap, -1)
+
+assert not any(len(w) % 2 == 1 for w in Delta), "odd-degree terms must cancel"
+assert {w: c for w, c in Delta.items() if len(w) == 2} == {
+    (0, 1): Fraction(1),
+    (1, 0): Fraction(-1),
+}, "degree-2 term must be [X,Y]"
+
+_cache = {}
+coeffs = {}
+_rest = dict(Delta)
+for word in _lyndon_basis(N_BCH):
+    c = _rest.get(word, Fraction(0))
+    coeffs[word] = c
+    if c:
+        _rest = _poly_add(
+            _rest, {k: v * c for k, v in _standard_bracketing(word, _cache).items()}, -1
+        )
+assert not _rest, "Lyndon decomposition must be exact"
+assert {
+    w: c for w, c in coeffs.items() if len(w) == 4 and c
+} == {(0, 0, 1, 1): Fraction(1, 12)}, "degree-4 component must be (1/12)[[X,[X,Y]],Y]"
+
+for n in (2, 4, 6, 8, 10, 12):
+    nonzero = sum(1 for w, c in coeffs.items() if len(w) == n and c)
+    total = sum(1 for w in coeffs if len(w) == n)
+    print(f"  degree {n}: {nonzero} of {total} Lyndon coefficients non-zero")
+print("  degree-3 terms cancel exactly")
+print("  degree-4 component = (1/12)[[X,[X,Y]],Y]")
+print("  coefficients of individual Hall words can vanish exactly")
+zero_degrees = [
+    n
+    for n in (6, 8, 10, 12)
+    if any(len(w) == n and not c for w, c in coeffs.items())
+]
+print(f"  degrees with exact zero coefficients: {zero_degrees}")
+print("  the S-sector projections are closed exactly at degrees 2 and 4;")
+print("  the generating algebra is fixed by simplicity, compactness, and")
+print("  the gyration-group count (see Analysis_3D_6DOF_Proof.md, Lemma 1.1)")
+print()
+
+# The necessity of the physical hypotheses is exact. X = i diag(1,-1,0) and
+# Y = E23 - E32 on C^3 with s = |e1><e1| cancel every word of D(X,Y), since
+# Y|e1> = 0, and generate u(2) of dimension 4. Simplicity excludes this case.
+Xc = 1j * np.diag([1.0, -1.0, 0.0])
+Yc = np.zeros((3, 3), dtype=complex)
+Yc[1, 2], Yc[2, 1] = 1.0, -1.0
+e1 = np.array([1.0, 0.0, 0.0])
+
+
+def _eval_monomial(word, A, B):
+    M = np.eye(3, dtype=complex)
+    for letter in word:
+        M = M @ (A if letter == 0 else B)
+    return M
+
+
+Dc = sum(c * _eval_monomial(w, Xc, Yc) for w, c in Delta.items())
+comm_c = Xc @ Yc - Yc @ Xc
+assert abs(e1 @ Dc @ e1) < 1e-12, "the cancellation must be exact in the S-sector"
+assert abs(e1 @ comm_c @ e1) < 1e-12, "the S-sector commutator must vanish"
+
+
+def _algebra_dim(A, B, tol=1e-9):
+    Q, R = np.linalg.qr(np.hstack([A.reshape(-1, 1), B.reshape(-1, 1)]))
+    Q = Q[:, np.abs(np.diag(R)) > tol]
+    frontier = [Q[:, i].reshape(3, 3) for i in range(Q.shape[1])]
+    while frontier and Q.shape[1] < 9:
+        new = []
+        elems = [Q[:, i].reshape(3, 3) for i in range(Q.shape[1])]
+        for P in frontier:
+            for C in elems:
+                v = (P @ C - C @ P).reshape(-1, 1)
+                v = v - Q @ (Q.conj().T @ v)
+                n = np.linalg.norm(v)
+                if n > tol:
+                    v = v / n
+                    Q = np.hstack([Q, v])
+                    new.append(v.reshape(3, 3))
+        frontier = new
+    return Q.shape[1]
+
+
+assert _algebra_dim(Xc, Yc) == 4, "the cancellation algebra must be u(2)"
+print("  verified: X = i diag(1,-1,0), Y = E23 - E32, s = |e1><e1| cancel")
+print("  and generate u(2); simplicity excludes this algebra, leaving su(2)")
+print()
+
 print()
 
 # ============================================================================

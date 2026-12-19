@@ -491,7 +491,7 @@ The gravity analysis links the kernel to gravitation in two layers: discrete inv
 | # | Feature | Method |
 |---|---------|--------|
 | 261 | **Q_G = 4 pi as quantum of gravity** (horizon normalization) | GNS + kernel ratio |
-| 262 | **Virial condition 2T + V = 0** as structural consequence of ancestry preservation | Kernel invariant D = 24 |
+| 262 | **Virial condition 2T + V = 0** as structural consequence of ancestry conservation | Kernel invariant D = 24 |
 | 263 | **Transport-corrected fine-structure constant** alpha = 0.007297352815, about 33.7 ppb from CODATA 2018, via three geometric corrections in powers of Delta (Thomas-Wigner curvature ratio R = 0.993434896272) | Correction chain vs CODATA |
 | 264 | **Delta self-consistency**: 3-factor reconstruction converges; D^3 fixed-point residual < 10^-15 | Iterative computation |
 | 265 | **Position-dependent coupling**: G(psi) = G0 exp(g1 psi) with g1 = -0.6456 | Three independent routes |
@@ -574,13 +574,13 @@ The gravity analysis links the kernel to gravitation in two layers: discrete inv
 | # | Feature | Method |
 |---|---------|--------|
 | 329 | **W/Z mass-ratio aperture lock**: the aperture implied by the W/Z mass ratio agrees with the reference aperture to 8.34e-10 absolute error | Mass-ratio back-solve |
-| 330 | **Th-229m optical isomer**: E_min = 8.3563 eV vs Zhang CaF2 8.3557335(8) eV (rel error 7.19e-5) | Forced class (6,2) |
-| 331 | **Deuteron binding**: E_d = v Delta^3 + v Delta^4 (2/sqrt(5)) = 2.2242 MeV vs PDG 2.2240 MeV (rel error 8.89e-5) | Strong bare + tensor correction |
+| 330 | **Th-229m optical isomer**: E_min = 8.3563 eV vs Zhang CaF2 8.3557335(8) eV (rel error 6.95e-5) | Forced class (6,2) |
+| 331 | **Deuteron binding**: E_d = v Delta^3 + v Delta^4 (2/sqrt(5)) = 2.2242 MeV vs PDG 2024 masses 2.224566(84) MeV (rel error 1.67e-4) | Strong bare + tensor correction |
 | 332 | **Alpha Gate F**: shell, shell-parity, daughter \|N - Z\| mod 7 preserved on 314/314 LiveChart alpha parents | Carrier-word census |
 | 333 | **Beta routing**: shell-parity on 801/801 beta-minus parents; daughter J agreement 402/402 on the depth-1 stratum | IAEA LiveChart census |
 | 334 | **Fusion map**: barriers for seven fuels on k = 3 strong-family; 5/7 literature resonances at percolation landmarks | S-factor holdout tables |
 | 335 | **Magic numbers 2, 8, 20, 28, 50, 82, 126** from mixed Nilsson at (kappa, mu) = (1/32, 1/5) with left chirality | Gap-closure ranking |
-| 336 | **Chirality flip removes intruders 28, 50, 82, 126** from the mixed large-gap dominant set | Ancestry-preservation bias test |
+| 336 | **Chirality flip removes intruders 28, 50, 82, 126** from the mixed large-gap dominant set | Ancestry-conservation bias test |
 
 ### B9. Percolation Theory Analysis
 
@@ -686,7 +686,7 @@ The gravity analysis links the kernel to gravitation in two layers: discrete inv
 | 409 | **3D necessity**: n = 3 is the unique dimension satisfying all 5 conditions | Lie-theoretic verification |
 | 410 | **SE(3) = SU(2) rtimes R^3** forced by bi-gyrogroup consistency from ONA | Semidirect-product check |
 | 411 | **sl(2) from BCH**: the depth-4 commutator forces the Lie algebra to close on 3 generators | Hall word exclusion |
-| 412 | **Intelligence as BU closure** (preserve ancestry, identity, and individuality) | Operational definition |
+| 412 | **Intelligence as BU closure** (conserve ancestry, identity, and individuality) | Operational definition |
 
 ---
 

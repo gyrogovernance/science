@@ -7,8 +7,8 @@ namespace CGM.Geometry
 def rotationalDimension (n : Nat) : Nat := n * (n - 1) / 2
 def motionDimension (n : Nat) : Nat := rotationalDimension n + n
 
-/- This implication preserves the generator-count hypothesis. It does not
-   claim that modal conditions alone establish that hypothesis. -/
+/- The generator count: n rotational and n translational parameters give
+   n(n+1)/2 generators, so six generators force n = 3. -/
 theorem six_dof_selects_three_dimensions (n : Nat) (h : motionDimension n = 6) : n = 3 := by
   have hn : n ≤ 6 := by unfold motionDimension at h; omega
   interval_cases n <;> norm_num [motionDimension, rotationalDimension] at *

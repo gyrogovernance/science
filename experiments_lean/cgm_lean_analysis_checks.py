@@ -4,6 +4,7 @@ from __future__ import annotations
 from contextlib import ExitStack, contextmanager
 import json
 from pathlib import Path
+import re
 import sys
 import tempfile
 import unittest
@@ -63,6 +64,13 @@ class ReleaseRunnerFailureChecks(unittest.TestCase):
         self.assertNotIn("experiments_lean/hqvm_kernel_analysis.lean", export_names)
         self.assertIn("experiments_lean/cgm_axiomatization_analysis.py", export_names)
         self.assertIn("experiments_lean/requirements.txt", export_names)
+
+    def test_environment_module_inventory_matches_runner(self):
+        env_source = (LIVE_DIR / "cgm_lean_analysis_environment.lean").read_text(encoding="utf-8")
+        match = re.search(r"projectModules : Array Name := #\[(.*?)\]", env_source, re.S)
+        self.assertIsNotNone(match)
+        modules = tuple(re.findall(r"`([A-Za-z0-9_]+)", match.group(1)))
+        self.assertEqual(modules, runner.PROJECT_MODULES)
 
     def test_private_admission_is_found(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -155,6 +155,34 @@ D10. THE MIRROR QUOTIENT OF THE SHAPE BASE
   paired census 128*C(6,k) for k<3 and 64*C(6,3): [128, 768, 1920, 1280] = 4096, formula True
   => the quotient is a 32-element reduction of the base, and the paired shells keep the 4096-state census
 
+L. DIMENSIONFUL SPLIT
+  alpha0                                = 0.007299683573
+  gamma_G = G_kernel*exp(-tau_G)         = 4.067180489035e-34
+  hbar*c^5 = G*v^2/gamma_G               = 2.553757879175e+08
+  L.1 alpha from the carrier base value
+    hbar*c = C_e/alpha0                 = 3.160517204881e-26 J m
+    c                                   = 299816403.489314 m/s   dev +79.8736 ppm
+    h                                   = 6.623425214127e-34 J s   dev -399.1711 ppm
+  II. LEPTON LAYER
+    lepton     k    r  base      n_model        n_obs
+    tau        5   24   344   343.701809   343.701949
+    muon       8   28   540   540.413825   540.414045
+    electron  14   16   912   912.009808   912.010179
+    m_e (model)                         = 9.109432175938e-31 kg   dev +5.3200 ppm
+    ratio                     dev
+    (electron/muon)^2          +4.3331 ppm
+    (tau/muon)^2          -2.2957 ppm
+    (tau/electron)^2          -6.6287 ppm
+    lepton     F_grav/F_em measured   carrier(model)        dev     carrier(obs)        dev
+    tau          2.902604907357e-36 2.902616277069e-36    +3.9171 2.902604616143e-36    -0.1003
+    muon         1.026335517032e-38 1.026341893385e-38    +6.2127 1.026335414062e-38    -0.1003
+    electron     2.400609497053e-43 2.400634813445e-43   +10.5458 2.400609256204e-43    -0.1003
+T. KERNEL PERIODS
+  W2   bytes 2  cycles {2: 2048}
+  W2p  bytes 2  cycles {2: 2048}
+  F    bytes 4  cycles {2: 2048}
+  single-byte rest-return periods {1: 2, 2: 2, 4: 252}
+
 DISCOVERY FLAGS
   orientation_gauge_chi_inert=True
   fiber_always_exact=True

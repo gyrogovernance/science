@@ -1,6 +1,6 @@
 # Analysis: hQVM Percolation
 
-## Percolation in the Common Governance Model: The Universality Rule of Ancestry Preservation
+## Percolation in the Common Governance Model: The Universality Rule of Ancestry Conservation
 
 **Citation:** Korompilias, B. (2025). Common Governance Model: Mathematical Physics Framework. Zenodo. https://doi.org/10.5281/zenodo.17521384
 
@@ -14,7 +14,7 @@
 
 ## Abstract
 
-The Common Governance Model (CGM) is an axiomatic framework whose foundational requirement is ancestry preservation, meaning that every distinguishable state must remain traceable through recursive operations. That requirement couples two demands that the axioms treat as inseparable. The reference frame at each transition must remain recoverable, which is the condition called identity in the CGM formalism. Transitions must also yield distinguishable outcomes, which is the condition called individuality. The carrier architecture that satisfies both demands splits into two conjugate faces and closes them through depth-four composition. This necessity fixes a specific computational architecture, a 24-bit carrier updated by 8-bit byte operators that act as global permutations on a 4096-state reachable set Omega.
+The Common Governance Model (CGM) is an axiomatic framework whose foundational requirement is ancestry conservation, meaning that every distinguishable state must remain traceable through recursive operations. That requirement couples two demands that the axioms treat as inseparable. The reference frame at each transition must remain recoverable, which is the condition called identity in the CGM formalism. Transitions must also yield distinguishable outcomes, which is the condition called individuality. The carrier architecture that satisfies both demands splits into two conjugate faces and closes them through depth-four composition. This necessity fixes a specific computational architecture, a 24-bit carrier updated by 8-bit byte operators that act as global permutations on a 4096-state reachable set Omega.
 
 In this architecture every observable cluster is the square of a transport root on the conjugate product U x V, so the exponent is fixed by the product geometry before any random restriction is applied. Restricting the byte alphabet degrades the transport rank on the chirality register, and the reachable cluster shrinks as the square of the surviving root dimension.
 
@@ -46,7 +46,7 @@ The present study operates on a fixed finite kernel with 4096 states. Byte-fract
 
 ### 1.2 Generator Restriction, Porosity, and the Functional Universality Identity
 
-Ancestry preservation forces the state space to factorize as a product of two conjugate faces. An observable cluster is therefore always the square of a root process on each face. In log2 coordinates, which decompose a product into additive contributions from equal conjugate factors, squaring becomes a linear relation with slope 2:
+Ancestry conservation forces the state space to factorize as a product of two conjugate faces. An observable cluster is therefore always the square of a root process on each face. In log2 coordinates, which decompose a product into additive contributions from equal conjugate factors, squaring becomes a linear relation with slope 2:
 
 ```
 log2|Reach(A)| = 2 r(A)     for r(A) >= 1 under fiber-complete restriction
@@ -90,15 +90,15 @@ delta = (sqrt(17) + 1) / 4
 
 In this corner-percolation model, gamma and delta are critical exponents governing cluster size and correlation length at the scaling limit, derived from a singular sixth-order ordinary differential equation.
 
-In every case the square root appears at the level of measured output. The nodes themselves are treated as fundamental scalars, and connectivity is built by additive path formation. The present study instead examines a product state space Omega in which the square root is an algebraic property of the reachable set itself. Ancestry preservation forces a conjugate product structure, so the cluster size is a perfect square, and the root of the cluster is the surviving transport dimension.
+In every case the square root appears at the level of measured output. The nodes themselves are treated as fundamental scalars, and connectivity is built by additive path formation. The present study instead examines a product state space Omega in which the square root is an algebraic property of the reachable set itself. Ancestry conservation forces a conjugate product structure, so the cluster size is a perfect square, and the root of the cluster is the surviving transport dimension.
 
-### 1.4 Ancestry Preservation and the Spinorial Root
+### 1.4 Ancestry Conservation and the Spinorial Root
 
-The Common Governance Model (CGM) is an axiomatic framework for mathematical physics. It begins from a single operational requirement for ancestry preservation, which demands that every distinguishable state remain traceable through recursive operations. In the CGM axioms, identity names the requirement that the reference frame remain recoverable across transitions, and individuality names the requirement that transitions produce distinguishable outcomes. The carrier satisfies both only when it splits into two conjugate faces whose product forms the observable space.
+The Common Governance Model (CGM) is an axiomatic framework for mathematical physics. It begins from a single operational requirement for ancestry conservation, which demands that every distinguishable state remain traceable through recursive operations. In the CGM axioms, identity names the requirement that the reference frame remain recoverable across transitions, and individuality names the requirement that transitions produce distinguishable outcomes. The carrier satisfies both only when it splits into two conjugate faces whose product forms the observable space.
 
 In relativistic quantum mechanics, the observable mass of a particle is the square root of the squared energy-momentum relation. Dirac took this square root as a first-order operator and recovered the spinor, an object that requires a 720-degree rotation to return to its origin. The square root of a squared invariant is a directed, chiral half-cycle, while the squared invariant is the observable quantity and its root is the spinorial process that generates it. This parallel is recorded as structural motivation for the square-root framing.
 
-In gyrogroup algebra, unique 2-divisibility defines the square root and supplies geodesic midpoints in non-associative, curved spaces (Ungar). The square root stabilizes composition where associativity fails. The CGM transition rule is a discrete gyrogroup composition in which a single byte acts as a gyration, a spinorial half-cycle that inverts chirality without returning to the rest reference until a depth-four canonical word composes two gyrations and squares the half-cycle to close an invariant loop that preserves ancestry.
+In gyrogroup algebra, unique 2-divisibility defines the square root and supplies geodesic midpoints in non-associative, curved spaces (Ungar). The square root stabilizes composition where associativity fails. The CGM transition rule is a discrete gyrogroup composition in which a single byte acts as a gyration, a spinorial half-cycle that inverts chirality without returning to the rest reference until a depth-four canonical word composes two gyrations and squares the half-cycle to close an invariant loop that conserves ancestry.
 
 The state space Omega is the square of this root. Its 4096 states factorize as
 
@@ -295,7 +295,7 @@ All three are involutions, satisfying W2^2 = W2'^2 = F^2 = id on all 4096 states
 
 Single-byte permutations T_b have order 4 on Omega for 126 of 128 distinct byte actions. The lifted operator family has odd-parity elements of order 4 whose squares lie in the diagonal center. Percolation on Omega sees the 128-class quotient; the order-4 byte structure is the discrete source of depth-four closure.
 
-A single byte acts as a gyration, a half-cycle that inverts chirality without returning to the rest reference in one step. W2 composes two bytes and squares the half-cycle to a depth-four closure. F composes W2 with W2' and returns the carrier to the same pole with a Z2 sheet flip. Word operators are the closed invariants that preserve ancestry, while byte operators are the unclosed roots.
+A single byte acts as a gyration, a half-cycle that inverts chirality without returning to the rest reference in one step. W2 composes two bytes and squares the half-cycle to a depth-four closure. F composes W2 with W2' and returns the carrier to the same pole with a Z2 sheet flip. Word operators are the closed invariants that conserve ancestry, while byte operators are the unclosed roots.
 
 **L-type operators** (percolation label) are single-byte transition permutations T_b. Each byte implements one [L][R] modal step, where the L-step mutates the active gyrophase and the R-step performs gyration. L-type operators provide bulk access across all seven shells when q-diversity is sufficient.
 
@@ -394,7 +394,7 @@ U_R and V_R are the reached subsets of the marginal factors U and V under genera
 
 |U_R| and |V_R| are the cardinalities of the reached marginal factors. Their product is the cluster cardinality under fiber-completeness.
 
-This completes the proof. The cluster is a perfect square because ancestry preservation forces a conjugate product structure and the root acts symmetrically on both factors under fiber-completeness.
+This completes the proof. The cluster is a perfect square because ancestry conservation forces a conjugate product structure and the root acts symmetrically on both factors under fiber-completeness.
 
 This derivation depends only on the affine transport rule and the product structure Omega = U x V, both of which hold for every chirality dimension d in the hQVM(d) family. The proof is unchanged under d, with GF(2)^6 replaced by GF(2)^d throughout.
 
@@ -411,7 +411,7 @@ The theorem restates the holographic identity |Omega| = |H|^2 at every level of 
 | 5 | 32 | 1024 | Even-weight subspace |
 | 6 | 64 | 4096 | Full root, full state space |
 
-Every row in the structured case table matches the predicted cluster size from transport rank. The square-root column is the measure of preserved ancestry. The cluster shrinks as the square of the lost root dimension when r(A) decreases from 6.
+Every row in the structured case table matches the predicted cluster size from transport rank. The square-root column is the measure of conserved ancestry. The cluster shrinks as the square of the lost root dimension when r(A) decreases from 6.
 
 Across the hQVM(d) family for d = 1 through 8, 52 of 52 fiber-complete weight and cumulative layers match breadth-first reachability exactly.
 
@@ -441,7 +441,7 @@ In standard bond percolation, cluster nodes are fundamental scalars and the orde
 
 This product state space changes the location of the square root because the node set Omega is a holographic product U x V, so the cluster size is a square by construction. The standard percolation order parameter, cluster size, is therefore the square of an underlying transport dimension. An external observer who measures a cluster of 4096 states on Omega is measuring a 64-dimensional transport root, squared by the requirement of bipartite causal closure.
 
-The bipartite structure is the discrete expression of ancestry preservation, in which a forward action on the active gyrophase must be bound to its conjugate on the passive gyrophase to form an invariant. The product U x V is the algebraic form of this binding, and squaring is the cost of producing an observable from a directed half-path. This is the same algebraic maneuver that produces observables in relativistic quantum mechanics through the squared energy-momentum invariant and in quantum measurement through the squared amplitude, recorded here as a structural parallel.
+The bipartite structure is the discrete expression of ancestry conservation, in which a forward action on the active gyrophase must be bound to its conjugate on the passive gyrophase to form an invariant. The product U x V is the algebraic form of this binding, and squaring is the cost of producing an observable from a directed half-path. This is the same algebraic maneuver that produces observables in relativistic quantum mechanics through the squared energy-momentum invariant and in quantum measurement through the squared amplitude, recorded here as a structural parallel.
 
 ### 3.7 Computational Validation
 
@@ -1161,7 +1161,7 @@ The complement horizon is fully reached (64 states) for p at least 0.05, before 
 
 ## 7. Conclusions
 
-Generator-restricted percolation on the CGM kernel closes algebraically on transport rank. Ancestry preservation forces a conjugate product structure, so under fiber-complete restriction cluster geometry, coverage fractions, and register-protocol thresholds are determined by the same transport object. For r(A) at least 1,
+Generator-restricted percolation on the CGM kernel closes algebraically on transport rank. Ancestry conservation forces a conjugate product structure, so under fiber-complete restriction cluster geometry, coverage fractions, and register-protocol thresholds are determined by the same transport object. For r(A) at least 1,
 
 ```
 log2|Reach(A)| = 2 r(A),    |Reach(A)| = (2^r(A))^2,    |Reach(A)| / |Omega_d| = (2^r(A) / 2^d)^2
@@ -1169,7 +1169,7 @@ log2|Reach(A)| = 2 r(A),    |Reach(A)| = (2^r(A))^2,    |Reach(A)| / |Omega_d| =
 
 At r(A) = 0, root(A) = 2 and |Reach(A)| = 2. The observable cluster is the square of its transport root throughout the hQVM(d) family.
 
-**Square-root state space.** Omega is a holographic product U x V with |U| = |V| = 64 at d = 6. The square root is the coordinate form of observables on a product state space forced by ancestry preservation.
+**Square-root state space.** Omega is a holographic product U x V with |U| = |V| = 64 at d = 6. The square root is the coordinate form of observables on a product state space forced by ancestry conservation.
 
 **The two regimes.** A single byte is a half-cycle acting on the full product; a four-byte canonical word composes two half-cycles into a closed invariant within the root at shells 0 and 6.
 

@@ -53,7 +53,7 @@ Later sections refer to companion documents from the same research programme. A 
 
 **Common Governance Model (CGM):** Describes a four-part structure of coherent measurement used when this specification discusses governance domains.
 
-**Gyroscopic Global Governance (GGG):** Applies four governance capacities across economy, employment, education, and ecology.
+**Gyroscopic Global Governance (GGG):** Applies four governance capacities across economy, employment, education, and ecosystem.
 
 **The Human Mark (THM):** Distinguishes human (Direct) from artificial (Indirect) Authority and Agency. The canonical Mark block appears in [AIR Moments Economy Whitepaper](AIR_Moments_Economy_Whitepaper.md), Appendix A.
 
@@ -158,7 +158,7 @@ Even with every person on Earth occupying at Tier 4, the envelope covers the ful
 
 The real constraints are governance quality, registry integrity, and publication discipline.
 
-The CSM abolishes the artificial scarcity of the settlement medium. Physical constraints on goods, ecology, and care remain real and are governed through fair-use rules and local coordination.
+The CSM abolishes the artificial scarcity of the settlement medium. Physical constraints on goods, ecosystem, and care remain real and are governed through fair-use rules and local coordination.
 
 ## 3. Unconditional High Income
 
@@ -241,7 +241,7 @@ The **employment** domain covers work and contribution. It includes the classifi
 
 The **education** domain covers capacity formation. It includes the cultivation of the human capabilities required for governance, the development of alignment capacities, and the detection of displacement risks.
 
-The **ecology** domain is the integrative domain of systemic balance. It reflects the accumulated state of the other three domains and is computed from cross-domain records. It may be summarised through Shells, Archives, and other aggregate capacity views.
+The **ecosystem** domain is the integrative domain of systemic balance. It reflects the accumulated state of the other three domains and is computed from cross-domain records. It may be summarised through Shells, Archives, and other aggregate capacity views.
 
 These four domains correspond to the fourfold coordination structure assumed within the surrounding governance research. The economic architecture uses that correspondence directly.
 

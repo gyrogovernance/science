@@ -231,6 +231,32 @@ import Batteries.Tactic.OpenPrivate
 #print axioms HQVM.route_multiplicity_exponent_pos
 #print axioms HQVM.xor_left_comm
 #print axioms HQVM.xor_cancel_left
+#print axioms HQVM.skew_shape
+#print axioms HQVM.skew_fibre
+#print axioms HQVM.fibre_velocity
+#print axioms HQVM.fibre_static_iff
+#print axioms HQVM.epsA_two_valued
+#print axioms HQVM.static_at_zero
+#print axioms HQVM.static_at_mask
+#print axioms HQVM.mirror_involution
+#print axioms HQVM.step_mirror
+#print axioms HQVM.wTwo_shape_step
+#print axioms HQVM.wTwo_cycle_closes
+#print axioms HQVM.runWord_append
+#print axioms HQVM.familyWord_step
+#print axioms HQVM.zTwo_cycle_closes
+#print axioms HQVM.cycle_time_zero
+#print axioms HQVM.zmod_two_hom_eq_zero
+#print axioms HQVM.aperture_identity
+#print axioms HQVM.horizon_location
+#print axioms HQVM.surface_gravity_ratio
+#print axioms HQVM.lift_clock_exists
+#print axioms HQVM.membrane_poisson
+#print axioms HQVM.membrane_volume
+#print axioms HQVM.torsion_constant
+#print axioms HQVM.cycle_factor
+#print axioms HQVM.alpha_base_form
+#print axioms HQVM.mass_anchor_degeneracy
 #print axioms HQVM.inverse_step
 #print axioms HQVM.step_inverse
 #print axioms HQVM.step_is_injective
@@ -311,6 +337,7 @@ private def projectModules : Array Name := #[
   `hqvm_kernel_analysis,
   `hqvm_ym_gap_analysis,
   `cgm_pedigree_collapse_analysis,
+  `hqvm_gyroscopic_dynamics_analysis,
   `cgm_lean_analysis
 ]
 

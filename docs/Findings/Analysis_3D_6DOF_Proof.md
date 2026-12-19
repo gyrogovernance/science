@@ -103,7 +103,7 @@ The t³ terms cancel exactly in the difference. The requirement Δ = 0 for all s
 
 1. **O(t²) term**: P_S[X,Y]P_S = 0 (sectoral commutation)
 
-2. **Higher-order terms**: The su(2)-type nested-commutator conditions ([X,[X,Y]] = aY, [Y,[X,Y]] = -aX) arise at higher order (O(t⁵)/O(t⁷)) in the full Dynkin series expansion. See extended Dynkin/BCH analysis and code verification to O(t⁷) in the repository.
+2. **Higher-order terms**: The su(2)-type nested-commutator conditions ([X,[X,Y]] = aY, [Y,[X,Y]] = -aX) arise at higher order (O(t⁵)/O(t⁷)) in the full Dynkin series expansion. The exact Lyndon decomposition to degree 12 is computed in `experiments/cgm_3D_6DoF_analysis.py` (section 2c): the degree-4 component is (1/12)[[X,[X,Y]],Y] and the degree-2 and degree-4 S-sector projections are fixed exactly, while the generating algebra is fixed by simplicity, compactness, and the gyration-group count of Lemma 1.1.
 
 In 3 real dimensions, the only simple Lie algebras are so(3) and sl(2,ℝ); unitarity (compact type) selects so(3) ≅ su(2) in our conventions. Since "The Source is Common" requires all structure to trace to a single origin, the Lie algebra must be simple (not a direct sum) and compact (from unitarity). Together with the BCH conditions, this uniquely selects su(2) as the 3-dimensional Lie algebra.
 
@@ -119,7 +119,7 @@ Since "The Source is Common" requires all structure to trace to a single origin,
 
 3. **Minimally dimensional**: dim(L) = 3 (traceable to 1 DOF chiral seed)
 
-Among all simple compact Lie algebras satisfying the BCH conditions from Lemma BU, we select the minimal one (dimension 3), which is su(2). This constraint is essential for uniqueness; without it, multiple dimensions could satisfy BCH conditions.
+The simplicity and compactness conditions leave no simple compact Lie algebra of dimension greater than three: a direct sum such as su(2) ⊕ su(2) is excluded by simplicity, and a larger simple factor carries generators that cannot be traced to the single CS seed. The remaining algebra is su(2) of dimension 3. This exclusion is essential for uniqueness; without it, multiple dimensions could satisfy the BCH conditions.
 
 ## 3. Lemma 1: Rotational Degrees of Freedom (UNA)
 

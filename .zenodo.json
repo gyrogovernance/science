@@ -1,6 +1,6 @@
 {
   "title": "Common Governance Model: Mathematical Physics Framework",
-  "description": "The Common Governance Model (CGM) is a Hilbert-style formal deductive system for fundamental physics and information science. As an axiomatic model, CGM begins with a single foundational axiom (\"The Source is Common\"), derives all subsequent logic through syntactic rules of inference (recursive stage transitions formalized by gyrogroup operations), and interprets the resulting theorems semantically in physical geometry, yielding empirically testable predictions.\n\nThe model axiomatizes physics through formal logic with mathematical and semantic interpretation, deriving three-dimensional space with six degrees of freedom as a logical necessity rather than an assumption. Time appears as the sequential ordering of recursive self-referential operations, encoded by gyration's memory of operation order.\n\nKey achievements include:\n- Derived α = 1/137.036 from pure geometry (0.043 ppb accuracy)\n- Defined quantum gravity as Q_G = 4π (complete solid angle)\n- Predicted gravitational coupling ζ = 23.155 from first principles\n- Established optical conjugacy law: E^UV × E^IR = (E_CS × E_EW)/(4π)²\n- Predicted neutrino masses ~0.06 eV via 48² quantization",
+  "description": "The Common Governance Model (CGM) is a Hilbert-style formal deductive system for fundamental physics and information science. As an axiomatic model, CGM begins with a single foundational axiom (\"The Source is Common\"), derives all subsequent logic through syntactic rules of inference (recursive stage transitions formalized by gyrogroup operations), and interprets the resulting theorems semantically in physical geometry, yielding empirically testable predictions.\n\nThe model axiomatizes physics through formal logic with mathematical and semantic interpretation, deriving three-dimensional space with six degrees of freedom as a logical necessity rather than an assumption. Time appears as the sequential ordering of recursive self-referential operations, encoded by gyration's memory of operation order.\n\nKey achievements include:\n- Derived α₀ ≈ 0.007299683573 from pure geometry (+319.43 ppm from CODATA 2018)\n- Defined quantum gravity as Q_G = 4π (complete solid angle)\n- Predicted gravitational coupling ζ = 23.155 from first principles\n- Established optical conjugacy law: E^UV × E^IR = (E_CS × E_EW)/(4π)²\n- Predicted neutrino masses ~0.06 eV via 48² quantization",
   "creators": [
     {
       "name": "Korompilias, Basil",
@@ -18,7 +18,17 @@
     "formal deductive system",
     "geometric first principles",
     "common governance model",
-    "gyroscopic alignment"
+    "gyroscopic alignment",
+    "gyroscopic dynamics",
+    "hQVM",
+    "pedigree collapse",
+    "foundations of quantum mechanics",
+    "holonomy",
+    "gravitational constant",
+    "gyrogroup theory",
+    "formal verification",
+    "holonomic quantum computation",
+    "information theory"
   ],
   "license": {
     "id": "MIT"
@@ -38,6 +48,7 @@
   ],
   "notes": "Mathematical Physics Framework about Gyroscopic Alignment. Part of the GyroGovernance project.",
   "language": "eng",
-  "publication_date": "2025-01-01"
+  "version": "1.4",
+  "publication_date": "2026-12-19"
 }
 

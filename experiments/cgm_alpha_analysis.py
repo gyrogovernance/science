@@ -47,13 +47,35 @@ def compute_phi_SU2():
     return 2 * mp.acos((1 + 2 * mp.sqrt(2)) / 4)
 
 
-def alpha_correction_chain(delta_BU, m_a, phi_SU2):
-    """Return α₀…α₃ and factors from Analysis_Fine_Structure.md equations (3)–(6)."""
+def compute_delta_closure():
+    """Aperture Δ = 1 − ρ = 1 − δ_BU/m_a (the carrier's depth-four angular aperture)."""
+    m_a = compute_m_a()
+    return 1 - compute_delta_BU(m_a) / m_a
+
+
+def compute_R_carrier():
+    """Carrier curvature ratio R = 48·Δ (zero free parameters).
+
+    Analysis_48_States.md names the 48° aperture closure; _corrections_guides.md states
+    "48*Delta ~ 0.993578; 1/48 as discrete companion (not Delta = 1/48 exact)".
+    The role it plays in the chain is that of a near-unit closure ratio.
+    """
+    return 48 * compute_delta_closure()
+
+
+def alpha_correction_chain(delta_BU, m_a, phi_SU2, R_curv=None):
+    """Return α0...α3 and factors from Analysis_Fine_Structure.md equations (3)–(6).
+
+    R_curv selects the curvature-ratio source: the measured literal by default,
+    or the carrier closure ratio 48·Δ (R_CURVATURE_CARRIER).
+    """
+    if R_curv is None:
+        R_curv = R_CURVATURE
     rho = delta_BU / m_a
     Delta = 1 - rho
     diff = phi_SU2 - 3 * delta_BU
     alpha0 = (delta_BU**4) / m_a
-    C_AB = 1 - (mp.mpf(3) / 4) * R_CURVATURE * Delta**2
+    C_AB = 1 - (mp.mpf(3) / 4) * R_curv * Delta**2
     C_HC = 1 - (mp.mpf(5) / 6) * (
         (phi_SU2 / (3 * delta_BU) - 1)
         * Delta**2
@@ -134,6 +156,20 @@ def main():
     print("\nREFERENCE")
     print("-" * 5)
     print(f"CODATA 2018 alpha = 1/{float(CODATA_2018_INV):.9f} = {float(alpha_ref):.12f}")
+
+    print("\nCURVATURE-RATIO SOURCES")
+    print("-" * 5)
+    print(f"measured literal  R = {float(R_CURVATURE):.12f}  "
+          f"(F_bar = 0.622543 measured at canonical thresholds)")
+    print(f"carrier 48*Delta R = {float(compute_R_carrier()):.12f}  "
+          f"(zero free parameters)")
+    for label, R_src in (
+        ("measured literal", R_CURVATURE),
+        ("carrier 48*Delta", compute_R_carrier()),
+    ):
+        chain_src = alpha_correction_chain(delta_BU, m_a, phi_SU2, R_curv=R_src)
+        print(f"  {label:>20}: alpha_3 = {float(chain_src['alpha3']):.12f}  "
+              f"({float(relative_error(chain_src['alpha3'], alpha_ref, 1e9)):+.3f} ppb vs CODATA)")
 
     return {
         "m_a": m_a,

@@ -24,7 +24,7 @@ An observer in arbitrary motion has no single inertial frame, so general covaria
 
 Rotation shows why a physical record is anchored in the configuration of the surrounding universe. A gyroscope maintains the direction of its axis, which prompted Mach to ask how orientation is defined relative to the surrounding universe [1]. In Newton's bucket experiment, the water surface becomes concave as it spins and remains concave when co-rotating with the bucket, showing that rotational deformation registers motion against the surrounding configuration of matter. Einstein adopted this principle as the foundation for a relational mechanics, and Barbour and Bertotti formulated it mathematically through best matching, in which two configurations are displaced and rotated relative to one another until their difference reaches an extremum [2]. Shape dynamics applies this comparison to conformal geometry [4], while Barbour, Koslowski, and Mercati trace the arrow of time to the accumulation of physical records [5]. Those constructions provide the rule for comparing configurations, leaving open the operation that generates change, the coordinate that stores the record, and the mechanism by which a finite system retains its history.
 
-The operation and the record follow from two simultaneous requirements. First, every state reached by the relation must remain traceable to one common origin; this traceability is the identity of the pedigree. Second, each side must retain a distinct record of its displacement from that origin; this distinguishable history is the individuality of the pedigree. Freedom is the capacity to distinguish a departure from that origin from the reverse departure. A record exists only while both properties hold, and because each side must keep its ancestry and its own displacement at once, the balance between them must be maintained through every change. Gravity is the universal principle of balance establishing freedom of identity and individuality through preservation of ancestry, and its force appears as the deficit of a route that fails to close. Mass is the memory that the route leaves.
+The operation and the record follow from two simultaneous requirements. First, every state reached by the relation must remain traceable to one common origin; this traceability is the identity of the pedigree. Second, each side must retain a distinct record of its displacement from that origin; this distinguishable history is the individuality of the pedigree. Freedom is the capacity to distinguish a departure from that origin from the reverse departure. A record exists only while both properties hold, and because each side must keep its ancestry and its own displacement at once, the balance between them must be maintained through every change. Gravity is the universal principle of balance establishing freedom of identity and individuality through conservation of ancestry, and its force appears as the deficit of a route that fails to close. Mass is the memory that the route leaves.
 
 Maintaining this balance across successive changes of state restricts how the two sides can evolve. If one side advanced independently of the other, the trajectory of the second side would lose its connection to the shared origin, breaking identity, and if the two sides advanced by identical parameters throughout, their individual histories would merge into one undifferentiated record. Combining both requirements demands that each side pass into the role of the other while carrying a distinct displacement, an operation that is the exchange, the swap of the two sides together with the displacement each one brings. Under the exchange the pair is preserved as a pair, since the first side becomes the second and the second becomes the first, so the ancestry continues through both, while the displacement attached to each side keeps their histories distinct. The identity permutation changes nothing, so the exchange is the only nontrivial permutation of the pair.
 
@@ -44,6 +44,8 @@ v' = u ⊕ μ ⊕ ε_b
 ```
 
 In this operation, the swap executes the elementary gyration σ that reverses the cyclic order of the pair [6], while the displacements supply the local content of the step. Together they advance the configuration while preserving its traceability to the common origin.
+
+The gyroscope is one mechanical description of the same four conditions, and the model permits other descriptions because its terms are scale agnostic. In this description the conditions occupy the components of the instrument. The central axis carries the common source condition, since every other component turns about it and no motion of the axis itself is observed. The rotor carries the non-absolute unity condition, since its spin supplies the rotational degrees of freedom. The gimbal carries the non-absolute opposition condition, since its translational freedom keeps the spin of the rotor comparable across orientations. The supporting frame carries the balance condition, since it holds the two poles of the balanced configuration in one structure. The descendant pedigree of a common ancestor and its root nodes is the record on which ancestry is conserved under the same conditions.
 
 ## 3. Shape and Gauge
 
@@ -156,6 +158,32 @@ G_kernel = Q_G / D = π/6
 
 where D = 24 = 196608/(2·4096) is the total Hamming displacement across the weight classes over a complete holonomy cycle, and G_kernel is the bare carrier coupling obtained from these two theorems. Because the holonomy is two depth-four passes, the angular quantum enters twice, so in natural units the Einstein coupling is κ = 8πG with 8π = 2·Q_G. There is one quantization of gravity, the solid angle 4π of a closed surface, which is the complete angular cover of one measurement sphere. The Gauss law gives it as the flux unit through any closed surface, and the field equation gives it as the factor 2·Q_G in the Einstein coupling. The aperture identity gives it as the angular cover against which the opening is measured, so every coupling of the force descends from this one number, since G_kernel = Q_G/D, κ = 2·Q_G·G, and m_a follows from Q_G·m_a² = 1/2. The two-record superposition of section 6 supplies its quantum-mechanical content.
 
+The stage angles also fix the commutator quantum. Each stage action is its threshold angle in aperture units,
+
+```
+S_X = θ_X / m_a,
+```
+
+with θ_CS = π/2, θ_UNA = π/4 and θ_ONA = π/4. The closure identity θ_CS = θ_UNA + θ_ONA gives S_CS = 2 S_ONA, hence
+
+```
+S_ONA = S_CS / 2.
+```
+
+The commutator of a rotation with a translation is a translation, [J_i, P_j] = ε_ijk P_k, so the commutator lies along the ONA translation and carries no scale of its own. The ONA action is its scale, and the central diagonal translation K(a, b) established above is measured in the same units. The commutator quantum is therefore
+
+```
+K_QG = S_ONA = S_CS / 2 = (π/4) / m_a.
+```
+
+With m_a = 1/(2√(2π)) from Q_G·m_a² = 1/2,
+
+```
+K_QG = (π/2)·√(2π) = π²/√(2π) = 3.937402.
+```
+
+The relation [X, P] = i K_QG states this quantum for the canonical pair. The value is dimensionless, like Q_G and m_a.
+
 Summing the Regge deficits over all 4096 carrier configurations with the aperture weighting across the five active interior weight classes yields the gravitational refractive depth
 
 ```
@@ -192,7 +220,7 @@ The kernel transport measure is the ratio of the eight-step Z2 cycle depth τ_cy
 
 where the numerator sums the cubed multiplicities of the five active interior classes and the denominator scales the Vandermonde sum of squares Σ C(6,k)² = C(12,6) = 924 over all seven classes. Since one carrier step advances the depth by τ_cycle / 8, the accumulated depth reaches the aperture threshold Δ at d = 8Δ / τ_cycle = 59136 / 7591 = 7.7902779607 steps, corresponding to 0.9737847451 of a complete eight-step cycle. The inner conversion face lies at d = 2.000 steps, where the depth-four half-word W₂ completes its involution and cancels all six chirality components, bounding a conversion zone of width 43954 / 7591 = 5.7902779607 steps between spatial extension and temporal depth.
 
-## 9. Readings
+## 9. Distance Forms
 
 Measuring cosmological distance along the depth coordinate of the shell yields three algebraic forms depending on whether the gravitational depth ψ of [8] is taken as a logarithmic ruler position, an optical conjugacy ratio, or a metric coefficient. Applying the differential relation dD/dz = c/H(z) between source distance D and expansion rate H(z) [18], where a power-law scale factor a(t) ∝ t^β produces H(z) = H₀(1 + z)^(1/β), maps each form to a specific exponent. In the ruler form, depth is measured in aperture ticks n(z) = ln(1 + z)/(Δ ln 2) [14], giving 1 + z = 2^(nΔ), dD/dz ∝ (1 + z)⁻¹, H(z) ∝ 1 + z, and β = 1. In the optical form, z = 1/(1 − ψ) − 1 gives ψ = z/(1 + z), dD/dz ∝ (1 + z)⁻², H(z) ∝ (1 + z)², and β = 1/2. In the metric form, z = (1 − 2ψ)^(−1/2) − 1 gives ψ = [1 − (1 + z)⁻²]/2, dD/dz ∝ (1 + z)⁻³, H(z) ∝ (1 + z)³, and β = 1/3.
 
@@ -216,25 +244,252 @@ n(E) = log₂(v / E) / Δ
 
 On this ruler, rational combinations of the carrier's binomial weight-class multiplicities determine the placement of the fundamental mass thresholds [11, 14]. Evaluating the coordinate at the measured gauge boson masses m_W = 80.379 GeV and m_Z = 91.1876 GeV places them at 78.0238 and 69.2304 ticks, separated by 8.7934 aperture units. Because Δ is derived from the geometric loop angle δ_BU prior to introducing particle masses, comparing the measured W/Z mass ratio against this spacing independently recovers the D³ fixed-point kernel aperture Δ_* of the self-consistent closure equation to within 7.9 × 10⁻¹⁰ [12, 14]. Extending the same logarithmic coordinate to the nuclear domain places the nuclear magic numbers, Coulomb barriers, and the low-lying Th-229m isomeric transition on a single continuous scale normalised by the 4π flux quantum [12], uniting the microscopic mass gap and macroscopic gravitational mass within one relational structure.
 
-## 11. The Calibration Ladder
+## 11. Gyroscopic dynamics as a physical relation
 
-Because all ratios generated by the carrier are dimensionless, physical units enter only when an observer calibrates a carrier step against the light-period of a closed periodic cycle. This calibration expresses the operational content of Mach's principle, in which every observer occupies the phase-centre of its own record while the observed counterpart and the observer form the two faces of the exchange. In the solar reading, the Sun acts as the observed counterpart, the source of the record, and the Earth as the observer, whose annual cycle is the clock that sets one gyration step equal to one light-year (63,241.1 AU). Placed on this solar ruler, the equality horizon at 2.000 steps lies at 126,482 AU inside the Oort cloud (which spans roughly 2,000 to 200,000 AU), the aperture threshold at 7.790 steps lies beyond it at 492,666 AU, and the conversion zone spans the 366,183 AU interval between them.
+A gyroscope preserves an oriented relation while its support changes orientation. The axis supplies the common direction, the rotor supplies the cyclic degree of freedom, the gimbal supplies comparison across orientations, and the frame supplies the balanced reference. The mechanical degrees of freedom separate into two coordinates for the axis on $S^2$ and one coordinate for rotation about that axis. Nested gimbals give the cumulative count
 
-Applying the same dimensionless thresholds of 1.000, 2.000, and 7.790 steps to the sequence of astronomical cycles produces the calibration ladder across scales
+$$
+1+2+3=6=\dim SE(3).
+$$
 
-```
-Cycle           Period         One Step      Equality Horizon   Aperture
-Earth rotation  1 day          173.1 AU      346.3 AU           1,348.8 AU
-Lunar orbit     27.3217 days   4,730.6 AU    9,461.2 AU         36,852.7 AU
-Earth orbit     1 year         63,241.1 AU   126,482 AU         492,666 AU
-Solar galactic  ~230 Myr       230 Mly       460 Mly            1.79 Gly
-```
+The rotor has the spinor closure
 
-At the galactic rung of the ladder, mapping carrier labels to the present three-dimensional distribution of spiral arms relies on the phase correlations of unstable invariant manifolds in barred potentials [25], gas accumulation near Lindblad resonance rings [26], transient swing amplification across the disc [27], and trigonometric parallax measurements of star-forming regions [28, 29].
+$$
+360^\circ\ \text{for the spatial configuration},
+\qquad
+720^\circ=4\pi=Q_G\ \text{for the oriented state}.
+$$
 
-Distributing the cosmic horizon acceleration cH₀ across a full 2π rotational turn yields the characteristic galactic acceleration scale a₀ = cH₀/(2π) = 1.0401 × 10⁻¹⁰ m/s² for H₀ = 67.27 km/s/Mpc [17], which lies 13 percent below the empirical SPARC value of 1.20 × 10⁻¹⁰ m/s².
+A torque produces a reaction in the orthogonal direction. The corresponding carrier operation is the quarter-turn relation
 
-## 12. The Result
+$$
+\theta_{\rm CS}=\frac\pi2,
+\qquad
+*^2=-1.
+$$
+
+A gimbal is a physical comparison frame. Its purpose is the preservation of an axis relation under changes of orientation. The carrier has the corresponding global frame because the placement states form a transitive parallelizable action, while the accumulated placement displacement retains the route-dependent record.
+
+## 12. Ring-laser gyroscopes
+
+A ring-laser gyroscope compares the propagation of two coherent modes around the same closed path [42, 43]. For area $A$, perimeter $P$, angular velocity $\boldsymbol\Omega$, wavelength $\lambda$, and mode frequency $\nu_m$,
+
+$$
+\Delta\phi
+ =\frac{8\pi\,\boldsymbol\Omega\cdot\mathbf A}{\lambda c}
+ =2Q_G\frac{\boldsymbol\Omega\cdot\mathbf A}{\lambda c},
+$$
+
+$$
+\Delta\nu
+ =\frac{4\,\boldsymbol\Omega\cdot\mathbf A}{\lambda P},
+\qquad
+\lambda=\frac{P}{m},
+\qquad
+\nu_m=\frac{mc}{P}.
+$$
+
+The mode form is
+
+$$
+\Delta\nu=\frac{4m\,\boldsymbol\Omega\cdot\mathbf A}{P^2},
+\qquad
+P=\sqrt{\frac{4m\,\boldsymbol\Omega\cdot\mathbf A}{\Delta\nu}},
+\qquad
+c=\frac{P\nu_m}{m}.
+$$
+
+For a regular $n$-gon of circumradius $R$,
+
+$$
+\frac{4A}{P}=2R\cos\frac\pi n.
+$$
+
+The triangular path gives $4A/P=R$, the square path gives $4A/P=\sqrt2R$, and the circular limit gives $4A/P=2R$. The triangular cavity supplies the three-edge loop, while a four-mirror square cavity supplies the four-stage optical closure. A three-axis ring-laser assembly supplies the three orthogonal projections of the angular-velocity vector. Two rings per axis provide the paired readings of the record.
+
+The finite carrier contains the same optical criticalities. The grade-two count is
+
+$$
+ m=\binom62=15.
+$$
+
+The oriented stage angles are
+
+$$
+48^\circ=\frac{Q_G}{15},
+\qquad
+45^\circ=\frac{Q_G}{16},
+\qquad
+24^\circ=\frac{Q_G}{30},
+$$
+
+and their closure is
+
+$$
+15\cdot48^\circ=16\cdot45^\circ=720^\circ=Q_G.
+$$
+
+The number $15$ is therefore the six-coordinate grade-two mode count. The number $48$ is the full oriented turn divided by that mode count. The number $16$ is the four-stage turn count. These numbers arise from the carrier's coordinate and closure structure.
+
+The ring response is a rotation readout. A static metric strain contributes equally to the two oppositely traversed round-trip integrals and therefore cancels from their difference. A time-dependent strain changes the propagation history and enters the beat response through the time-dependent path integral. The same closed-path distinction separates ordinary rotation from the gravitomagnetic correction.
+
+## 13. The action channel of a rotating superconductor
+
+A rotating superconductor produces the London field
+
+$$
+\mathbf B=-\frac{2m_e}{e}\boldsymbol\Omega.
+$$
+
+Flux quantization gives
+
+$$
+\Phi=n\Phi_0,
+\qquad
+\Phi_0=\frac{h}{2e}.
+$$
+
+With $\mathit{A}_L$ the loop area, $\Phi=BA_L$ yields
+
+$$
+ h=\frac{2eBA_L}{n}
+  =-\frac{4m_eA_L\Omega}{n}.
+$$
+
+The optical cavity and the superconducting loop share the angular variable $\Omega$. The optical channel measures the transport relation through the Sagnac phase; the London channel measures the action relation through the quantized flux. Their common carrier is the gyroscopic comparison of two orientations around a closed path.
+
+The action closure follows from the two-sheet solid-angle factor:
+
+$$
+ h=\frac{Q_G}{2}\hbar=2\pi\hbar.
+$$
+
+The flux relation then becomes
+
+$$
+\Phi_0=\frac{Q_G\hbar}{4e},
+\qquad
+A_L=\frac{nQ_G\hbar}{8m_e|\Omega|}.
+$$
+
+## 14. Matter-wave gyroscopes and the QuBEC medium
+
+A matter-wave interferometer measures the phase accumulated by two paths enclosing an oriented area. For mass $m$,
+
+$$
+\phi_{\rm matter}
+ =\frac{2m\,\boldsymbol\Omega\cdot\mathbf A}{\hbar}
+ =Q_G\frac{m\,\boldsymbol\Omega\cdot\mathbf A}{h}.
+$$
+
+The optical and matter-wave phases have the same loop factor. The optical measurement contains two counter-propagating sheets,
+
+$$
+\Delta\phi_{\rm light}
+ =2Q_G\frac{\boldsymbol\Omega\cdot\mathbf A}{\lambda c},
+$$
+
+whereas the matter-wave trajectory carries one worldline,
+
+$$
+\phi_{\rm matter}=Q_G\frac{m\,\boldsymbol\Omega\cdot\mathbf A}{h}.
+$$
+
+For the BEC gyroscope [44], Bragg momentum transfer produces the two matter-wave arms. Its phase and angular random walk are
+
+$$
+\phi_{\rm Sagnac}=\frac{2m\,\boldsymbol\Omega\cdot\mathbf A}{\hbar},
+\qquad
+\operatorname{ARW}=\frac{\hbar}{2m\sqrt{N\nu}}.
+$$
+
+For a circular loop,
+
+$$
+\operatorname{ARW}_{\rm circ}
+=\frac{\hbar\pi}{2mv^2T^{3/2}\sqrt N}.
+$$
+
+The QuBEC occupation measure is
+
+$$
+Z_1(\lambda)=64(1+\lambda)^6,
+\qquad
+N=\operatorname{popcount}(\chi),
+\qquad
+\eta=\frac{1-\lambda}{1+\lambda}.
+$$
+
+The discrete carrier phase is the accumulated placement record
+
+$$
+\mathcal P_L
+=u_L\oplus u_0
+=\bigoplus_i(\chi_i\oplus\varepsilon_{a,i}).
+$$
+
+Its continuous gyroscopic limit is the matter-wave Sagnac phase. The shape supplies the local rate, the path memory supplies the integrated phase, and the two faces supply the two interferometric arms. The aperture is the enclosed area in the continuous instrument.
+
+## 15. The carrier derivation of c and h
+
+The carrier supplies the dimensionless transport and action structures before a physical instrument is specified. The transport constant is the maximum displacement completed in one carrier step,
+
+$$
+ c_{\rm carrier}=1.
+$$
+
+The action constant is the closure of the oriented two-sheet phase,
+
+$$
+ h_{\rm carrier}=\frac{Q_G}{2}\hbar=2\pi\hbar.
+$$
+
+The optical realization uses the four-stage closure and the grade-two mode. With $m=15$,
+
+$$
+\lambda=\frac{P}{15},
+\qquad
+\nu_{15}=\frac{15c}{P},
+\qquad
+c=\frac{P\nu_{15}}{15}.
+$$
+
+The phase closure fixes the mode count through
+
+$$
+15=\binom62,
+\qquad
+48^\circ=\frac{720^\circ}{15},
+\qquad
+16=\frac{720^\circ}{45^\circ}.
+$$
+
+The action realization uses the London field and flux quantum,
+
+$$
+B=-\frac{2m_e}{e}\Omega,
+\qquad
+\Phi_0=\frac{h}{2e},
+\qquad
+2eBA_L=nh.
+$$
+
+The optical and flux equations form the coupled gyroscopic closure
+
+$$
+\Delta\phi=\frac{2Q_GA\Omega}{\lambda c},
+\qquad
+2eBA_L=nh.
+$$
+
+The BEC branch carries the same closure in matter-wave form,
+
+$$
+\phi_{\rm BEC}=\frac{2mA\Omega}{\hbar}.
+$$
+
+The three instruments express one carrier relation in three physical media: optical propagation, quantized superconducting flux, and matter-wave phase. The kernel calculation fixes the finite path structure and its criticalities. The gyroscopic measurements provide the corresponding rotation, phase, and action observables.
+## 16. The Result
 
 A conserved record carried along a curved route yields the structure derived in the preceding sections. The exchange is the operation that preserves the pedigree of that record, and its residual displacement is the quantity that appears as curvature, as mass, and as the deficit through which observation occurs.
 
@@ -242,7 +497,7 @@ The exact results are identities on the carrier, and the skew product holds on a
 
 There is one quantization of gravity, Q_G = 4π, the full solid angle of a closed surface. It determines every coupling of the force, from the bare kernel coupling G_kernel = Q_G/D to the Einstein coupling κ = 2·Q_G·G and the aperture amplitude fixed by Q_G·m_a² = 1/2. The two stationary shapes bound the gravitational interval and form the two faces of the shell. The same accumulation law gives a photon and a clock one rate, and the same aperture sets the ruler on which the electroweak and nuclear thresholds sit.
 
-The only measured input is the electroweak anchor v = 246.22 GeV. The depth τ_G = 76.237913574 puts the gravitational coupling 0.101 ppm below the measured value, inside its 22 ppm uncertainty and inside the anchor ambiguity. The chronometer data select the ruler form while the full set prefers ΛCDM, the fine-structure modulation has a predicted amplitude near 4.8 × 10⁻⁴, the static form predicts zero redshift drift, and the galactic acceleration a0 = 1.0401 × 10⁻¹⁰ m/s² falls 13 percent below the SPARC value. All the states above are one phenomenon, gyroscopic dynamics from gravity, at different scales.
+The carrier identities, the gyroscopic transport relation, the London action relation, and the matter-wave Sagnac relation form one geometric chain. The same path memory appears as optical phase, mechanical orientation, quantized flux, and matter-wave phase. The gravitational, optical, and matter-wave gyroscopes therefore occupy distinct physical realizations of one carrier relation.
 
 ## References
 
@@ -287,3 +542,6 @@ The only measured input is the electroweak anchor v = 246.22 GeV. The depth τ_G
 39. Hensen, B., et al. Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. Nature 526 (2015): 682.
 40. Anderson, M. H., et al. Observation of Bose-Einstein condensation in a dilute atomic vapor. Science 269 (1995): 198.
 41. Kapitza, P. Viscosity of liquid helium below the lambda point. Nature 141 (1938): 74.
+42. Allegrini, M., Belfi, J., Beverini, N., et al. A laser gyroscope system to detect the gravito-magnetic effect on Earth. Journal of Physics: Conference Series 375 (2012): 062005.
+43. Tartaglia, A., Belfi, J., Beverini, N., Di Virgilio, A., Ortolan, A., and Porrovecchio, G. Light and/or atomic beams to detect ultraweak gravitational effects. EPJ Web of Conferences 74 (2014): 03001.
+44. Krzyzanowska, K. A., Ferreras, J., Changhyun, C., et al. A Bose-Einstein condensate gyroscope. arXiv:2201.12461v2 (2022).

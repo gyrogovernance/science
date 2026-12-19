@@ -1,4 +1,4 @@
-# Analysis: Allometry and Ancestry Preservation in the Common Governance Model
+# Analysis: Allometry and Ancestry Conservation in the Common Governance Model
 
 **Citation:** Korompilias, B. (2025). Common Governance Model: Mathematical Physics Framework. Zenodo. https://doi.org/10.5281/zenodo.17521384. Repository: https://github.com/gyrogovernance/science
 
@@ -6,7 +6,7 @@
 
 **Subject classes:** q-bio.PE; q-bio.QM; physics.bio-ph; math-ph
 
-**Keywords:** Common Governance Model, allometry, Kleiber formula, holographic constraint, root-to-bulk exponent, West-Brown-Enquist network theory, metabolic scaling, holonomic quantum virtual machine, QuBEC thermodynamics, ancestry preservation, aperture gap, transition state theory, Damuth relation
+**Keywords:** Common Governance Model, allometry, Kleiber formula, holographic constraint, root-to-bulk exponent, West-Brown-Enquist network theory, metabolic scaling, holonomic quantum virtual machine, QuBEC thermodynamics, ancestry conservation, aperture gap, transition state theory, Damuth relation
 
 ## Abstract
 
@@ -20,7 +20,7 @@ The model separates biological time into two channels: maintenance time for circ
 
 ### 1.1 Scope
 
-This analysis explains allometric scaling as a consequence of the CGM requirement that ancestry be preserved under recursive operational transformation. Quantities used in the channel basis are drawn either from the hQVM carrier at the physical chirality dimension `d = 6` (finite carrier layer) or from the continuum aperture invariants of the CGM aperture gap `Δ` (continuum layer). Biological bridge identifications that map carrier quantities to organismal observables are stated with each claim. The empirical exponents of metabolic and morphological scaling are read as evaluations of the root-to-bulk exponent defined in Section 4.
+This analysis explains allometric scaling as a consequence of the CGM requirement that ancestry be conserved under recursive operational transformation. Quantities used in the channel basis are drawn either from the hQVM carrier at the physical chirality dimension `d = 6` (finite carrier layer) or from the continuum aperture invariants of the CGM aperture gap `Δ` (continuum layer). Biological bridge identifications that map carrier quantities to organismal observables are stated with each claim. The empirical exponents of metabolic and morphological scaling are read as evaluations of the root-to-bulk exponent defined in Section 4.
 
 ### 1.2 Tiers of Claim
 
@@ -40,13 +40,13 @@ Empirical audits use the PanTHERIA mammalian trait database, the AnAge longevity
 
 Quantities drawn from the wider CGM framework are restated at the point of use. Companion analyses and kernel specifications are listed in the References.
 
-## 2. Ancestry preservation as the physical content of an organism
+## 2. Ancestry conservation as the physical content of an organism
 
-CGM defines ancestry preservation as the joint satisfiability of identity and individuality under recursive transformation. Identity requires that a reference remain recoverable from public transition data. Individuality requires that transitions produce distinguishable outcomes. Depth-four balance is the requirement that recursive composition closes after four stages while retaining a nonzero aperture through which distinguishable operation remains possible.
+CGM defines ancestry conservation as the joint satisfiability of identity and individuality under recursive transformation. Identity requires that a reference remain recoverable from public transition data. Individuality requires that transitions produce distinguishable outcomes. Depth-four balance is the requirement that recursive composition closes after four stages while retaining a nonzero aperture through which distinguishable operation remains possible.
 
-In the continuum sector, this requirement manifests as gravity. In CGM, gravity is the continuum balance that preserves ancestry: identity stays recoverable and individuality stays distinguishable under displacement [15]. Directionally unbiased accountability on a closed finite domain fixes the angular normalization `Q_G = 4π` steradians, since complete angular coverage in three dimensions is `4π` and the sphere is the unique closed geometry with no privileged direction. In this reading, mass-energy is the continuum gravitational content of that balance under displacement (see [15]). Depth-four closure on the finite machine leaves a residual aperture `Δ`. The continuum sector reads the same closure and aperture as a gravitational refractive depth `τ_G` and a position-dependent coupling `G(ψ)` [15].
+In the continuum sector, this requirement manifests as gravity. In CGM, gravity is the continuum balance that conserves ancestry: identity stays recoverable and individuality stays distinguishable under displacement [15]. Directionally unbiased accountability on a closed finite domain fixes the angular normalization `Q_G = 4π` steradians, since complete angular coverage in three dimensions is `4π` and the sphere is the unique closed geometry with no privileged direction. In this reading, mass-energy is the continuum gravitational content of that balance under displacement (see [15]). Depth-four closure on the finite machine leaves a residual aperture `Δ`. The continuum sector reads the same closure and aperture as a gravitational refractive depth `τ_G` and a position-dependent coupling `G(ψ)` [15].
 
-The same ancestry-preserving closure appears in biology as a bounded transport system that delivers from a boundary root into a tissue bulk. Physiological homeostasis supplies recoverability of reference. Metabolic differentiation supplies distinguishable outcomes across parts and times. Circulatory and respiratory closure supplies depth-four balance with sustained throughput. Metabolism is the power required to maintain this root-to-bulk organization under continual exchange.
+The same ancestry-conserving closure appears in biology as a bounded transport system that delivers from a boundary root into a tissue bulk. Physiological homeostasis supplies recoverability of reference. Metabolic differentiation supplies distinguishable outcomes across parts and times. Circulatory and respiratory closure supplies depth-four balance with sustained throughput. Metabolism is the power required to maintain this root-to-bulk organization under continual exchange.
 
 The hQVM realizes this transport as a finite state machine. From a rest configuration it reaches a set of states, written `Ω`, whose size is 4096. That set factorizes as a product of two boundary sets called horizons, each of cardinality `|H| = 64`. The product identity `|Ω| = |H|^2` separates bulk capacity from boundary-root delivery and yields the absolute transport floor `a_SR = 1/2` derived in Section 4.1. The residual aperture `Δ` that enters the gravitational sector also enters the chemical-activation construction of Section 9. The chirality dimension `d = 6` that closes the organism channel basis is established in Section 3.1 and is the integer used in the gravitational sector. The remainder of this analysis evaluates the root-to-bulk exponent across computational, spatial, and network scales at fixed dimensionality.
 
@@ -54,7 +54,7 @@ The hQVM realizes this transport as a finite state machine. From a rest configur
 
 ### 3.1 Carrier, Horizons, and Shell Census
 
-The hQVM realizes the CGM ancestry-preservation conditions as a finite reversible transducer. The machine's state is a 24-bit register split into two 12-bit components, `A12` (active gyrophase) and `B12` (passive gyrophase). This register is the carrier. One transition step is selected by an 8-bit input byte. A word is a finite sequence of successive byte transitions. A depth-four word is a four-byte sequence that implements the minimal closure pattern required by CGM balance while retaining a nonzero aperture. From the rest configuration the machine reaches 4096 states. Write this reachable set as `Ω`. The set factorizes as a product of two 64-element boundary sets called horizons,
+The hQVM realizes the CGM ancestry-conservation conditions as a finite reversible transducer. The machine's state is a 24-bit register split into two 12-bit components, `A12` (active gyrophase) and `B12` (passive gyrophase). This register is the carrier. One transition step is selected by an 8-bit input byte. A word is a finite sequence of successive byte transitions. A depth-four word is a four-byte sequence that implements the minimal closure pattern required by CGM balance while retaining a nonzero aperture. From the rest configuration the machine reaches 4096 states. Write this reachable set as `Ω`. The set factorizes as a product of two 64-element boundary sets called horizons,
 
 ```text
 |Ω| = |H|^2 = 4096,  |H| = 64
@@ -133,7 +133,7 @@ These are algebraic parallels on the chirality-dimension family. The physical or
 
 ## 4. The Channel Basis
 
-Ancestry preservation requires that every distinguishable part of a coherent system remain reconstructable from a common origin. On the hQVM carrier the measured objects are the reachable bulk size `|Reach(A)|` and the boundary-root size `root(A) = 2^{r(A)}`, where `r(A)` is the transport rank of a generator set `A`. Define the root-to-bulk exponent
+Ancestry conservation requires that every distinguishable part of a coherent system remain reconstructable from a common origin. On the hQVM carrier the measured objects are the reachable bulk size `|Reach(A)|` and the boundary-root size `root(A) = 2^{r(A)}`, where `r(A)` is the transport rank of a generator set `A`. Define the root-to-bulk exponent
 
 ```text
 a := log(root) / log(Reach)
@@ -362,7 +362,7 @@ The local scaling exponent `a` is now written as a function of the register occu
 
 ### 6.3 Dual Time Channels: Egress and Ingress
 
-CGM balance is dual: BU-Egress achieves forward structural closure, and BU-Ingress achieves backward memory reconstruction. A living ancestry-preserving system therefore has two distinct time scaling relations.
+CGM balance is dual: BU-Egress achieves forward structural closure, and BU-Ingress achieves backward memory reconstruction. A living ancestry-conserving system therefore has two distinct time scaling relations.
 
 **Ingress / maintenance time.** This is the closed-loop time that scales with the maintenance of the existing network (BU-Ingress sector, which reconstructs memory). It is the time required to circulate resources through the existing transport volume. Its exponent is the volume-flow exponent:
 
@@ -438,7 +438,7 @@ Metabolic throughput `B`, characteristic time `t` (adult maintenance lifespan un
 
 ## 8. Development and Life History as the Percolation Coverage Hierarchy
 
-Organismal growth is the progressive coverage of an ancestry-preserving transport root. The hQVM carrier admits a hierarchy of five events of increasing structural demand on the same rank-six transport root, each turning on at a distinct inclusion fraction `p` of the byte generator alphabet. Define `parity(q) = popcount(q) mod 2`. Even-parity increments preserve shell parity, so full reachability from the shell-6 anchor requires odd-parity access as a structural condition on the generator set.
+Organismal growth is the progressive coverage of an ancestry-conserving transport root. The hQVM carrier admits a hierarchy of five events of increasing structural demand on the same rank-six transport root, each turning on at a distinct inclusion fraction `p` of the byte generator alphabet. Define `parity(q) = popcount(q) mod 2`. Even-parity increments preserve shell parity, so full reachability from the shell-6 anchor requires odd-parity access as a structural condition on the generator set.
 
 | Generation | Event | Structural condition |
 |---|---|---|
@@ -599,11 +599,11 @@ This analysis is falsified by any of the following outcomes. A regime-controlled
 
 ## 17. Conclusion
 
-Allometric scaling in mammals is explained here as a consequence of the Common Governance Model (CGM): coherent systems preserve ancestry, meaning that distinguishable states remain traceable to a common source under recursive transformation. Gravity is the continuum balance readout of this requirement under displacement. An organism is a bounded root-to-bulk transport realization of that closure. The dimensional and thermal structure used in the channel basis is fixed at chirality dimension `d = 6` (six degrees of freedom) [15].
+Allometric scaling in mammals is explained here as a consequence of the Common Governance Model (CGM): coherent systems conserve ancestry, meaning that distinguishable states remain traceable to a common source under recursive transformation. Gravity is the continuum balance readout of this requirement under displacement. An organism is a bounded root-to-bulk transport realization of that closure. The dimensional and thermal structure used in the channel basis is fixed at chirality dimension `d = 6` (six degrees of freedom) [15].
 
 The root-to-bulk exponent evaluates to `1/2` on the hQVM carrier under the Square-Root Cluster Theorem, to `2/3` under three-dimensional spatial isometry, and to `3/4` under the West-Brown-Enquist network assumptions with `D_eff = ⟨N⟩ = 3` at chirality dimension six. The elementary metabolic power quantum is `B0_micro = |H| (kT)^2/(2h)`, in which the aperture cancels. The mean number of active transport modes at thermal equilibrium fixes the network delivery exponent at physical chirality dimension six. Organismal scaling inherits that six-degree-of-freedom kinematic freedom and is cross-checked by three dimension-six consistency relations on the family of carriers `hQVM(d)`. A continuous flux-fraction parameter `μ(M, x)` interpolates between the surface and network endpoints at fixed dimensionality and is identified, as a modeling step, with the occupation measure of the same thermal register that governs the aperture gap.
 
-Development is a Tier C structural reading of progressive coverage of the ancestry-preserving transport network. City and corporate scaling follow from a Tier C hypothesis in which socioeconomic networks operate on the six-dimensional relational register. The organism-level channel arithmetic is closed once the biological bridge identifications of Sections 4 and 7 are adopted. Measured Kleiber prefactors, body temperature, and physiological state controls remain external inputs.
+Development is a Tier C structural reading of progressive coverage of the ancestry-conserving transport network. City and corporate scaling follow from a Tier C hypothesis in which socioeconomic networks operate on the six-dimensional relational register. The organism-level channel arithmetic is closed once the biological bridge identifications of Sections 4 and 7 are adopted. Measured Kleiber prefactors, body temperature, and physiological state controls remain external inputs.
 
 ## References
 
@@ -632,8 +632,8 @@ Development is a Tier C structural reading of progressive coverage of the ancest
 
 | Symbol | Name | Definition |
 |---|---|---|
-| `CGM` | Common Governance Model | Axiomatic framework requiring ancestry preservation: every distinguishable state traces to a common source |
-| `hQVM` | Holonomic Quantum Virtual Machine | Finite reversible transducer with 4096 states, implementing CGM ancestry preservation |
+| `CGM` | Common Governance Model | Axiomatic framework requiring ancestry conservation: every distinguishable state traces to a common source |
+| `hQVM` | Holonomic Quantum Virtual Machine | Finite reversible transducer with 4096 states, implementing CGM ancestry conservation |
 | `χ` | Chirality register | Six-bit transport register encoding the kernel's binary transport modes |
 | `d` | Chirality dimension | Number of independent binary transport channels, fixed at d = 6 |
 | `Δ` | Continuum aperture gap | Dimensionless ratio measuring the fraction of accessible states, Δ ≈ 0.020699545503 |
