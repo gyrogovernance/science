@@ -14,7 +14,7 @@
 
 ---
 
-<div align="center">
+<div>
 
 <h1>🌐 Common Governance Model</h1>
 <h3>Fundamental Physics Axiomatization</h3>
@@ -100,26 +100,24 @@ We compute each quantity below from the hQVM kernel geometry, with the measured 
 | Institutional support and funding | 0 |
 
 ---
-<div align="center">
+
+## Documentation and verification
+
+<div>
 <a href="docs/CGM_2.pdf">
 <img src="assets/CGM_2_Cover_Letter.jpg" alt="Common Governance Model Paper" width="420">
 </a>
 <br><br>
 <a href="docs/CGM_2.pdf">
-<img src="https://img.shields.io/badge/Read-CGM%20Paper-2nd%20Edition-1f2937?style=for-the-badge&amp;logo=book&amp;logoColor=white" alt="Read the CGM Paper, 2nd Edition">
-</a>
-<a href="docs/CGM.pdf">
-<img src="https://img.shields.io/badge/Read-CGM%20Paper-1st%20Edition-1f2937?style=for-the-badge&amp;logo=book&amp;logoColor=white" alt="Read the CGM Paper, 1st Edition">
-</a>
+<img src="https://img.shields.io/badge/Read_CGM_Paper-2nd_Edition-1f2937?style=for-the-badge&amp;logo=book&amp;logoColor=white" alt="Read the CGM Paper, 2nd Edition">
 </div>
 
-## Documentation and verification
+---
 
 ### Start here
 
 | Document | Description |
 |----------|-------------|
-| [CGM Logic](docs/CGM_Logic.md) | Construction logic of the framework and shared foundations across the formal layers |
 | [CGM Paper, 2nd Edition](docs/CGM_2.pdf) | Derives conservation laws, the eight-state sequence, 3D space, constants, and cross-domain scales from ancestry conservation |
 | [CGM Program](docs/CGM_Program.md) | Research programme guide: foundations, derivation map, and links across the corpus |
 | [CHANGELOG](CHANGELOG.md) | Release history and version notes |

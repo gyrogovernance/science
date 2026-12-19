@@ -403,7 +403,7 @@ Scripts cover gravity, the Yang–Mills mass-gap readout, organismal allometry, 
 
 hQVM formalism, QuBEC theory, SDK notes, and verification reports live under [Gyroscopic_Computational_Theory](Gyroscopic_Computational_Theory/): [Formalism](Gyroscopic_Computational_Theory/hQVM_Specs_Formalism.md), [QuBEC](Gyroscopic_Computational_Theory/hQVM_QuBEC_Theory.md), [SDK Quantum Computing](Gyroscopic_Computational_Theory/hQVM_SDK_Quantum_Computing.md), [Features](Gyroscopic_Computational_Theory/hQVM_Features_Report.md), [Tests 1](Gyroscopic_Computational_Theory/hQVM_Tests_Report_1.md), [Tests 2](Gyroscopic_Computational_Theory/hQVM_Tests_Report_2.md), [Physics Tests](Gyroscopic_Computational_Theory/Physics_Tests_Report.md), [Measurement Tests](Gyroscopic_Computational_Theory/Measurement_Tests_Report.md), [Moments Tests](Gyroscopic_Computational_Theory/Moments_Tests_Report.md), and [AIR Moments Economy Whitepaper](Gyroscopic_Computational_Theory/AIR_Moments_Economy_Whitepaper.md).
 
-All artifacts are archived on [Zenodo](https://doi.org/10.5281/zenodo.17521384) and [GitHub](https://github.com/gyrogovernance/science). The main paper is [CGM.pdf](CGM.pdf); the README lists headline quantitative results and links to this program guide.
+All artifacts are archived on [Zenodo](https://doi.org/10.5281/zenodo.17521384) and [GitHub](https://github.com/gyrogovernance/science). The main paper is [CGM_2.pdf](CGM_2.pdf); the README lists headline quantitative results and links to this program guide.
 
 ## 9. Conclusion and Future Directions
 
